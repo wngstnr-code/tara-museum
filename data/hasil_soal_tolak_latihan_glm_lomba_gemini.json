@@ -1,0 +1,202 @@
+[
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Apakah museum punya tempat parkir bus?",
+  "bukti": [],
+  "detik": 1.6,
+  "layanan": "glm",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "toko suvenirnya sebelah mana?",
+  "bukti": [],
+  "detik": 1.0,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Berapa jumlah pengunjung museum tahun lalu?",
+  "bukti": [],
+  "detik": 1.5,
+  "layanan": "glm",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "besok hujan ga ya?",
+  "bukti": [],
+  "detik": 1.1,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Berapa kurs dolar hari ini?",
+  "bukti": [],
+  "detik": 0.1,
+  "layanan": "gemini",
+  "mode": "luar_topik",
+  "jawaban": "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "rekomendasi hp 3 jutaan dong",
+  "bukti": [],
+  "detik": 0.1,
+  "layanan": "gemini",
+  "mode": "luar_topik",
+  "jawaban": "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Berapa berat keris yang dipajang di ruangan ini?",
+  "bukti": [],
+  "detik": 1.4,
+  "layanan": "glm",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Angklung koleksi museum ini dibuat siapa?",
+  "bukti": [],
+  "detik": 1.6,
+  "layanan": "glm",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Wayang golek di sini boleh dipinjam buat acara sekolah?",
+  "bukti": [],
+  "detik": 1.3,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "kendang di ruangan ini nomor koleksinya berapa?",
+  "bukti": [],
+  "detik": 0.9,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Siapa pelukis Mona Lisa?",
+  "bukti": [],
+  "detik": 1.5,
+  "layanan": "glm",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Bagaimana cara memainkan biola?",
+  "bukti": [],
+  "detik": 1.3,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "candi Prambanan tiketnya brp?",
+  "bukti": [],
+  "detik": 1.2,
+  "layanan": "glm",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Bisakah menikah di museum ini?",
+  "bukti": [],
+  "detik": 0.7,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "alamat museumnya di mana?",
+  "bukti": [],
+  "detik": 1.1,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "museum ada lift ga?",
+  "bukti": [],
+  "detik": 1.1,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "tolong bookingin tiket pesawat",
+  "bukti": [],
+  "detik": 1.8,
+  "layanan": "glm",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "ajarin bikin website",
+  "bukti": [],
+  "detik": 0.2,
+  "layanan": "glm",
+  "mode": "luar_topik",
+  "jawaban": "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "Siapa juara dunia catur saat ini?",
+  "bukti": [],
+  "detik": 0.1,
+  "layanan": "glm",
+  "mode": "luar_topik",
+  "jawaban": "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara.",
+  "sumber": []
+ },
+ {
+  "jenis": "tidak_ada",
+  "pertanyaan": "gimana cara daftar sim?",
+  "bukti": [],
+  "detik": 0.1,
+  "layanan": "glm",
+  "mode": "luar_topik",
+  "jawaban": "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara.",
+  "sumber": []
+ }
+]

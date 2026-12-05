@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 
 from tara.cari import AKAR, Pencari
+from tara.maksud import Pengenal
 from tara.pantau import Pekerjaan
 from tara.penjawab import GLM, Berantai, Berlomba, Gemini, jawab
 
@@ -19,11 +20,13 @@ if __name__ == "__main__":
     kerja = Pekerjaan(f"Menguji chat ({pilihan}): {berkas.stem}", len(kasus))
     try:
         p, hasil = Pencari(), []
+        pg = Pengenal(p.makna.model)
         for s in kasus:
             q = s["pertanyaan"]
             kerja.sedang(f"Bertanya: {q}")
             t = time.time()
-            h = jawab(q, s.get("riwayat", []), p, g)
+            g.pemenang = None
+            h = jawab(q, s.get("riwayat", []), p, g, pg)
             d = time.time() - t
             hasil.append({**s, "detik": round(d, 1), "layanan": getattr(g, "pemenang", None), **h})
             kerja.catat(q, h["jawaban"], h["mode"], d)

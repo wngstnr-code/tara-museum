@@ -225,6 +225,7 @@ def jawab(tanya: str, riwayat: list[str], pencari, llm, pengenal=None) -> dict:
         alasan = str(e) if isinstance(e, LayananGagal) else "jawaban AI tidak terbaca"
         return {"mode": "kutipan", "alasan": alasan, "sumber": sumber[:1],
                 "jawaban": "Layanan AI sedang tidak tersedia. Ini kutipan sumber yang paling dekat:"}
+    nomor = {int(n) for n in nomor if str(n).strip().isdigit()}  # AI kadang menulis "1", bukan 1
     dipakai = [s for s in sumber if s["no"] in nomor]
     if not ada or not teks or not dipakai:
         return {"mode": "tidak_tahu", "jawaban": TIDAK_TAHU, "sumber": []}

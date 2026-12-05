@@ -2,7 +2,7 @@
 
 Terakhir diperbarui: 5 Desember 2026
 
-**Posisi sekarang: tahap 6 selesai (pengenal maksud terpasang di chat). Berikutnya tahap 7. Pantauan: http://localhost:8001**
+**Posisi sekarang: tahap 7 selesai. Berikutnya tahap 8 (pengenal foto). Pantauan: http://localhost:8001**
 
 Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 
@@ -14,7 +14,7 @@ Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 | ✅ | 4. Pencarian | Tara menemukan sumber yang tepat |
 | ✅ | 5. Chat | Tara bisa diajak mengobrol |
 | ✅ | 6. Pengenal maksud | Tara paham keinginan pengunjung |
-| ⬜ | 7. Penolakan jawaban | Tara berani bilang "tidak tahu" |
+| ✅ | 7. Penolakan jawaban | Tara berani bilang "tidak tahu" |
 | ⬜ | 8. Pengenal foto | Tara mengenali 10 benda |
 | ⬜ | 9. Suara | Tara mendengar dan berbicara |
 | ⬜ | 10. Avatar | Tara punya wajah dan gerak bibir |
@@ -102,11 +102,17 @@ Catatan jujur: data latih dan ujian sama-sama tulisanku (AI), jadi angka ujian k
 
 Selesai jika: nilai macro-F1 minimal 0,85.
 
-## ⬜ 7. Penolakan jawaban
+## ✅ 7. Penolakan jawaban
 Mengatur kapan Tara harus bilang "tidak tahu".
-- [ ] Membuat soal tanpa jawaban
-- [ ] Menentukan batas yakin
-- [ ] Mengarahkan pengunjung ke petugas
+- [x] Soal tanpa jawaban: 60 (20 latihan, 40 ujian), diuji lewat seluruh alur chat
+- [x] Latihan: 20/20 ditolak, jadi batas yakin tambahan tidak diperlukan
+- [x] Ujian (sekali): **40/40 ditolak (100%)**; 6 lewat pengenal maksud (luar topik), 34 lewat AI
+- [x] Pembanding soal berjawaban: 20/20 terjawab benar, 10/10 tanpa jawaban ditolak
+- [x] Memperbaiki bug: AI kadang menulis nomor sumber sebagai teks ("1"), jawaban benar ikut dibuang
+  (contoh: "Asep Sunandar lahir kapan?"). Hasil "tidak tahu" di uji tahap 5 bisa jadi sebagian karena bug ini.
+- [x] Mengarahkan pengunjung ke petugas (pesan "tidak tahu" dan maksud petugas)
+
+Catatan jujur: 60 soal tanpa jawaban ditulis AI; pertanyaan asli pengunjung bisa lebih licin.
 
 Selesai jika: 85% soal tanpa jawaban ditolak.
 

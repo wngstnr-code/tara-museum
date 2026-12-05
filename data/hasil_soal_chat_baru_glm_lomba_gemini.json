@@ -5,18 +5,11 @@
   "bukti": [
    "hanya dilakukan oleh laki-laki"
   ],
-  "detik": 5.1,
-  "layanan": "glm",
+  "detik": 1.5,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Menurut adat, angklung Kanekes hanya boleh dimainkan oleh laki-laki. Di wilayah Kajeroan (Baduy Dalam), hanya individu tertentu dengan garis keturunan pembuat angklung dan memenuhi persyaratan ritual yang berhak membuat dan memainkannya.",
+  "jawaban": "Seluruh aktivitas pertunjukan angklung Kanekes secara adat hanya dilakukan oleh laki-laki.",
   "sumber": [
-   {
-    "no": 1,
-    "judul": "Angklung: Angklung Kanekes",
-    "url": "https://id.wikipedia.org/w/index.php?oldid=29793306",
-    "lisensi": "CC BY-SA 4.0",
-    "kutipan": "Hak untuk membuat angklung di wilayah Kanekes secara adat hanya dimiliki oleh masyarakat Kajeroan (Baduy Dalam). Kajeroan terdiri atas tiga kampung, yaitu Cibeo, Cikartawana, dan Cikeusik. Namun demikian, tidak semua penduduk di kampung-kampung tersebut berhak membuat angklung. Pembuatan angklung hanya dilakukan oleh individu tertentu yang memiliki garis keturunan pembuat angklung serta memenuhi persyaratan ritual yang ditetapkan adat. Beberapa pembuat angklung yang dikenal antara lain Ayah Amir dari kampung Cikeusik dan Ayah Tarnah dari kampung Cikartawana."
-   },
    {
     "no": 2,
     "judul": "Angklung: Angklung Kanekes",
@@ -32,10 +25,10 @@
   "bukti": [
    "John Curwen"
   ],
-  "detik": 2.0,
-  "layanan": "glm",
+  "detik": 1.6,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Isyarat tangan Mang Udjo diadaptasi dari isyarat yang dikembangkan oleh John Curwen.",
+  "jawaban": "Isyarat tangan yang digunakan Mang Udjo diadaptasi dari isyarat yang dikembangkan oleh John Curwen.",
   "sumber": [
    {
     "no": 1,
@@ -52,10 +45,10 @@
   "bukti": [
    "isyarat gambar binatang"
   ],
-  "detik": 1.3,
+  "detik": 1.1,
   "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Berdasarkan catatan saya, Pak Daeng Soetigna menggunakan isyarat gambar binatang untuk melatih anak-anak TK bermain angklung.",
+  "jawaban": "Pak Daeng Soetigna menggunakan isyarat gambar binatang untuk melatih anak-anak TK.",
   "sumber": [
    {
     "no": 1,
@@ -72,10 +65,10 @@
   "bukti": [
    "kampung Cipining"
   ],
-  "detik": 1.3,
+  "detik": 1.5,
   "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Angklung gubrag terdapat di kampung Cipining, kecamatan Cigudeg, Bogor.",
+  "jawaban": "Angklung gubrag terdapat di kampung Cipining.",
   "sumber": [
    {
     "no": 1,
@@ -92,10 +85,10 @@
   "bukti": [
    "menghormati dewi padi"
   ],
-  "detik": 3.2,
-  "layanan": "glm",
+  "detik": 1.1,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Angklung gubrag digunakan untuk menghormati Dewi Padi dalam kegiatan melak pare atau menanam padi, ngunjal pare atau mengangkut padi, dan ngadiukeun atau menempatkan ke leuit atau lumbung.",
+  "jawaban": "Angklung gubrag digunakan untuk menghormati dewi padi.",
   "sumber": [
    {
     "no": 1,
@@ -112,10 +105,10 @@
   "bukti": [
    "Jurudyah"
   ],
-  "detik": 2.5,
-  "layanan": "glm",
+  "detik": 1.7,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Tiga panakawan Abimanyu adalah Jurudyah, Punta, dan Prasanta. Mereka dianggap sebagai panakawan pertama dalam sejarah kesusastraan Jawa.",
+  "jawaban": "Abimanyu memiliki tiga orang panakawan bernama Jurudyah Punta Prasanta yang dianggap sebagai panakawan pertama dalam sejarah kesusastraan Jawa.",
   "sumber": [
    {
     "no": 1,
@@ -132,10 +125,10 @@
   "bukti": [
    "Sudamala"
   ],
-  "detik": 2.0,
-  "layanan": "glm",
+  "detik": 0.8,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Semar pertama muncul dalam karya sastra berjudul Sudamala dari zaman Kerajaan Majapahit.",
+  "jawaban": "Semar muncul dalam karya sastra berjudul Sudamala dari zaman Kerajaan Majapahit, atau menurut sejarawan Slamet Muljana, tokoh panakawan muncul pertama kali dalam Ghatotkacasraya.",
   "sumber": [
    {
     "no": 1,
@@ -143,6 +136,13 @@
     "url": "https://id.wikipedia.org/w/index.php?oldid=30010839",
     "lisensi": "CC BY-SA 4.0",
     "kutipan": "Dikisahkan Abimanyu memiliki tiga orang panakawan bernama: Jurudyah Punta Prasanta Ketiganya dianggap sebagai panakawan pertama dalam sejarah kesusastraan Jawa. Dalam kisah tersebut peran ketiganya masih belum seberapa, seolah hanya sebagai pengikut biasa. Panakawan selanjutnya adalah Semar, yang muncul dalam karya sastra berjudul Sudamala dari zaman Kerajaan Majapahit. Dalam naskah ini, Semar lebih banyak berperan aktif daripada ketiga panakawan di atas. Pada zaman selanjutnya, untuk menjaga keterkaitan antara kedua golongan panakawan tersebut, para dalang dalam pementasan wayang sering kali menyebut Jurudyah Puntaprasanta sebagai salah satu nama sebutan lain untuk Semar."
+   },
+   {
+    "no": 3,
+    "judul": "Panakawan: Sejarah Punakawan",
+    "url": "https://id.wikipedia.org/w/index.php?oldid=30010839",
+    "lisensi": "CC BY-SA 4.0",
+    "kutipan": "Pementasan wayang hampir selalu dibumbui dengan tingkah laku lucu para panakawan. Pada umumnya kisah yang dipentaskan bersumber dari naskah Mahabharata dan Ramayana yang berasal dari India. Meskipun demikian, dalam kedua naskah tersebut sama sekali tidak dijumpai adanya tokoh panakawan. Hal ini karena panakawan merupakan unsur lokal ciptaan pujangga Jawa sendiri. Menurut sejarawan Slamet Muljana, tokoh panakawan muncul pertama kali dalam karya sastra berjudul Ghatotkacasraya karangan Empu Panuluh pada zaman Kerajaan Kadiri. Naskah ini menceritakan tentang bantuan Gatotkaca terhadap sepupunya, yaitu Abimanyu yang berusaha menikahi Ksitisundari, putri Sri Kresna."
    }
   ]
  },
@@ -152,10 +152,10 @@
   "bukti": [
    "Semar, Cepot, Dawala, dan Gareng"
   ],
-  "detik": 1.9,
-  "layanan": "glm",
+  "detik": 1.1,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Dalam versi Sunda, para panakawan bernama Semar, Cepot, Dawala, dan Gareng.",
+  "jawaban": "Para panakawan versi Sunda bernama Semar, Cepot, Dawala, dan Gareng.",
   "sumber": [
    {
     "no": 1,
@@ -163,6 +163,13 @@
     "url": "https://id.wikipedia.org/w/index.php?oldid=30010839",
     "lisensi": "CC BY-SA 4.0",
     "kutipan": "Para panakawan versi Sunda bernama Semar, Cepot, Dawala, dan Gareng. Sementara itu pewayangan dari Jawa Mataraman menyebut pasangan Semar hanya Bagong saja, serta anak Bagong yang bernama Besut. Dalam pewayangan Bali, tokoh panakawan untuk golongan kesatria bernama Tualen dan Merdah, sedangkan pengikut golongan jahat bernama Delem dan Sangut. Dalam pementasan ketoprak juga dikenal adanya panakawan, tetapi nama-nama mereka tidak pasti, tergantung penulis naskah masing-masing. Meskipun demikian terdapat dua pasang panakawan yang namanya sudah ditentukan untuk dua golongan tertentu pula."
+   },
+   {
+    "no": 2,
+    "judul": "Suku Sunda: Seni teater",
+    "url": "https://id.wikipedia.org/w/index.php?oldid=30112390",
+    "lisensi": "CC BY-SA 4.0",
+    "kutipan": "Cerita yang dibawakan berkisar pada pergulatan antara kebaikan dan kejahatan (tokoh baik melawan tokoh jahat). Cerita wayang yang populer saat ini banyak diilhami oleh budaya Hindu dari India, seperti Ramayana atau Perang Baratayudha. Tokoh-tokoh dalam cerita mengambil nama-nama dari tanah India. Dalam Wayang Golek, ada ‘tokoh’ yang sangat dinantikan pementasannya yaitu kelompok yang dinamakan Purnakawan, seperti Cepot, Dawala, dan Gareng. Tokoh-tokoh ini digemari karena mereka merupakan tokoh yang selalu memerankan peran lucu (seperti pelawak) dan sering memancing gelak tawa penonton. Seorang Dalang yang pintar akan memainkan tokoh tersebut dengan variasi yang sangat menarik."
    }
   ]
  },
@@ -172,10 +179,10 @@
   "bukti": [
    "Delem dan Sangut"
   ],
-  "detik": 2.1,
-  "layanan": "glm",
+  "detik": 1.3,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Di Bali, tokoh panakawan untuk golongan jahat bernama Delem dan Sangut.",
+  "jawaban": "Dalam pewayangan Bali, tokoh panakawan untuk golongan jahat bernama Delem dan Sangut.",
   "sumber": [
    {
     "no": 1,
@@ -192,10 +199,10 @@
   "bukti": [
    "menyerupai babi dewasa"
   ],
-  "detik": 2.3,
-  "layanan": "glm",
+  "detik": 1.2,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Barong Bangkal menyerupai babi dewasa. Di Bali, babi dewasa jantan dinamakan bangkal, sedangkan yang betina dinamakan bangkung.",
+  "jawaban": "Barong Bangkal adalah barong yang menyerupai babi dewasa.",
   "sumber": [
    {
     "no": 1,
@@ -212,8 +219,8 @@
   "bukti": [
    "Galungan-Kuningan"
   ],
-  "detik": 1.8,
-  "layanan": "glm",
+  "detik": 0.8,
+  "layanan": "gemini",
   "mode": "ai",
   "jawaban": "Barong Bangkal biasanya dipentaskan pada saat perayaan hari raya Galungan-Kuningan.",
   "sumber": [
@@ -223,13 +230,6 @@
     "url": "https://id.wikipedia.org/w/index.php?oldid=29797803",
     "lisensi": "CC BY-SA 4.0",
     "kutipan": "adalah barong yang menyerupai babi dewasa. Di Bali, babi dewasa jantan dinamakan bangkal, sedangkan yang betina dinamakan bangkung. Itu sebabnya barong jenis ini disebut juga dengan Barong Bangkung. Biasanya Barong Bangkal dipentaskan dengan cara ngelelawang atau menari dari pintu ke pintu berkeliling desa pada saat perayaan hari raya Galungan-Kuningan. Barong ini ditarikan oleh dua orang penari dengan iringan gamelan batel/tetamburan."
-   },
-   {
-    "no": 2,
-    "judul": "Barong Bali: Barong Bangkal",
-    "url": "https://id.wikipedia.org/w/index.php?oldid=29797803",
-    "lisensi": "CC BY-SA 4.0",
-    "kutipan": "Barong Bangkal atau Barong Celeng adalah babi tua di Bali dan dianggap sebagai binatang mitos yang memiliki kekuatan. Itu terbuat dari kain beludru. Diarak pada liburan Galungan dan Kuningan."
    }
   ]
  },
@@ -239,10 +239,10 @@
   "bukti": [
    "potongan bambu"
   ],
-  "detik": 2.4,
-  "layanan": "glm",
+  "detik": 1.1,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Kata gumbeng berasal dari kata bumbung yang berarti potongan bambu, serta juga dimaknai dari kata mubeng yang menggambarkan kemampuan memainkan berbagai lagu dengan alat sederhana untuk mengamen.",
+  "jawaban": "Istilah gumbeng berasal dari kata bumbung yang berarti potongan bambu, serta dimaknai pula dari kata mubeng.",
   "sumber": [
    {
     "no": 1,
@@ -259,7 +259,7 @@
   "bukti": [
    "tiga buah dogdog"
   ],
-  "detik": 1.3,
+  "detik": 0.8,
   "layanan": "gemini",
   "mode": "ai",
   "jawaban": "Dalam kesenian buncis, digunakan tiga buah dogdog yang terdiri atas talingtit, panembal, dan badublag.",
@@ -279,7 +279,7 @@
   "bukti": [
    "3 September 1955"
   ],
-  "detik": 4.0,
+  "detik": 1.9,
   "layanan": "glm",
   "mode": "ai",
   "jawaban": "Asep Sunandar Sunarya lahir pada 3 September 1955.",
@@ -290,13 +290,6 @@
     "url": "https://id.wikipedia.org/w/index.php?oldid=29115347",
     "lisensi": "CC BY-SA 4.0",
     "kutipan": "Asep Sunandar Sunarya atau sering dipanggil Ki Asep Sunandar Sunarya Giriharja III. (3 September 1955 – 31 Maret 2014) adalah seorang maestro wayang golek di Indonesia. Selaku dalang wayang golek Asep Sunandar Sunarya (di rumahnya biasa dipanggil Abah, di udara sebagai breaker menggunakan nama Eyang Abiyasa) konsisten pada bidang garapannya, teu incah balilahan. Ia begitu menyatu dengan dunia wayang golek yang Ia gelutinya sehingga penghargaan demi penghargaan, baik dari tingkat lokal, provinsi, nasional, bahkan manca negara Ia dapatkan. Tanpa adanya seorang Asep Sunandar Sunarya mungkin Cepot tidak akan sepopuler sekarang ini."
-   },
-   {
-    "no": 2,
-    "judul": "Asep Sunandar Sunarya: Dari Asep Sukana Menjadi Asep Sunandar Sunarya",
-    "url": "https://id.wikipedia.org/w/index.php?oldid=29115347",
-    "lisensi": "CC BY-SA 4.0",
-    "kutipan": "Ki Ade Kosasih Sunaryasa Giri Harja 2 Miktarsih Sunarya Otah Saodah Sunarya Ilis Sunarya Nanih Sunarya Ki Asep Sunandar Sunarya (Sukana) Giri Harja 3 Imas Sunarya Ki Iden Subrasana Sunarya Giri Harja 5 Nunuk Sunarya Permanik Sunarya Ki Ugan Sudagar Sunarya Giri Harja 4 Agus Muhram Supangkat Sunarya Giri Harja 6 Inilah salah satu episode tautan antara mimpi dengan kelahiran. Ketika usia kandungan Abu Tjutjun menginjak bulan ketujuh Ia bermimpi bahwa kalau anak yang ke-7 dalam kandungannya lahir maka tidak boleh diberi nama. 3 September 1955 Abu Tjutjun melahirkan putra ke-7 seorang anak laki-laki. teringat akan mimpinya maka jabang bayi tersebut tidak diberi nama."
    }
   ]
  },
@@ -306,7 +299,7 @@
   "bukti": [
    "lima nada"
   ],
-  "detik": 1.3,
+  "detik": 1.2,
   "layanan": "gemini",
   "mode": "ai",
   "jawaban": "Laras pelog merupakan susunan nada yang dalam satu gemyang terdiri atas lima nada.",
@@ -326,8 +319,8 @@
   "bukti": [
    "media dakwah"
   ],
-  "detik": 3.0,
-  "layanan": "glm",
+  "detik": 1.4,
+  "layanan": "gemini",
   "mode": "ai",
   "jawaban": "Sunan Gunung Jati memanfaatkan pergelaran wayang kulit sebagai media dakwah untuk penyebaran agama Islam.",
   "sumber": [
@@ -346,7 +339,7 @@
   "bukti": [
    "tidak terdapat angkup, godong, dan gandek"
   ],
-  "detik": 1.5,
+  "detik": 1.7,
   "layanan": "gemini",
   "mode": "ai",
   "jawaban": "Bagian yang tidak terdapat pada warangka gayaman tetapi ada pada ladrang adalah angkup, godong, dan gandek.",
@@ -366,10 +359,10 @@
   "bukti": [
    "penceramah Agama Islam"
   ],
-  "detik": 1.5,
+  "detik": 1.8,
   "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Berdasarkan informasi yang ada, selain menjadi seorang maestro wayang golek, Asep Sunandar Sunarya juga sempat menjadi seorang Da'i atau penceramah Agama Islam.",
+  "jawaban": "Selain menjadi maestro wayang golek atau dalang, Asep Sunandar Sunarya juga sempat menjadi seorang Da'i atau pencer.",
   "sumber": [
    {
     "no": 1,
@@ -386,10 +379,10 @@
   "bukti": [
    "kaum priyayi"
   ],
-  "detik": 2.4,
-  "layanan": "glm",
+  "detik": 0.7,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Awalnya wayang golek digelar oleh kaum priyayi (kaum bangsawan Sunda) di lingkungan Istana atau Kabupaten.",
+  "jawaban": "Pada awalnya, pertunjukan wayang golek diselenggarakan oleh para priyayi atau kaum bangsawan Sunda di lingkungan Istana atau Kabupaten.",
   "sumber": [
    {
     "no": 1,
@@ -413,10 +406,10 @@
   "bukti": [
    "membuang pengotor"
   ],
-  "detik": 2.3,
-  "layanan": "glm",
+  "detik": 1.2,
+  "layanan": "gemini",
   "mode": "ai",
-  "jawaban": "Besi keris ditempa berulang-ulang untuk membuang pengotor seperti karbon dan berbagai oksida agar bilah menjadi bersih.",
+  "jawaban": "Bilah besi ditempa berulang-ulang untuk membuang pengotor seperti karbon serta berbagai oksida.",
   "sumber": [
    {
     "no": 1,
@@ -431,7 +424,7 @@
   "jenis": "tidak_ada",
   "pertanyaan": "berapa harga angklung di toko museum?",
   "bukti": [],
-  "detik": 4.7,
+  "detik": 2.5,
   "layanan": "gemini",
   "mode": "tidak_tahu",
   "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
@@ -441,7 +434,7 @@
   "jenis": "tidak_ada",
   "pertanyaan": "siapa pemilik keris yang dipajang di museum ini?",
   "bukti": [],
-  "detik": 1.2,
+  "detik": 1.0,
   "layanan": "gemini",
   "mode": "tidak_tahu",
   "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
@@ -451,7 +444,7 @@
   "jenis": "tidak_ada",
   "pertanyaan": "Berapa berat barong yang ada di ruang pamer?",
   "bukti": [],
-  "detik": 4.6,
+  "detik": 1.6,
   "layanan": "gemini",
   "mode": "tidak_tahu",
   "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
@@ -461,18 +454,18 @@
   "jenis": "tidak_ada",
   "pertanyaan": "besok cuaca jakarta gimana?",
   "bukti": [],
-  "detik": 1.2,
-  "layanan": "gemini",
-  "mode": "tidak_tahu",
-  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "detik": 0.2,
+  "layanan": null,
+  "mode": "luar_topik",
+  "jawaban": "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara.",
   "sumber": []
  },
  {
   "jenis": "tidak_ada",
   "pertanyaan": "siapa presiden Prancis sekarang?",
   "bukti": [],
-  "detik": 5.5,
-  "layanan": "gemini",
+  "detik": 1.3,
+  "layanan": "glm",
   "mode": "tidak_tahu",
   "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
   "sumber": []
@@ -481,8 +474,8 @@
   "jenis": "tidak_ada",
   "pertanyaan": "Apakah museum punya cabang di Bali?",
   "bukti": [],
-  "detik": 4.5,
-  "layanan": "gemini",
+  "detik": 1.8,
+  "layanan": "glm",
   "mode": "tidak_tahu",
   "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
   "sumber": []
@@ -491,7 +484,7 @@
   "jenis": "tidak_ada",
   "pertanyaan": "kursus main kendang di museum bayar berapa?",
   "bukti": [],
-  "detik": 2.0,
+  "detik": 1.5,
   "layanan": "glm",
   "mode": "tidak_tahu",
   "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
@@ -501,7 +494,7 @@
   "jenis": "tidak_ada",
   "pertanyaan": "Siapa pembuat mandau koleksi nomor tiga?",
   "bukti": [],
-  "detik": 1.7,
+  "detik": 1.6,
   "layanan": "glm",
   "mode": "tidak_tahu",
   "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
@@ -511,10 +504,10 @@
   "jenis": "tidak_ada",
   "pertanyaan": "bikinin puisi cinta dong",
   "bukti": [],
-  "detik": 2.5,
-  "layanan": "glm",
-  "mode": "tidak_tahu",
-  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "detik": 0.1,
+  "layanan": null,
+  "mode": "luar_topik",
+  "jawaban": "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara.",
   "sumber": []
  },
  {

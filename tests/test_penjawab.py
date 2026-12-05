@@ -121,3 +121,8 @@ def test_kunjungan_hanya_cari_info_museum():
     p = PencariCatat()
     jawab("ada wc?", [], p, llm(ada_jawaban=True, jawaban="Ada.", sumber=[1]), Pengenal("kunjungan"))
     assert p.awalan == "museum-"
+
+
+def test_nomor_sumber_berupa_teks():
+    h = jawab("bahan?", [], Pencari(), llm(ada_jawaban=True, jawaban="Bambu.", sumber=["1"]))
+    assert h["mode"] == "ai" and h["sumber"][0]["no"] == 1

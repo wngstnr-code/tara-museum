@@ -1,0 +1,99 @@
+[
+ {
+  "jenis": "ulang",
+  "pertanyaan": "Mengapa bilah keris banyak yang berkelok-kelok?",
+  "bukti": [],
+  "detik": 1.0,
+  "layanan": "gemini",
+  "mode": "ai",
+  "jawaban": "Banyak keris sekarang yang bilahnya berkelok karena kelokan tersebut dianggap dapat membuat luka lawan menjadi lebih parah.",
+  "sumber": [
+   {
+    "no": 1,
+    "judul": "Kris: Bentuk dan makna bilah berkelok",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386962749",
+    "lisensi": "CC BY-SA 4.0",
+    "kutipan": "Bilah keris ada yang lurus dan ada yang berkelok. Lebih dari separuh keris dari masa sebelum modern berbilah lurus. Kebanyakan keris sekarang berbilah berkelok, dan kelokan itu dianggap membuat luka lawan lebih parah. Jumlah kelokan, yang disebut luk, selalu ganjil. Di Bali, keris dikaitkan dengan naga, sehingga bilah yang berkelok melambangkan gerak ular. Keris berkelok digambarkan seperti naga yang sedang bergerak, sedangkan keris lurus seperti naga yang sedang diam."
+   }
+  ]
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "kok gagang rencong bentuknya bengkok gitu ya?",
+  "bukti": [],
+  "detik": 2.8,
+  "layanan": "gemini",
+  "mode": "ai",
+  "jawaban": "Rencong Meucugek adalah jenis rencong yang pada gagangnya memiliki bentuk cugek, yaitu perekat dengan gagang yang melengkung 90 derajat.",
+  "sumber": [
+   {
+    "no": 1,
+    "judul": "Rencong: Ringkasan",
+    "url": "https://id.wikipedia.org/w/index.php?oldid=30023452",
+    "lisensi": "CC BY-SA 4.0",
+    "kutipan": "Rencong (Bahasa Aceh: rincông / reuncông) adalah senjata khas Suku Aceh. Rencong merupakan simbol identitas diri, keberanian, dan ketangguhan Suku Aceh. Ada beberapa jenis rencong. Pertama Rencong Pudoi yaitu Rencong yang belum sempurna pada bentuk gagangnya. Kedua Rencong Meukure yaitu Rencong yang diberi hiasan seperti gambar hewan, akar kayu, dan bunga di bagian mata pisaunya. Ketiga Rencong Meupucok yaitu Rencong yang di atas gagangnya ada sebuah pucuk yang biasanya terbuat dari emas. Keempat Rencong Meucugek, yaitu Rencong yang pada gagangnya ada suatu bentuk cugek (perekat dan bergagang lengkung 90 derajat)."
+   }
+  ]
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "mandau sama parang bedanya apa sih?",
+  "bukti": [],
+  "detik": 1.8,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "knp wayang kulit ditonton dr balik layar?",
+  "bukti": [],
+  "detik": 1.1,
+  "layanan": "gemini",
+  "mode": "ai",
+  "jawaban": "Dalam pertunjukan wayang kulit, bayangan tokoh memang diproyeksikan dari belakang ke layar kain yang disebut kelir agar bayangannya tampak hidup saat dalang menggerakkannya.",
+  "sumber": [
+   {
+    "no": 1,
+    "judul": "Wayang kulit: Cara pertunjukan dan bayangan",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388163020",
+    "lisensi": "CC BY-SA 4.0",
+    "kutipan": "Dalam pertunjukan wayang kulit, bayangan tokoh diproyeksikan dari belakang ke layar kain yang disebut kelir. Dalang menggerakkan wayang di antara lampu dan layar supaya bayangannya tampak hidup. Lampunya memakai minyak kelapa yang disebut blencong, atau lampu listrik pada masa sekarang. Batang pisang yang disebut gedebog diletakkan di antara layar dan dalang untuk menancapkan wayang. Pemain gamelan duduk di belakang dalang. Kata wayang dalam bahasa Jawa berarti bayangan atau bayang-bayang."
+   }
+  ]
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "siapa sih tokoh wayang golek yang paling terkenal?",
+  "bukti": [],
+  "detik": 1.8,
+  "layanan": "gemini",
+  "mode": "tidak_tahu",
+  "jawaban": "Maaf, aku tidak menemukan jawabannya di sumber museum. Silakan tanya petugas di meja informasi.",
+  "sumber": []
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "itu dibuat dari bambu apa?",
+  "riwayat": [
+   "angklung itu apa?"
+  ],
+  "bukti": [
+   "bambu hitam"
+  ],
+  "detik": 1.3,
+  "layanan": "gemini",
+  "mode": "ai",
+  "jawaban": "Angklung biasanya dibuat dari bambu hitam atau awi wulung dan bambu ater atau awi temen.",
+  "sumber": [
+   {
+    "no": 4,
+    "judul": "Angklung: Asal-usul",
+    "url": "https://id.wikipedia.org/w/index.php?oldid=29793306",
+    "lisensi": "CC BY-SA 4.0",
+    "kutipan": "Masyarakat Badui, yang dianggap sebagai sisa-sisa masyarakat Sunda asli, menerapkan angklung sebagai bagian dari ritual mengawali penanaman padi. Permainan angklung gubrag di Jasinga, Bogor adalah salah satu yang masih hidup sejak lebih dari 400 tahun lampau. Kemunculannya berawal dari ritus padi. Angklung diciptakan dan dimainkan untuk memikat Dewi Sri turun ke bumi agar tanaman padi rakyat tumbuh subur. Jenis bambu yang biasa digunakan sebagai alat musik tersebut adalah bambu hitam (awi wulung) dan bambu ater (awi temen), yang jika mengering berwarna kuning keputihan. Tiap nada dihasilkan dari bunyi tabung bambunya yang berbentuk bilah tiap ruas bambu dari ukuran kecil hingga besar."
+   }
+  ]
+ }
+]

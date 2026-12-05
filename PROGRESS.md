@@ -2,7 +2,7 @@
 
 Terakhir diperbarui: 5 Desember 2026
 
-**Posisi sekarang: tahap 5. Tara bertanya ke GLM dan Gemini bersamaan (30/30 benar, waktu tengah 2,1 detik). User sudah mencoba chat; perkenalan diri dan "museum apa" sudah diperbaiki. Pantauan: http://localhost:8001**
+**Posisi sekarang: tahap 4, soal latihan jenuh; menunggu keputusan user soal target 90%. Tahap 5 selesai.** Sebelumnya: tahap 5. Tara bertanya ke GLM dan Gemini bersamaan (30/30 benar, waktu tengah 2,1 detik). User sudah mencoba chat; perkenalan diri dan "museum apa" sudah diperbaiki. Pantauan: http://localhost:8001**
 
 Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 
@@ -65,6 +65,8 @@ Membuat Tara menemukan bacaan yang cocok dengan pertanyaan.
   - Soal AI: 110/120 · Soal manusia: 28/35
   - Target 90% (140/155) BELUM tercapai, kurang 2 soal
   - 4 soal manusia menanyakan fakta yang juga ada di soal latihan
+
+- [x] Mencoba 6 variasi (calon 20/30/40, tambahan hasil pencarian kata 0/5/10): soal latihan tidak berubah sama sekali (77/80, top-1 72, MRR 0,933). Soal latihan sudah jenuh, tidak bisa membedakan perbaikan.
 
 Selesai jika: sumber yang benar masuk 3 teratas pada 90% soal ujian (140 dari 155).
 

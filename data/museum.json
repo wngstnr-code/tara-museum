@@ -1,0 +1,34 @@
+{
+  "id": "museum",
+  "judul": "Info kunjungan Museum Nusantara Tara",
+  "benda": null,
+  "sumber": "data/museum.json",
+  "lisensi": "Buatan proyek",
+  "catatan": "Museum FIKTIF. Semua info kunjungan hanya untuk demo.",
+  "bagian": [
+    {
+      "judul": "Jam buka dan hari libur museum",
+      "teks": "Museum buka Selasa sampai Minggu pukul 09.00 sampai 16.00 WIB. Museum tutup setiap Senin. Jadi, jam operasional museum dimulai pukul 09.00 dan museum tutup pukul 16.00. Hari Senin adalah hari libur museum."
+    },
+    {
+      "judul": "Harga tiket masuk museum",
+      "teks": "Tiket dewasa Rp15.000 dan pelajar Rp7.500. Anak di bawah 5 tahun gratis. Harga ini adalah biaya masuk museum untuk satu orang."
+    },
+    {
+      "judul": "Aturan foto di museum",
+      "teks": "Pengunjung boleh memotret tanpa lampu kilat dan tanpa tripod. Kamera dan ponsel boleh dipakai untuk mengambil foto koleksi, tetapi flash harus dimatikan dan tripod tidak boleh dibawa."
+    },
+    {
+      "judul": "Fasilitas museum",
+      "teks": "Tersedia toilet, musala, loker, kursi roda, dan jalur landai. Toilet disebut juga kamar kecil atau WC. Musala adalah tempat ibadah untuk salat. Loker dipakai untuk menitipkan atau menyimpan tas dan barang. Kursi roda dapat dipakai pengunjung yang sulit berjalan, dan jalur landai memudahkan pengguna kursi roda."
+    },
+    {
+      "judul": "Jadwal tur pemandu museum",
+      "teks": "Tur bersama pemandu tersedia pukul 10.00 dan 14.00 tanpa biaya tambahan. Tur pagi dimulai pukul 10.00 dan tur siang pukul 14.00. Ikut tur gratis."
+    },
+    {
+      "judul": "Bantuan petugas museum",
+      "teks": "Petugas berada di meja informasi dekat pintu masuk. Pengunjung yang perlu bantuan atau ingin bertanya langsung kepada manusia dapat datang ke meja informasi."
+    }
+  ]
+}

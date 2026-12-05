@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pantauan Tara</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,sans-serif;background:#f6f3ed;color:#2b211a}
+.w{display:grid;grid-template-columns:280px minmax(0,1fr);max-width:1180px;margin:auto;gap:28px;padding:28px 20px}
+h1{font:600 24px Georgia,serif;margin:0 0 18px}h2{font-size:18px;margin:0}ol{list-style:none;padding:0;margin:0}ol li{padding:7px 0;border-bottom:1px solid #e3dccf}
+.belum{color:#8a7d70}.kini{font-weight:600;color:#7a3b22}small{color:#6d6156;font-weight:400;display:block}
+select{font:inherit;padding:6px;margin-bottom:14px;max-width:100%}.kepala{background:#fff;border:1px solid #e3dccf;border-radius:10px;padding:16px}
+progress{width:100%;height:12px;accent-color:#7a3b22}.r{background:#fff;border:1px solid #e3dccf;border-left:5px solid #999;border-radius:8px;padding:10px 14px;margin-top:8px;overflow-wrap:anywhere}
+.ai{border-left-color:#2f7d4f}.tidak_tahu{border-left-color:#c08a1e}.kutipan{border-left-color:#b3372b}.t{float:right;margin-left:10px;color:#6d6156}
+@media(max-width:760px){.w{grid-template-columns:1fr}}
+</style></head><body><div class="w"><aside><h1>Pantauan Tara</h1><ol id="tahap"></ol></aside>
+<main><select id="pilih" aria-label="Pilih pekerjaan"></select><div class="kepala"><h2 id="nama">Belum ada pekerjaan</h2><p id="info"></p><progress id="p" value="0" max="1"></progress><p id="sedang"></p></div><div id="baris"></div></main></div>
+<script>
+const $=x=>document.getElementById(x),el=(t,s,c)=>{const e=document.createElement(t);if(s!=null)e.textContent=s;if(c)e.className=c;return e};
+const nama={ai:'Dijawab AI',tidak_tahu:'Bilang tidak tahu',kutipan:'AI gagal, tampilkan kutipan'};let dipilih='',kunciLama='',terakhir='';
+$('pilih').onchange=()=>{dipilih=$('pilih').value;terakhir='';muat()};
+async function muat(){try{const d=await(await fetch('/api/pantau')).json();
+ $('tahap').replaceChildren(...d.tahap.map(t=>{const l=el('li',t.tanda+' '+t.nama,t.tanda==='🔄'?'kini':t.tanda==='⬜'?'belum':'');l.append(el('small',t.hasil));return l}));
+ const kunci=d.kerja.map(k=>k.id+k.status).join();
+ if(kunci!==kunciLama){kunciLama=kunci;$('pilih').replaceChildren(...[el('option','Pekerjaan terbaru'),...d.kerja.map(k=>el('option',new Date(k.mulai*1000).toLocaleTimeString('id')+' '+k.nama+' ('+k.status+')'))]);
+  [...$('pilih').options].forEach((o,i)=>o.value=i?d.kerja[i-1].id:'');$('pilih').value=dipilih}
+ const k=d.kerja.find(x=>x.id===dipilih)||d.kerja[0];if(!k)return;
+ const akhir=k.status==='berjalan'?Date.now()/1000:k.diperbarui;
+ $('nama').textContent=k.nama;$('info').textContent=`${k.baris.length} dari ${k.total} · ${k.status} · ${Math.round(akhir-k.mulai)} detik`;
+ $('p').max=k.total;$('p').value=k.baris.length;$('sedang').textContent=k.sedang;
+ const s=k.id+k.baris.length;if(s!==terakhir){terakhir=s;$('baris').replaceChildren(...[...k.baris].reverse().map(b=>{const r=el('div',null,'r '+b.tanda);r.append(el('span',b.detik+' dtk','t'),el('strong',b.judul),el('div',b.isi),el('small',nama[b.tanda]||b.tanda));return r}))}
+ }catch{$('sedang').textContent='Pantauan terputus, mencoba lagi…'}}
+muat();setInterval(muat,1000);
+</script></body></html>

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/mentah/
+data/foto/
+data/pantau/
+
+# catatan pribadi (nama penulis soal, jurnal belajar)
+SOAL-USER.md
+docs/jurnal.md

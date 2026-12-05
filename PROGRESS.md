@@ -2,7 +2,7 @@
 
 Terakhir diperbarui: 5 Desember 2026
 
-**Posisi sekarang: tahap 5. GLM-4.5-Flash jadi layanan utama (29/30 benar, waktu tengah 2,3 detik), Gemini cadangan. Menunggu user mencoba chat. Pantauan: http://localhost:8001**
+**Posisi sekarang: tahap 5. Tara bertanya ke GLM dan Gemini bersamaan (30/30 benar, waktu tengah 2,1 detik). User sudah mencoba chat; perkenalan diri dan "museum apa" sudah diperbaiki. Pantauan: http://localhost:8001**
 
 Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 
@@ -77,7 +77,10 @@ Membuat Tara menjawab dan menunjukkan sumbernya.
   - 30 soal baru dengan GLM: 20/20 terjawab benar, 9/10 ditolak benar, 1 gagal terbaca (sudah diperbaiki); waktu tengah 2,3 detik (Gemini 9,7)
   - 6 soal lama: keris, rencong, bambu, mandau-parang terjawab; wayang kulit dan tokoh wayang golek ditolak
   - Risiko: Z.ai mengumumkan GLM-4.5-Flash akan dipensiunkan; GLM-4.7-Flash sering sibuk
-- [x] Membuat halaman chat (belum dicoba user)
+- [x] Membuat halaman chat
+- [x] User mencoba chat: "kamu siapa" dan "ini museum apa" salah → ditambah info museum dan Tara
+  - Layanan kini dipanggil bersamaan, jawaban tercepat dipakai: 30 soal baru 30/30 benar, waktu tengah 2,1 detik, terlama 5,5
+  - Pencarian soal latihan tetap 77/80
 
 ## ⬜ 6. Pengenal maksud
 Melatih AI membedakan pertanyaan, sapaan, dan permintaan petugas.

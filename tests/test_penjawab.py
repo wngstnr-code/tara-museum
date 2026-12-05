@@ -1,6 +1,6 @@
 import json
 
-from tara.penjawab import TIDAK_TAHU, Berantai, LayananGagal, jawab, kueri
+from tara.penjawab import TIDAK_TAHU, Berantai, Berlomba, LayananGagal, jawab, kueri
 
 
 class Pencari:
@@ -64,3 +64,24 @@ def test_berantai_pindah_ke_cadangan():
         assert False
     except LayananGagal as e:
         assert "a: status 429" in str(e)
+
+
+def test_berlomba_pakai_yang_tercepat_dan_lewati_yang_gagal():
+    import time as t
+    class Lambat:
+        nama = "lambat"
+        def __call__(self, p, i): t.sleep(0.5); return "lambat"
+    class Cepat:
+        nama = "cepat"
+        def __call__(self, p, i): return "cepat"
+    class Mati:
+        nama = "mati"
+        def __call__(self, p, i): raise LayananGagal("status 429")
+    b = Berlomba(Lambat(), Cepat())
+    assert b("p", "i") == "cepat" and b.pemenang == "cepat"
+    assert Berlomba(Mati(), Lambat())("p", "i") == "lambat"
+    try:
+        Berlomba(Mati(), Mati())("p", "i")
+        assert False
+    except LayananGagal as e:
+        assert "mati: status 429" in str(e)

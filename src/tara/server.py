@@ -8,9 +8,9 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from tara.cari import Pencari
-from tara.penjawab import GLM, Berantai, Gemini, jawab
+from tara.penjawab import GLM, Berlomba, Gemini, jawab
 
-LLM = Berantai(GLM(), Gemini())  # GLM lebih cepat; Gemini cadangan
+LLM = Berlomba(GLM(), Gemini())  # tanya keduanya, pakai yang lebih dulu menjawab
 
 kunci = Lock()
 

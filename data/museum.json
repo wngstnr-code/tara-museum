@@ -29,6 +29,14 @@
     {
       "judul": "Bantuan petugas museum",
       "teks": "Petugas berada di meja informasi dekat pintu masuk. Pengunjung yang perlu bantuan atau ingin bertanya langsung kepada manusia dapat datang ke meja informasi."
+    },
+    {
+      "judul": "Tentang Museum Nusantara Tara",
+      "teks": "Museum Nusantara Tara adalah museum budaya Indonesia. Museum ini memamerkan sepuluh jenis benda budaya Nusantara: keris, rencong, mandau, angklung, gong, kendang, wayang kulit, wayang golek, barong, dan ondel-ondel. Koleksinya terdiri atas senjata tradisional, alat musik, wayang, dan tokoh pertunjukan. Museum ini museum apa? Museum budaya dan benda tradisional Indonesia."
+    },
+    {
+      "judul": "Tentang Tara, pemandu virtual",
+      "teks": "Tara adalah pemandu virtual Museum Nusantara Tara. Tara adalah program AI, bukan manusia. Tara menjawab pertanyaan pengunjung tentang koleksi museum dan info kunjungan, seperti jam buka, tiket, dan fasilitas. Jawaban Tara diambil dari bacaan museum, dan sumbernya ditunjukkan. Jika Tara tidak tahu, pengunjung diarahkan ke petugas di meja informasi. Siapa kamu? Aku Tara, pemandu virtual museum ini."
     }
   ]
 }

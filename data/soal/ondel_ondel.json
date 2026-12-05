@@ -1,0 +1,267 @@
+[
+ {
+  "id": "ondel_ondel-01",
+  "benda": "ondel_ondel",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tinggi",
+  "pertanyaan": "Berapa tinggi ondel-ondel?",
+  "bukti": [
+   "Tingginya sekitar 2,5 meter",
+   "tinggi sekitar 2,5 meter"
+  ],
+  "potongan": [
+   "en_ondel_ondel-3-0",
+   "ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-02",
+  "benda": "ondel_ondel",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "warna_wajah",
+  "pertanyaan": "Apa warna wajah ondel-ondel laki-laki dan perempuan?",
+  "bukti": [
+   "Wajah laki-laki dicat merah dan perempuan putih",
+   "laki-laki biasanya dicat dengan warna merah, sedangkan yang perempuan warna putih"
+  ],
+  "potongan": [
+   "en_ondel_ondel-3-0",
+   "ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-03",
+  "benda": "ondel_ondel",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "nama_lama_barongan",
+  "pertanyaan": "Dulu ondel-ondel katanya punya nama lain ya? Apa tuh?",
+  "bukti": [
+   "dahulu disebut barongan",
+   "Awalnya ia juga dikenal dengan sebutan \"barongan\""
+  ],
+  "potongan": [
+   "en_ondel_ondel-0-0",
+   "ondel_ondel-1-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-04",
+  "benda": "ondel_ondel",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "lagu_benyamin",
+  "pertanyaan": "Ondel-ondel jadi ngetop gara-gara lagu siapa sih?",
+  "bukti": [
+   "ketika Benyamin Sueb membawakan lagu \"Ondel-ondel\" pada tahun 1971"
+  ],
+  "potongan": [
+   "ondel_ondel-1-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-05",
+  "benda": "ondel_ondel",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "kerangka_bambu",
+  "pertanyaan": "Kerangka ondel-ondel dibuat dari bhan apa?",
+  "bukti": [
+   "kerangkanya dari bambu",
+   "dibuat dari anyaman bambu"
+  ],
+  "potongan": [
+   "en_ondel_ondel-3-0",
+   "ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-06",
+  "benda": "ondel_ondel",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "hiasan_kembang_kelape",
+  "pertanyaan": "Hiasan di atas kepala boneka raksasa Betawi itu namanya apa?",
+  "bukti": [
+   "Hiasan kepalanya disebut kembang kelape"
+  ],
+  "potongan": [
+   "en_ondel_ondel-3-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-07",
+  "benda": "ondel_ondel",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "wajah_ramah_gubernur",
+  "pertanyaan": "Gubernur Jakarta yang mana yang membuat wajah boneka raksasa Betawi menjadi lebih ramah?",
+  "bukti": [
+   "Pada masa Gubernur Ali Sadikin, wajahnya dibuat lebih ramah."
+  ],
+  "potongan": [
+   "en_ondel_ondel-2-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-08",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "catatan_pertama",
+  "pertanyaan": "Catatan pertama tentang ondel-ondel diduga berasal dari siapa?",
+  "bukti": [
+   "Catatan pertamanya diduga dari pedagang Inggris William Scot"
+  ],
+  "potongan": [
+   "en_ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-09",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "sesaji_pembuat",
+  "pertanyaan": "Sesaji apa yang diberikan pembuat ondel-ondel sebelum mulai bekerja menurut tradisi?",
+  "bukti": [
+   "sesaji berupa dupa, kembang tujuh rupa, dan bubur"
+  ],
+  "potongan": [
+   "en_ondel_ondel-4-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-10",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "musik_pengiring",
+  "pertanyaan": "Irama musik apa yang biasanya mengiringi ondel-ondel?",
+  "bukti": [
+   "biasanya diiringi dengan irama gambang kromong dan tanjidor"
+  ],
+  "potongan": [
+   "ondel_ondel-2-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-11",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "mata_melotot",
+  "pertanyaan": "Ondel-ondel jaman dulu yang serem itu matanya kayak gimana?",
+  "bukti": [
+   "mata melotot"
+  ],
+  "potongan": [
+   "en_ondel_ondel-1-0",
+   "ondel_ondel-1-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-12",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "diarak_mengamen",
+  "pertanyaan": "Sekarang ondel-ondel sering diarak buat apa, selain meramaikan pesta?",
+  "bukti": [
+   "diarak untuk mengamen"
+  ],
+  "potongan": [
+   "ondel_ondel-1-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-13",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "rambut_ijuk",
+  "pertanyaan": "Rambut ondel-ondel itu dibuat dari apa sih?",
+  "bukti": [
+   "rambut kepala dibuat dari ijuk"
+  ],
+  "potongan": [
+   "ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-14",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "pencak_bunga_kembang",
+  "pertanyaan": "Pncak silat yang ikut mengiringi pementasan ondel-ondel namanya apa?",
+  "bukti": [
+   "Pencak Bunga Kembang"
+  ],
+  "potongan": [
+   "ondel_ondel-2-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-15",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "jumlah_gong_pengiring",
+  "pertanyaan": "Berapa gong yang ada dalam rombongan pengiring ondel-ondel?",
+  "bukti": [
+   "1 buah gong yang dimainkan oleh 1 orang"
+  ],
+  "potongan": [
+   "ondel_ondel-2-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-16",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "serupa_di_bali",
+  "pertanyaan": "Kesenian Bali berupa sepasang boneka besar apa yang bentuknya mirip boneka raksasa Betawi?",
+  "bukti": [
+   "barong landung di Bali",
+   "Melihat Barong Landung, kamu mungkin teringat dengan Ondel-ondel",
+   "bentuknya mirip dengan Ondel-ondel Betawi"
+  ],
+  "potongan": [
+   "en_ondel_ondel-5-0",
+   "barong_bali-4-0",
+   "barong_bali-16-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-17",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "serupa_di_pasundan",
+  "pertanyaan": "Di Pasundan, apa nama kesenian yang mirip boneka raksasa Betawi?",
+  "bukti": [
+   "badawang di Pasundan"
+  ],
+  "potongan": [
+   "en_ondel_ondel-5-0"
+  ]
+ },
+ {
+  "id": "ondel_ondel-18",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "penyakit_cacar_air",
+  "pertanyaan": "Penyakit apa yang konon dijauhkan dari kampung oleh boneka raksasa Betawi menurut sebagian warga?",
+  "bukti": [
+   "melindungi kampung dari penyakit seperti cacar air"
+  ],
+  "potongan": [
+   "en_ondel_ondel-1-0"
+  ]
+ }
+]

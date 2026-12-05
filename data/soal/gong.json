@@ -1,0 +1,256 @@
+[
+ {
+  "id": "gong-01",
+  "benda": "gong",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "bentuk_pencu",
+  "pertanyaan": "Apa nama bulatan di bagian tengah gong yang menjadi tempat memukulnya?",
+  "bukti": [
+   "mempunyai bulatan di tengah (pencu) untuk ditabuh"
+  ],
+  "potongan": [
+   "gong-1-0"
+  ]
+ },
+ {
+  "id": "gong-02",
+  "benda": "gong",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "nada_dikerok",
+  "pertanyaan": "Bagaimana cara memperbaiki nada gong yang belum sesuai setelah ditempa?",
+  "bukti": [
+   "gong dikerok sehingga lapisan perunggunya menjadi lebih tipis"
+  ],
+  "potongan": [
+   "gong-0-0"
+  ]
+ },
+ {
+  "id": "gong-03",
+  "benda": "gong",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "dibuat_pertama",
+  "pertanyaan": "Kalau bikin satu set gamelan, alat mana sih yang dibuat duluan biar nada alat lain ngikutin?",
+  "bukti": [
+   "Gong ageng biasanya dibuat pertama, dan nada alat gamelan lain mengikutinya"
+  ],
+  "potongan": [
+   "en_gong_ageng-2-0"
+  ]
+ },
+ {
+  "id": "gong-04",
+  "benda": "gong",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "sesaji_gong_ageng",
+  "pertanyaan": "Gong ageng itu sering dikasih sesaji apa aja sih?",
+  "bukti": [
+   "sering diberi sesaji berupa bunga, makanan, atau dupa"
+  ],
+  "potongan": [
+   "en_gong_ageng-1-0"
+  ]
+ },
+ {
+  "id": "gong-05",
+  "benda": "gong",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "palang_gayor",
+  "pertanyaan": "Gong digntung pada palng yang disebut apa?",
+  "bukti": [
+   "digantung pada sebuah palang (gayor)"
+  ],
+  "potongan": [
+   "gong-1-0"
+  ]
+ },
+ {
+  "id": "gong-06",
+  "benda": "gong",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "mahal_retak",
+  "pertanyaan": "Kenapa pembuatan alat gamelan berukuran raksasa itu menghabiskan biaya dan waktu paling banyak?",
+  "bukti": [
+   "Pembuatannya paling mahal dan lama karena gong bisa retak dan harus dituang ulang."
+  ],
+  "potongan": [
+   "en_gong_ageng-2-0"
+  ]
+ },
+ {
+  "id": "gong-07",
+  "benda": "gong",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "suara_rendah",
+  "pertanyaan": "Suara alat gamelan paling besar itu terdengar seperti apa?",
+  "bukti": [
+   "Suara gong ageng sangat rendah, seperti guruh atau gulungan ombak."
+  ],
+  "potongan": [
+   "en_gong_ageng-3-0"
+  ]
+ },
+ {
+  "id": "gong-08",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "nada_dasar_delft",
+  "pertanyaan": "Berapa nada dasar salah satu gong koleksi Museum Nusantara di Delft?",
+  "bukti": [
+   "terukur bernada dasar 44,5 Hz"
+  ],
+  "potongan": [
+   "en_gong_ageng-3-0"
+  ]
+ },
+ {
+  "id": "gong-09",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "pemukul_bendha",
+  "pertanyaan": "Apa nama pemukul yang dipakai untuk menabuh gong besar?",
+  "bukti": [
+   "Gong besar ditabuh menggunakan pemukul yang disebut bendha"
+  ],
+  "potongan": [
+   "gong_besar-0-0"
+  ]
+ },
+ {
+  "id": "gong-10",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "istilah_gongan",
+  "pertanyaan": "Apa sebutan bagian besar lagu gamelan yang ditandai oleh gong ageng?",
+  "bukti": [
+   "Gong ini menandai bagian besar lagu yang disebut gongan."
+  ],
+  "potongan": [
+   "en_gong_ageng-3-0"
+  ]
+ },
+ {
+  "id": "gong-11",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "gong_suwukan",
+  "pertanyaan": "Ada gong yang lebih kecil buat bagian lagu yang lebih pendek, namanya apa ya?",
+  "bukti": [
+   "Gong suwukan atau siyem lebih kecil, umumnya bernada lebih tinggi, dan dipakai untuk bagian lebih pendek."
+  ],
+  "potongan": [
+   "en_gong_ageng-3-0"
+  ]
+ },
+ {
+  "id": "gong-12",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "penanda_acara",
+  "pertanyaan": "Kalau gong dipukul sekali sendirian, biasanya itu tandanya apa?",
+  "bukti": [
+   "penabuhan gong secara tunggal juga menjadi penanda dimulainya suatu acara"
+  ],
+  "potongan": [
+   "gong-1-0"
+  ]
+ },
+ {
+  "id": "gong-13",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "urutan_suwuk",
+  "pertanyaan": "Pas lagu gamelan mau berakhir, gong besar bunyi duluan atau barengan sama yang lain?",
+  "bukti": [
+   "Pada bagian suwuk, gong besar dibunyikan terlebih dahulu, kemudian diikuti oleh satu pukulan serentak oleh semua perangkat gamelan yang lain."
+  ],
+  "potongan": [
+   "gong_besar-0-0"
+  ]
+ },
+ {
+  "id": "gong-14",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "nada_terbentuk",
+  "pertanyaan": "Kapan nada gong baru terbentk setelah ditempa?",
+  "bukti": [
+   "Nada gong baru terbentuk setelah dibilas dan dibersihkan."
+  ],
+  "potongan": [
+   "gong-0-0"
+  ]
+ },
+ {
+  "id": "gong-15",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "persebaran_asia",
+  "pertanyaan": "Gong ini alat musik pukul yang terknal di kawasan mana?",
+  "bukti": [
+   "alat musik pukul yang terkenal di Asia Tenggara dan Asia Timur"
+  ],
+  "potongan": [
+   "gong-0-0"
+  ]
+ },
+ {
+  "id": "gong-16",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "kenong_kethuk_ukuran",
+  "pertanyaan": "Dua instrumen gamelan apa yang bentuknya mirip alat pukul besar bergantung, tetapi lebih kecil dari itu dan lebih besar dari bonang?",
+  "bukti": [
+   "berukuran lebih kecil dibandingkan gong dan lebih besar daripada bonang"
+  ],
+  "potongan": [
+   "gamelan_jawa-10-0"
+  ]
+ },
+ {
+  "id": "gong-17",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "paling_besar",
+  "pertanyaan": "Instrumen mana yang ukurannya paling besar dalam seperangkat gamelan?",
+  "bukti": [
+   "gong terbesar dalam gamelan Jawa dan Bali",
+   "memiliki ukuran paling besar"
+  ],
+  "potongan": [
+   "en_gong_ageng-0-0",
+   "gong_besar-0-0"
+  ]
+ },
+ {
+  "id": "gong-18",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "gong_besi_murah",
+  "pertanyaan": "Selain logam yang lazim, bahan apa yang membuat alat gamelan raksasa ini lebih murah?",
+  "bukti": [
+   "Ada juga gong dari besi yang lebih murah."
+  ],
+  "potongan": [
+   "en_gong_ageng-2-0"
+  ]
+ }
+]

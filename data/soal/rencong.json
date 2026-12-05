@@ -1,0 +1,268 @@
+[
+ {
+  "id": "rencong-01",
+  "benda": "rencong",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "bentuk_huruf_l",
+  "pertanyaan": "Menyerupai huruf apakah bentuk rencong?",
+  "bukti": [
+   "Rencong berbentuk agak seperti huruf L."
+  ],
+  "potongan": [
+   "en_rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-02",
+  "benda": "rencong",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "sultan_pertama",
+  "pertanyaan": "Sejak pemerintahan sultan siapa rencong digunakan di Kesultanan Aceh?",
+  "bukti": [
+   "sejak masa pemerintahan Sultan Ali Mughayat Syah",
+   "sejak pemerintahan Sultan Ali Mughayat Syah"
+  ],
+  "potongan": [
+   "rencong-1-0",
+   "tari_rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-03",
+  "benda": "rencong",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "julukan_aceh",
+  "pertanyaan": "Aceh dijuluki apa sih, yang pakai nama senjata khasnya?",
+  "bukti": [
+   "Aceh dijuluki Tanah Rencong.",
+   "menjuluki Aceh sebagai \"Tanah Rencong\""
+  ],
+  "potongan": [
+   "en_rencong-2-0",
+   "rencong-3-1"
+  ]
+ },
+ {
+  "id": "rencong-04",
+  "benda": "rencong",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "rencong_emas_museum",
+  "pertanyaan": "Rencong emas punya Sultan Aceh bisa dilihat di museum mana?",
+  "bukti": [
+   "Rencong emas milik Sultan Aceh dapat kita jumpai di Museum Sejarah Aceh"
+  ],
+  "potongan": [
+   "rencong-1-0"
+  ]
+ },
+ {
+  "id": "rencong-05",
+  "benda": "rencong",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "panjang_bilah",
+  "pertanyaan": "Berapa panjng bilah rencong?",
+  "bukti": [
+   "dengan panjang sekitar 10 sampai 50 cm"
+  ],
+  "potongan": [
+   "en_rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-06",
+  "benda": "rencong",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "simbol_bismillah",
+  "pertanyaan": "Bentuk senjata khas Aceh itu dipercaya mewakili simbol apa dalam agama Islam?",
+  "bukti": [
+   "bentuk dari Rencong mewakili simbol dari Bismillah"
+  ],
+  "potongan": [
+   "rencong-3-1"
+  ]
+ },
+ {
+  "id": "rencong-07",
+  "benda": "rencong",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "pembuat_pertama",
+  "pertanyaan": "Siapa yang pertama kali membuat senjata khas Aceh itu?",
+  "bukti": [
+   "pembuat pertamanya sampai saat ini belum diketahui"
+  ],
+  "potongan": [
+   "rencong-1-0"
+  ]
+ },
+ {
+  "id": "rencong-08",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "bahan_bangsawan",
+  "pertanyaan": "Dari bahan apa rencong milik sultan dan bangsawan dibuat?",
+  "bukti": [
+   "bilah emas berukir ayat Al-Qur'an dan sarung gading",
+   "untuk Sultan terbuat dari emas yang berukirkan sekutip ayat-ayat suci Al-Qur'an",
+   "biasanya terbuat dari emas dan sarungnya terbuat dari gading"
+  ],
+  "potongan": [
+   "en_rencong-1-0",
+   "rencong-3-0",
+   "tari_rencong-0-1"
+  ]
+ },
+ {
+  "id": "rencong-09",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "simbol_pernikahan",
+  "pertanyaan": "Apa makna pemakaian rencong saat pernikahan adat Aceh?",
+  "bukti": [
+   "simbolisasi dari keberanian dari seorang lelaki dalam memimpin keluarga setelah menikah"
+  ],
+  "potongan": [
+   "rencong-2-0"
+  ]
+ },
+ {
+  "id": "rencong-10",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "pengusul_unesco",
+  "pertanyaan": "Lembaga mana yang mengusulkan rencong menjadi warisan budaya dunia UNESCO?",
+  "bukti": [
+   "diusulkan menjadi Warisan Karya Budaya Dunia UNESCO oleh Balai Pelestarian Nilai Budaya (BPNB) Aceh"
+  ],
+  "potongan": [
+   "rencong-3-1"
+  ]
+ },
+ {
+  "id": "rencong-11",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "sarung_rakyat",
+  "pertanyaan": "Rencong yang dipakai orang biasa itu sarungnya dari apa?",
+  "bukti": [
+   "sarungnya terbuat dari kayu atau tanduk kerbau",
+   "sarung kayu atau tanduk kerbau"
+  ],
+  "potongan": [
+   "tari_rencong-0-1",
+   "en_rencong-1-0"
+  ]
+ },
+ {
+  "id": "rencong-12",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "diselipkan_di_pinggang",
+  "pertanyaan": "Rencong biasanya diselipkan di bagian badan sebelah mana?",
+  "bukti": [
+   "Rencong diselipkan pada ikat pinggang",
+   "selalu diselipkan di pinggang Sultan Aceh",
+   "diselipkan dipinggan Sultan Aceh"
+  ],
+  "potongan": [
+   "en_rencong-0-0",
+   "rencong-1-0",
+   "tari_rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-13",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "jenis_pudoi",
+  "pertanyaan": "Rencong Pudoi itu yang kayak gimana?",
+  "bukti": [
+   "Rencong Pudoi yaitu Rencong yang belum sempurna pada bentuk gagangnya"
+  ],
+  "potongan": [
+   "rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-14",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "jenis_meukure",
+  "pertanyaan": "Rencong Meukre itu diberi hiasan apa di mata pisaunya?",
+  "bukti": [
+   "Rencong Meukure yaitu Rencong yang diberi hiasan seperti gambar hewan, akar kayu, dan bunga di bagian mata pisaunya"
+  ],
+  "potongan": [
+   "rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-15",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "sakral_mendesak",
+  "pertanyaan": "Rencong dianggap sakral dan hanya dipakai dalam keadan apa?",
+  "bukti": [
+   "hanya dipakai dalam keadaan mendesak"
+  ],
+  "potongan": [
+   "en_rencong-2-0"
+  ]
+ },
+ {
+  "id": "rencong-16",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "jenis_meupucok",
+  "pertanyaan": "Jenis senjata khas Aceh apa yang di atas gagangnya ada pucuk yang biasanya dari emas?",
+  "bukti": [
+   "Rencong Meupucok yaitu Rencong yang di atas gagangnya ada sebuah pucuk yang biasanya terbuat dari emas"
+  ],
+  "potongan": [
+   "rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-17",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "inspirasi_tari",
+  "pertanyaan": "Tari tradisional Aceh yang memakai senjata khas daerah itu terinspirasi dari perjuangan siapa?",
+  "bukti": [
+   "terinspirasi pada perjuangan perempuan Aceh melawan penjajahan"
+  ],
+  "potongan": [
+   "tari_rencong-0-0"
+  ]
+ },
+ {
+  "id": "rencong-18",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "jenis_meucugek",
+  "pertanyaan": "Jenis senjata khas Aceh apa yang gagangnya melengkung 90 derajat?",
+  "bukti": [
+   "Rencong Meucugek, yaitu Rencong yang pada gagangnya ada suatu bentuk cugek (perekat dan bergagang lengkung 90 derajat)"
+  ],
+  "potongan": [
+   "rencong-0-0"
+  ]
+ }
+]

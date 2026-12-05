@@ -1,0 +1,255 @@
+[
+ {
+  "id": "keris-01",
+  "benda": "keris",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "unesco_keris",
+  "pertanyaan": "Sejak tahun berapa keris diakui UNESCO sebagai Warisan Budaya Dunia Non-Bendawi?",
+  "bukti": [
+   "Keris telah terdaftar dan diakui oleh UNESCO sebagai Warisan Budaya Dunia Non-Bendawi Manusia yang berasal dari Indonesia sejak 2005"
+  ],
+  "potongan": [
+   "keris-0-2"
+  ]
+ },
+ {
+  "id": "keris-02",
+  "benda": "keris",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tiga_bagian_utama",
+  "pertanyaan": "Apa saja tiga bagian utama sebuah keris?",
+  "bukti": [
+   "Keris atau dhuwung terdiri dari tiga bagian utama, yaitu bilah (wilah atau daun keris), ganja (\"penopang\"), dan hulu keris"
+  ],
+  "potongan": [
+   "keris-6-0"
+  ]
+ },
+ {
+  "id": "keris-03",
+  "benda": "keris",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "waktu_perawatan",
+  "pertanyaan": "kapan sih biasanya keris dimandiin tiap tahun?",
+  "bukti": [
+   "Perawatan keris dalam tradisi Jawa dilakukan setiap tahun, biasanya pada bulan Muharram/Sura"
+  ],
+  "potongan": [
+   "keris-5-5"
+  ]
+ },
+ {
+  "id": "keris-04",
+  "benda": "keris",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "gagang_dukacita",
+  "pertanyaan": "gagang keris diarahin ke mana kalau dipakai ke acara dukacita?",
+  "bukti": [
+   "posisi Kureban justru menjadikannya menghadap ke kiri",
+   "Ketika memakai keris dengan posisi seperti ini, maka orang tersebut biasanya sedang menghadiri acara dukacita"
+  ],
+  "potongan": [
+   "keris-4-2"
+  ]
+ },
+ {
+  "id": "keris-05",
+  "benda": "keris",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "meteorit_pamor",
+  "pertanyaan": "meteorit apa yg terkenal jadi bahan pamor kerris, namnya apa?",
+  "bukti": [
+   "Batu meteorit yang terkenal adalah meteorit Prambanan"
+  ],
+  "potongan": [
+   "keris-5-0"
+  ]
+ },
+ {
+  "id": "keris-06",
+  "benda": "keris",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "larutan_penuaan",
+  "pertanyaan": "Larutan apa yang dipakai pandai logam Jawa agar bilah menjadi lebih keras seperti baja?",
+  "bukti": [
+   "Penyepuhan (\"menuakan logam\") dilakukan dengan memasukkan bilah ke dalam campuran belerang, garam, dan perasan jeruk nipis (disebut kamalan)"
+  ],
+  "potongan": [
+   "keris-5-3"
+  ]
+ },
+ {
+  "id": "keris-07",
+  "benda": "keris",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "gagang_sulawesi",
+  "pertanyaan": "Hewan apa yang tergambar pada gagang belati tradisional dari Sulawesi?",
+  "bukti": [
+   "Pegangan keris Sulawesi menggambarkan burung laut"
+  ],
+  "potongan": [
+   "keris-7-1"
+  ]
+ },
+ {
+  "id": "keris-08",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "hadiah_prasasti_ponorogo",
+  "pertanyaan": "Menurut Prasasti Ponorogo tahun 901 M, hadiah apa saja yang diberikan kepada warga dan tamu undangan?",
+  "bukti": [
+   "diberi hadiah berupa makanan beraneka ragam dari daging hingga ikan laut, keris, kain, dan emas"
+  ],
+  "potongan": [
+   "keris-2-0"
+  ]
+ },
+ {
+  "id": "keris-09",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "prasasti_karangtengah",
+  "pertanyaan": "Pada tahun berapa Prasasti Karangtengah di Temanggung menyebut istilah keris?",
+  "bukti": [
+   "prasasti Karangtengah di Temanggung, Jawa Tengah berangka tahun 824 Masehi menyebut istilah \"keris\" dalam suatu daftar peralatan"
+  ],
+  "potongan": [
+   "keris-2-1"
+  ]
+ },
+ {
+  "id": "keris-10",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "senjata_petani_sunda",
+  "pertanyaan": "Menurut naskah Sanghyang Siksa Kandang Karesian, senjata apa saja yang dimiliki kaum petani di Kerajaan Sunda?",
+  "bukti": [
+   "senjata untuk kaum petani adalah kujang, baliung, patik, kored, dan pisau sadap"
+  ],
+  "potongan": [
+   "keris-3-3"
+  ]
+ },
+ {
+  "id": "keris-11",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "letak_keris_bali",
+  "pertanyaan": "orang Bali nyelipin keris di mana sih, depan atau belakang?",
+  "bukti": [
+   "Untuk orang Bali keris diletakkan di punggung belakang"
+  ],
+  "potongan": [
+   "keris-4-3"
+  ]
+ },
+ {
+  "id": "keris-12",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "pendok_topengan",
+  "pertanyaan": "pendok yang belahannya cuma di tengah namanya apa ya?",
+  "bukti": [
+   "pendok topengan yang belahannya hanya terletak di tengah"
+  ],
+  "potongan": [
+   "keris-8-4"
+  ]
+ },
+ {
+  "id": "keris-13",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "keris_kamardikan",
+  "pertanyaan": "keris buatan pandai keris zaman sekarang disebutnya apa sih?",
+  "bukti": [
+   "Keris-keris yang dibuat oleh para pandai keris sekarang dikenal sebagai keris kamardikan"
+  ],
+  "potongan": [
+   "keris-10-4"
+  ]
+ },
+ {
+  "id": "keris-14",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "relief_candi_sukuh",
+  "pertanyaan": "Relief di candi mana yg menggambarkan empu sedang membuat kerris?",
+  "bukti": [
+   "salah satu relief di Candi Sukuh yang merupakan tempat pemujaan dari masa akhir Majapahit, dengan gamblang menunjukkan seorang empu tengah membuat keris"
+  ],
+  "potongan": [
+   "keris-3-0"
+  ]
+ },
+ {
+  "id": "keris-15",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "penjelajah_portugis",
+  "pertanyaan": "Penjelajah Portugis abad ke-16 yg menulis Suma Oriental dan mencatat kebiasan lelaki Jawa membawa keris itu siapa namanya?",
+  "bukti": [
+   "Tome Pires, penjelajah Portugis dari abad ke-16"
+  ],
+  "potongan": [
+   "keris-3-4"
+  ]
+ },
+ {
+  "id": "keris-16",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "keris_kalawijen",
+  "pertanyaan": "Apa sebutan senjata tikam Jawa yang kelokannya lebih dari tiga belas dan tidak termasuk pusaka istana?",
+  "bukti": [
+   "Keris yang berluk lebih dari 13 disebut keris Kalawijen atau Palawijan"
+  ],
+  "potongan": [
+   "keris-9-7"
+  ]
+ },
+ {
+  "id": "keris-17",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "minyak_wangi_bilah",
+  "pertanyaan": "Apa saja bahan minyak wangi tradisional untuk melindungi bilah pusaka Jawa dari karat?",
+  "bukti": [
+   "Minyak pewangi ini secara tradisional menggunakan minyak melati atau minyak cendana yang diencerkan pada minyak kelapa"
+  ],
+  "potongan": [
+   "keris-5-6"
+  ]
+ },
+ {
+  "id": "keris-18",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "kedudukan_senjata_terakhir",
+  "pertanyaan": "Bagaimana kedudukan senjata tikam khas Jawa ini dibanding pedang, tombak, dan panah?",
+  "bukti": [
+   "Keris bagi orang Jawa adalah senjata pemungkas/terakhir setelah pedang, tombak, dan panah"
+  ],
+  "potongan": [
+   "keris-0-0"
+  ]
+ }
+]

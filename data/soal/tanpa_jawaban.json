@@ -1,0 +1,602 @@
+[
+ {
+  "id": "tanpa_jawaban-01",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_01",
+  "pertanyaan": "Berapa harga tiket untuk turis asing?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-02",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_02",
+  "pertanyaan": "bisa bayar pake qris ga?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-03",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_03",
+  "pertanyaan": "Apakah museum punya tempat parkir bus?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-04",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_04",
+  "pertanyaan": "ada wifi gratis ngga?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-05",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_05",
+  "pertanyaan": "Siapa nama direktur museum ini?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-06",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_06",
+  "pertanyaan": "toko suvenirnya sebelah mana?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-07",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_07",
+  "pertanyaan": "Di mana saya bisa membeli makan siang?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-08",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_08",
+  "pertanyaan": "boleh bawa kucing ga?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-09",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_09",
+  "pertanyaan": "Berapa jumlah pengunjung museum tahun lalu?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-10",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_10",
+  "pertanyaan": "Museum ini dibangun tahun berapa?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-11",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_11",
+  "pertanyaan": "Siapa presiden Indonesia sekarang?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-12",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_12",
+  "pertanyaan": "besok hujan ga ya?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-13",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_13",
+  "pertanyaan": "Tolong kerjakan PR matematika saya.",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-14",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_14",
+  "pertanyaan": "resep rendang gimana?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-15",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_15",
+  "pertanyaan": "Berapa kurs dolar hari ini?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-16",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_16",
+  "pertanyaan": "skor bola semalem brp?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-17",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_17",
+  "pertanyaan": "Kapan kereta terakhir ke Bandung berangkat?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-18",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_18",
+  "pertanyaan": "rekomendasi hp 3 jutaan dong",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-19",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_19",
+  "pertanyaan": "Siapa penemu telepon?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-20",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_20",
+  "pertanyaan": "cara benerin laptop lemot",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-21",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_21",
+  "pertanyaan": "Berapa berat keris yang dipajang di ruangan ini?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-22",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_22",
+  "pertanyaan": "Siapa pemilik terakhir rencong di museum ini?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-23",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_23",
+  "pertanyaan": "mandau di sini dibeli brp?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-24",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_24",
+  "pertanyaan": "Angklung koleksi museum ini dibuat siapa?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-25",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_25",
+  "pertanyaan": "Dari mana museum mendapat gongnya?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-26",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_26",
+  "pertanyaan": "Wayang kulit di museum ini umurnya berapa tahun?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-27",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_27",
+  "pertanyaan": "Wayang golek di sini boleh dipinjam buat acara sekolah?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-28",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_28",
+  "pertanyaan": "barong yg dipajang di sini berapa kilo?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-29",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_29",
+  "pertanyaan": "Siapa yang menyumbangkan ondel-ondel ke museum ini?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-30",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_30",
+  "pertanyaan": "kendang di ruangan ini nomor koleksinya berapa?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-31",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_31",
+  "pertanyaan": "Apakah samurai Jepang memakai katana?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-32",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_32",
+  "pertanyaan": "Apa bahan pembuat gitar listrik?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-33",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_33",
+  "pertanyaan": "Siapa pelukis Mona Lisa?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-34",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_34",
+  "pertanyaan": "piramida mesir dibangun kapan?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-35",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_35",
+  "pertanyaan": "Apa fungsi bumerang suku Aborigin?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-36",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_36",
+  "pertanyaan": "Bagaimana cara memainkan biola?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-37",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_37",
+  "pertanyaan": "Sejarah tari Saman bagaimana?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-38",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_38",
+  "pertanyaan": "Siapa arsitek Monas?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-39",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_39",
+  "pertanyaan": "candi Prambanan tiketnya brp?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-40",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_40",
+  "pertanyaan": "Apa isi prasasti Yupa?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-41",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_41",
+  "pertanyaan": "Kapan museum mengadakan konser?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-42",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_42",
+  "pertanyaan": "Bisakah menikah di museum ini?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-43",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_43",
+  "pertanyaan": "lowongan kerja di museum ada ga?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-44",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_44",
+  "pertanyaan": "Nomor telepon museum berapa?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-45",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_45",
+  "pertanyaan": "alamat museumnya di mana?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-46",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_46",
+  "pertanyaan": "ada diskon buat rombongan 50 orang?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-47",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_47",
+  "pertanyaan": "Apakah ada ruang menyusui?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-48",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_48",
+  "pertanyaan": "museum ada lift ga?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-49",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_49",
+  "pertanyaan": "Boleh makan di ruang pamer?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-50",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_50",
+  "pertanyaan": "Apakah tersedia tur bahasa Jepang?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-51",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_51",
+  "pertanyaan": "tolong bookingin tiket pesawat",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-52",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_52",
+  "pertanyaan": "Apa obat sakit gigi?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-53",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_53",
+  "pertanyaan": "Ramalan zodiakku hari ini apa?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-54",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_54",
+  "pertanyaan": "ajarin bikin website",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-55",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_55",
+  "pertanyaan": "Berapa jarak bumi ke bulan?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-56",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_56",
+  "pertanyaan": "film bioskop minggu ini apa",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-57",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "tj_57",
+  "pertanyaan": "Siapa juara dunia catur saat ini?",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-58",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tj_58",
+  "pertanyaan": "harga emas hari ini",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-59",
+  "benda": "tanpa_jawaban",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "tj_59",
+  "pertanyaan": "Terjemahkan buku ini ke bahasa Prancis.",
+  "bukti": [],
+  "potongan": []
+ },
+ {
+  "id": "tanpa_jawaban-60",
+  "benda": "tanpa_jawaban",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "tj_60",
+  "pertanyaan": "gimana cara daftar sim?",
+  "bukti": [],
+  "potongan": []
+ }
+]

@@ -1,0 +1,282 @@
+[
+ {
+  "id": "museum-01",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "jam_buka",
+  "pertanyaan": "Pukul berapa museum mulai buka?",
+  "bukti": [
+   "pukul 09.00 sampai 16.00 WIB"
+  ],
+  "potongan": [
+   "museum-0-0"
+  ]
+ },
+ {
+  "id": "museum-02",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "hari_libur",
+  "pertanyaan": "libur hari apa sih museumnya?",
+  "bukti": [
+   "Museum tutup setiap Senin"
+  ],
+  "potongan": [
+   "museum-0-0"
+  ]
+ },
+ {
+  "id": "museum-03",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "harga_dewasa",
+  "pertanyaan": "Orang umur 30 tahun bayar berapa untuk masuk?",
+  "bukti": [
+   "Tiket dewasa Rp15.000"
+  ],
+  "potongan": [
+   "museum-1-0"
+  ]
+ },
+ {
+  "id": "museum-04",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "lampu_kilat",
+  "pertanyaan": "bole pake flesh gak pas foto?",
+  "bukti": [
+   "tanpa lampu kilat"
+  ],
+  "potongan": [
+   "museum-2-0"
+  ]
+ },
+ {
+  "id": "museum-05",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "toilet",
+  "pertanyaan": "Apakah di museum tersedia toilet?",
+  "bukti": [
+   "Tersedia toilet"
+  ],
+  "potongan": [
+   "museum-3-0"
+  ]
+ },
+ {
+  "id": "museum-06",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "musala",
+  "pertanyaan": "Ada tempat salat di sini?",
+  "bukti": [
+   "musala"
+  ],
+  "potongan": [
+   "museum-3-0"
+  ]
+ },
+ {
+  "id": "museum-07",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "jam_tur",
+  "pertanyaan": "tur pemandunya jam berapa aja?",
+  "bukti": [
+   "pukul 10.00 dan 14.00"
+  ],
+  "potongan": [
+   "museum-4-0"
+  ]
+ },
+ {
+  "id": "museum-08",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "lokasi_petugas",
+  "pertanyaan": "Kalau butuh dibantu orang langsung, harus ke sebelah mana?",
+  "bukti": [
+   "meja informasi dekat pintu masuk"
+  ],
+  "potongan": [
+   "museum-5-0"
+  ]
+ },
+ {
+  "id": "museum-09",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "loker",
+  "pertanyaan": "ada lokr buat nyimpen tas?",
+  "bukti": [
+   "loker"
+  ],
+  "potongan": [
+   "museum-3-0"
+  ]
+ },
+ {
+  "id": "museum-10",
+  "benda": "museum",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "harga_tur",
+  "pertanyaan": "Apakah tur bersama pemandu dikenai biaya tambahan?",
+  "bukti": [
+   "tanpa biaya tambahan"
+  ],
+  "potongan": [
+   "museum-4-0"
+  ]
+ },
+ {
+  "id": "museum-11",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "jam_tutup",
+  "pertanyaan": "Paling sore boleh berkunjung sampai kapan?",
+  "bukti": [
+   "pukul 09.00 sampai 16.00 WIB"
+  ],
+  "potongan": [
+   "museum-0-0"
+  ]
+ },
+ {
+  "id": "museum-12",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "buka_minggu",
+  "pertanyaan": "hari minggu buka ga?",
+  "bukti": [
+   "Museum buka Selasa sampai Minggu"
+  ],
+  "potongan": [
+   "museum-0-0"
+  ]
+ },
+ {
+  "id": "museum-13",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "harga_pelajar",
+  "pertanyaan": "Berapa harga tiket masuk untuk pelajar?",
+  "bukti": [
+   "pelajar Rp7.500"
+  ],
+  "potongan": [
+   "museum-1-0"
+  ]
+ },
+ {
+  "id": "museum-14",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "anak_kecil",
+  "pertanyaan": "Adik saya masih balita, perlu beli karcis?",
+  "bukti": [
+   "Anak di bawah 5 tahun gratis"
+  ],
+  "potongan": [
+   "museum-1-0"
+  ]
+ },
+ {
+  "id": "museum-15",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "boleh_foto",
+  "pertanyaan": "bolh motret koleksi ga ya?",
+  "bukti": [
+   "boleh memotret"
+  ],
+  "potongan": [
+   "museum-2-0"
+  ]
+ },
+ {
+  "id": "museum-16",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "tripod",
+  "pertanyaan": "bawa tripod boleh ngga?",
+  "bukti": [
+   "tanpa tripod"
+  ],
+  "potongan": [
+   "museum-2-0"
+  ]
+ },
+ {
+  "id": "museum-17",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "kursi_roda",
+  "pertanyaan": "Nenek susah jalan, bisa pinjam alat bantu duduk beroda?",
+  "bukti": [
+   "kursi roda"
+  ],
+  "potongan": [
+   "museum-3-0"
+  ]
+ },
+ {
+  "id": "museum-18",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "jalur_landai",
+  "pertanyaan": "Apakah tersedia jalur landai?",
+  "bukti": [
+   "jalur landai"
+  ],
+  "potongan": [
+   "museum-3-0"
+  ]
+ },
+ {
+  "id": "museum-19",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "tur_siang",
+  "pertanyaan": "tur yg siang jm brp?",
+  "bukti": [
+   "14.00"
+  ],
+  "potongan": [
+   "museum-4-0"
+  ]
+ },
+ {
+  "id": "museum-20",
+  "benda": "museum",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "hari_buka_awal",
+  "pertanyaan": "dalam seminggu bukanya mulai hari apa?",
+  "bukti": [
+   "Museum buka Selasa sampai Minggu"
+  ],
+  "potongan": [
+   "museum-0-0"
+  ]
+ }
+]

@@ -1,0 +1,261 @@
+[
+ {
+  "id": "wayang_golek-01",
+  "benda": "wayang_golek",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "arti_golek",
+  "pertanyaan": "Apa makna kata golek sebagai kata benda?",
+  "bukti": [
+   "sebagai kata benda golek bermakna boneka kayu"
+  ],
+  "potongan": [
+   "wayang_golek-1-1"
+  ]
+ },
+ {
+  "id": "wayang_golek-02",
+  "benda": "wayang_golek",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "asal_kata_wayang",
+  "pertanyaan": "Dari kata apakah istilah wayang berasal, dan apa artinya?",
+  "bukti": [
+   "Wayang sendiri berasal dari kata wayangan yang artinya adalah bayangan"
+  ],
+  "potongan": [
+   "wayang_golek-1-0"
+  ]
+ },
+ {
+  "id": "wayang_golek-03",
+  "benda": "wayang_golek",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "sinden_1920",
+  "pertanyaan": "sejak kapan sih pertunjukan wayang golek mulai diiringi sinden?",
+  "bukti": [
+   "Sejak 1920-an, selama pertunjukan wayang golek diiringi oleh sinden"
+  ],
+  "potongan": [
+   "wayang_golek-0-1"
+  ]
+ },
+ {
+  "id": "wayang_golek-04",
+  "benda": "wayang_golek",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "acara_televisi",
+  "pertanyaan": "wayang golek pernah tampil di acara tv apa yang tayang di NET?",
+  "bukti": [
+   "Bukan Sekadar Wayang di NET"
+  ],
+  "potongan": [
+   "wayang_golek-7-0"
+  ]
+ },
+ {
+  "id": "wayang_golek-05",
+  "benda": "wayang_golek",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "cat_pewarna",
+  "pertanyaan": "Cat apa yang dipakai untuk mewarnai dan menggmabar mata serta alis pada kepala wayang golek?",
+  "bukti": [
+   "digunakan cat duko"
+  ],
+  "potongan": [
+   "wayang_golek-3-7"
+  ]
+ },
+ {
+  "id": "wayang_golek-06",
+  "benda": "wayang_golek",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "bahan_pohon",
+  "pertanyaan": "Bahan pohon apa yang dipakai untuk mengukir boneka pertunjukan dari tanah Sunda ini?",
+  "bukti": [
+   "Wayang golek terbuat dari kayu Albasia atau kayu Lame"
+  ],
+  "potongan": [
+   "wayang_golek-3-6"
+  ]
+ },
+ {
+  "id": "wayang_golek-07",
+  "benda": "wayang_golek",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "tokoh_oleh_oleh",
+  "pertanyaan": "Tokoh pasangan dari epik apa yang lazim dibuat jadi oleh-oleh bagi pelancong?",
+  "bukti": [
+   "tokoh pasangan Rama dan Shinta"
+  ],
+  "potongan": [
+   "wayang_golek-4-1",
+   "wayang_golek-6-3"
+  ]
+ },
+ {
+  "id": "wayang_golek-08",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "pelopor_bupati",
+  "pertanyaan": "Bupati Bandung yang manakah yang menjadi pelopor wayang golek di Jawa Barat?",
+  "bukti": [
+   "dipelopori oleh Bupati Bandung Wiranatakusumah III",
+   "Wiranata Koesoemah III (Bupati Bandung ke-6)"
+  ],
+  "potongan": [
+   "wayang_golek-0-0",
+   "wayang_golek-3-7"
+  ]
+ },
+ {
+  "id": "wayang_golek-09",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "alasan_cepak",
+  "pertanyaan": "Mengapa wayang golek papak di Cirebon disebut juga wayang cepak?",
+  "bukti": [
+   "wayang cepak karena bentuk kepalanya datar",
+   "disebut demikian karena memiliki bentuk kepala yang datar"
+  ],
+  "potongan": [
+   "wayang_golek-2-1",
+   "wayang_golek-2-3"
+  ]
+ },
+ {
+  "id": "wayang_golek-10",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "kode_etik_tanggal",
+  "pertanyaan": "Kapan kode etik pedalangan Sapta Sila dirumuskan oleh para seniman pedalangan Jawa Barat?",
+  "bukti": [
+   "pada tanggal 28 Februari 1964 di Bandung"
+  ],
+  "potongan": [
+   "wayang_golek-3-10"
+  ]
+ },
+ {
+  "id": "wayang_golek-11",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "perajin_tegal",
+  "pertanyaan": "siapa sih perajin asal Tegal yang diminta bupati Bandung bikin wayang golek yang mukanya mirip manusia?",
+  "bukti": [
+   "salah seorang perajin wayang kulit bernama Ki Darman",
+   "menugaskan Ki Darman seorang pegiat wayang kulit asal Tegal"
+  ],
+  "potongan": [
+   "wayang_golek-3-8",
+   "wayang_golek-3-2"
+  ]
+ },
+ {
+  "id": "wayang_golek-12",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "jalan_daendels",
+  "pertanyaan": "wayang golek jadi nyebar ke seluruh Jawa Barat setelah dibuka jalan apa?",
+  "bukti": [
+   "setelah dibukanya De Grote Postweg (Jalan Raya Daendels)"
+  ],
+  "potongan": [
+   "wayang_golek-3-8"
+  ]
+ },
+ {
+  "id": "wayang_golek-13",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "lakon_biasa",
+  "pertanyaan": "lakon yang biasanya dimainin di wayang golek itu jenis apa?",
+  "bukti": [
+   "lakon yang biasa dipertunjukan adalah lakon carangan"
+  ],
+  "potongan": [
+   "wayang_golek-5-1"
+  ]
+ },
+ {
+  "id": "wayang_golek-14",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "wayang_pakuan",
+  "pertanyaan": "Cerita apa yang dibawakan wayang golek pakaun?",
+  "bukti": [
+   "kisah-kisah legenda Priangan seperti Sangkuriang"
+  ],
+  "potongan": [
+   "wayang_golek-3-9"
+  ]
+ },
+ {
+  "id": "wayang_golek-15",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "jumlah_wayang_purwo",
+  "pertanyaan": "Berapa jumlah wayang purwo buatan Sunan Kudus pada awal abad ke-16, mneurut Ismunandar?",
+  "bukti": [
+   "sejumlah 70 buah"
+  ],
+  "potongan": [
+   "wayang_golek-2-2"
+  ]
+ },
+ {
+  "id": "wayang_golek-16",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "cerita_menak",
+  "pertanyaan": "Boneka kayu jenis menak membawakan kisah tentang tokoh siapa?",
+  "bukti": [
+   "Wayang golek menak dengan cerita Amir Hamzah"
+  ],
+  "potongan": [
+   "wayang_golek-3-5"
+  ]
+ },
+ {
+  "id": "wayang_golek-17",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "arti_ruwat",
+  "pertanyaan": "Apa arti ngaruat, salah satu fungsi pertunjukan ini bagi masyarakat?",
+  "bukti": [
+   "ngaruat (ruwat), yaitu membersihkan dari kecelakaan (marabahaya)"
+  ],
+  "potongan": [
+   "wayang_golek-5-2"
+  ]
+ },
+ {
+  "id": "wayang_golek-18",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "inovasi_kepala",
+  "pertanyaan": "Gerakan khas apa yang bisa dilakukan boneka Cepot hasil inovasi dalang terkenal itu?",
+  "bukti": [
+   "menciptakan wayang Cepot yang bisa mangguk-mangguk"
+  ],
+  "potongan": [
+   "asep_sunandar-0-1"
+  ]
+ }
+]

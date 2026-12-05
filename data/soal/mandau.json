@@ -1,0 +1,260 @@
+[
+ {
+  "id": "mandau-01",
+  "benda": "mandau",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "sarung_kumpang",
+  "pertanyaan": "Apa nama sarung bilah mandau?",
+  "bukti": [
+   "Kumpang adalah sarung bilah mandau."
+  ],
+  "potongan": [
+   "mandau-1-0"
+  ]
+ },
+ {
+  "id": "mandau-02",
+  "benda": "mandau",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "abad_penggunaan",
+  "pertanyaan": "Sejak abad berapa mandau digunakan secara menyeluruh?",
+  "bukti": [
+   "penggunaanya secara menyeluruh dimulai pada abad 17 - 18"
+  ],
+  "potongan": [
+   "mandau-0-0"
+  ]
+ },
+ {
+  "id": "mandau-03",
+  "benda": "mandau",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "lambang_daerah",
+  "pertanyaan": "Mandau itu muncul di lambang provinsi mana aja sih?",
+  "bukti": [
+   "Mandau muncul pada lambang Kalimantan Timur, Kalimantan Barat, dan Kalimantan Tengah."
+  ],
+  "potongan": [
+   "en_mandau-2-0"
+  ]
+ },
+ {
+  "id": "mandau-04",
+  "benda": "mandau",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "arti_ambang",
+  "pertanyaan": "Ambang itu apaan sih, kok katanya mirip mandau?",
+  "bukti": [
+   "Ambang adalah sebutan bagi mandau yang terbuat dari besi biasa."
+  ],
+  "potongan": [
+   "mandau-2-0"
+  ]
+ },
+ {
+  "id": "mandau-05",
+  "benda": "mandau",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "sebutan_kenyah",
+  "pertanyaan": "Suku Kenyh menyebut mandau dengan nama apa?",
+  "bukti": [
+   "baieng pada Kenyah"
+  ],
+  "potongan": [
+   "en_mandau-0-0"
+  ]
+ },
+ {
+  "id": "mandau-06",
+  "benda": "mandau",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "lebih_tua_dari_mandau",
+  "pertanyaan": "Senjata tikam Dayak Ngaju mana yang diyakini sudah ada lebih awal daripada pedang khas Dayak yang lebih terkenal?",
+  "bukti": [
+   "Duhung diyakini sebagai senjata tertua sebelum kemunculan mandau",
+   "Dohong dianggap memiliki usia lebih tua dibanding Mandau"
+  ],
+  "potongan": [
+   "duhung-0-0",
+   "duhung-0-2"
+  ]
+ },
+ {
+  "id": "mandau-07",
+  "benda": "mandau",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "komoditas_mahakam",
+  "pertanyaan": "Di kawasan sungai mana pedang Dayak dulu diperdagangkan, menurut catatan penjelajah Eropa?",
+  "bukti": [
+   "Di Daerah Aliran Sungai Mahakam ketika itu, mandau dijadikan komoditas dagang"
+  ],
+  "potongan": [
+   "mandau-0-1"
+  ]
+ },
+ {
+  "id": "mandau-08",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "sebutan_lun_bawang",
+  "pertanyaan": "Apa sebutan mandau pada suku Lun Bawang?",
+  "bukti": [
+   "bandau pada Lun Bawang"
+  ],
+  "potongan": [
+   "en_mandau-0-0"
+  ]
+ },
+ {
+  "id": "mandau-09",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "bentuk_bilah_efektif",
+  "pertanyaan": "Untuk keperluan apa bentuk mandau yang melebar di bagian atas dan tebal di pangkal sangat efektif?",
+  "bukti": [
+   "senjata ini efektif digunakan untuk menerobos hutan belantara"
+  ],
+  "potongan": [
+   "mandau-0-0"
+  ]
+ },
+ {
+  "id": "mandau-10",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "ikatan_tempuser",
+  "pertanyaan": "Apa nama ikatan dari anyaman rotan pada sarung mandau?",
+  "bukti": [
+   "tempuser undang, yaitu ikatan yang terbuat dari anyaman uei (rotan)"
+  ],
+  "potongan": [
+   "mandau-1-0"
+  ]
+ },
+ {
+  "id": "mandau-11",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "motif_beda_kelompok",
+  "pertanyaan": "Motif ukiran gagang dan sarung mandau itu sama di semua suku nggak sih?",
+  "bukti": [
+   "motifnya berbeda pada tiap kelompok"
+  ],
+  "potongan": [
+   "en_mandau-1-0"
+  ]
+ },
+ {
+  "id": "mandau-12",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "ukiran_asoq",
+  "pertanyaan": "Ukiran asoq di mandau itu gambar makhluk apa?",
+  "bukti": [
+   "asoq (siluman anjing setegah macan)"
+  ],
+  "potongan": [
+   "mandau-0-2"
+  ]
+ },
+ {
+  "id": "mandau-13",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "pemakaian_kini",
+  "pertanyaan": "Sekarang mandau lebih sering dipakai buat apa?",
+  "bukti": [
+   "Mandau kini terutama dipakai dalam upacara."
+  ],
+  "potongan": [
+   "en_mandau-2-0"
+  ]
+ },
+ {
+  "id": "mandau-14",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "bahan_meteorit",
+  "pertanyaan": "Selain besi khusus seperti mantikei, bilah mandau bisa dibuat dari bahan apa dari luar bumi?",
+  "bukti": [
+   "bahkan meteorite"
+  ],
+  "potongan": [
+   "mandau-0-2"
+  ]
+ },
+ {
+  "id": "mandau-15",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "penjelajah_tromp",
+  "pertanyaan": "Penjelajah Erpa abad 19 siapa yang membandingkan ukiran tanduk rusa gagang mandau dengan ukiran gading Cina?",
+  "bukti": [
+   "tutur S.W Tromp"
+  ],
+  "potongan": [
+   "mandau-0-1"
+  ]
+ },
+ {
+  "id": "mandau-16",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "bilah_cekung_cembung",
+  "pertanyaan": "Bagaimana lengkungan kedua sisi bilah pedang khas Dayak itu?",
+  "bukti": [
+   "Bilah mandau cembung di satu sisi dan agak cekung di sisi lain",
+   "sisi cekung cembung pada bilah"
+  ],
+  "potongan": [
+   "en_mandau-1-0",
+   "mandau-0-0"
+  ]
+ },
+ {
+  "id": "mandau-17",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "pisau_raut",
+  "pertanyaan": "Perkakas kecil apa yang sering menyertai pedang Dayak itu untuk meraut?",
+  "bukti": [
+   "Mandau sering disertai pisau raut.",
+   "berisi pisau penyerut dan kayu gading"
+  ],
+  "potongan": [
+   "en_mandau-1-0",
+   "mandau-1-0"
+  ]
+ },
+ {
+  "id": "mandau-18",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "julukan_eropa",
+  "pertanyaan": "Julukan apa yang diberikan penjelajah Eropa dahulu kepada senjata khas Dayak ini?",
+  "bukti": [
+   "Pedang Kesatria Dayak Para Pemburu Kepala"
+  ],
+  "potongan": [
+   "mandau-0-0"
+  ]
+ }
+]

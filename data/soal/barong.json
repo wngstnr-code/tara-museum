@@ -1,0 +1,254 @@
+[
+ {
+  "id": "barong-01",
+  "benda": "barong",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "wujud_terkenal",
+  "pertanyaan": "Sosok barongan yang paling terkenal dan dipuja digambarkan berkepala hewan apa?",
+  "bukti": [
+   "yang paling terkenal dan dipuja dari semuanya adalah figur makhluk berkaki empat atau berkaki dua dengan kepala singa"
+  ],
+  "potongan": [
+   "barong-0-0"
+  ]
+ },
+ {
+  "id": "barong-02",
+  "benda": "barong",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "masuk_unesco",
+  "pertanyaan": "tarian barong masuk daftar warisan budaya UNESCO itu kapan sih?",
+  "bukti": [
+   "Pada bulan Desember 2015, tarian Barongan, bersama dengan delapan tarian rakyat Bali lainnya dimasukkan dalam pendahuluan Daftar Warisan Budaya Takbenda Manusia Indonesia oleh UNESCO"
+  ],
+  "potongan": [
+   "barong-2-2"
+  ]
+ },
+ {
+  "id": "barong-03",
+  "benda": "barong",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "sebutan_penari_ket",
+  "pertanyaan": "Apa sebutan bagi penari yang membawakan Barong Ket?",
+  "bukti": [
+   "Barong Ket ditarikan oleh dua orang penari yang disebut Juru Saluk atau Juru Bapang"
+  ],
+  "potongan": [
+   "barong_bali-2-1"
+  ]
+ },
+ {
+  "id": "barong-04",
+  "benda": "barong",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "perwujudan_landung",
+  "pertanyaan": "Barong Landung itu perwujudan siapa menurut kepercayan umat Hindu Bali?",
+  "bukti": [
+   "Umat Hindu Bali memercayai bahwa Barong Landung ini adalah replika perwujuan Prabu Jaya Pangus dengan istrinya Kang Cing Wie dari Tiongkok"
+  ],
+  "potongan": [
+   "barong_landung-0-0"
+  ]
+ },
+ {
+  "id": "barong-05",
+  "benda": "barong",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "bahan_topeng_brutuk",
+  "pertanyaan": "Topeng dalam tarian langka di Trunyan yang penarinya membawa cambuk dibuat dari apa?",
+  "bukti": [
+   "Topeng barong ini terbuat dari batok kelapa"
+  ],
+  "potongan": [
+   "barong_bali-9-0"
+  ]
+ },
+ {
+  "id": "barong-06",
+  "benda": "barong",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "tokoh_game_monster",
+  "pertanyaan": "Dalam gim monster digital, tokoh apa yang namanya terinspirasi dari makhluk pelindung bertopeng singa dari Bali?",
+  "bukti": [
+   "yang mempunyai karakter bernama Baromon (atau Baronmon) yang dinamakan menurut Barongan Bali"
+  ],
+  "potongan": [
+   "barong-2-4"
+  ]
+ },
+ {
+  "id": "barong-07",
+  "benda": "barong",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "rangda_ratu_leak",
+  "pertanyaan": "rangda musuhnya barong itu ratunya siapa sih?",
+  "bukti": [
+   "Rangda adalah ratu dari para leak dalam mitologi Bali"
+  ],
+  "potongan": [
+   "rangda-0-0"
+  ]
+ },
+ {
+  "id": "barong-08",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "sebaran_gajah",
+  "pertanyaan": "Di daerah mana saja Barong Gajah dapat ditemukan?",
+  "bukti": [
+   "Barong Gajah terdapat di daerah Gianyar, Tabanan, Badung dan Bangli"
+  ],
+  "potongan": [
+   "barong_bali-7-0"
+  ]
+ },
+ {
+  "id": "barong-09",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "lakon_kedingkling",
+  "pertanyaan": "Cerita apa yang menjadi lakon cuplikan dalam pementasan Barong Kedingkling?",
+  "bukti": [
+   "cerita yang dibawakannya pun adalah lakon cuplikan dari cerita Ramayana"
+  ],
+  "potongan": [
+   "barong_bali-6-0"
+  ]
+ },
+ {
+  "id": "barong-10",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "kebudayaan_pra_hindu",
+  "pertanyaan": "Tari Barong merupakan peninggalan kebudayaan dari masa apa?",
+  "bukti": [
+   "Tari Barong merupakan peninggalan kebudayaan pra-Hindu"
+  ],
+  "potongan": [
+   "tari_barong-1-0"
+  ]
+ },
+ {
+  "id": "barong-11",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "lokasi_asu_sakral",
+  "pertanyaan": "barong asu yang sakral itu adanya di desa mana di Buleleng?",
+  "bukti": [
+   "Barong Asu sangat sakral ada di Pacung, Buleleng"
+  ],
+  "potongan": [
+   "barong_bali-14-0"
+  ]
+ },
+ {
+  "id": "barong-12",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "lubang_perut_landung",
+  "pertanyaan": "penari barong landung ngeliat ke luar lewat mana sih?",
+  "bukti": [
+   "Ada sebuah lubang di bagian perut barong sebagai celah pandangan sang penari"
+  ],
+  "potongan": [
+   "barong_bali-4-0"
+  ]
+ },
+ {
+  "id": "barong-13",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "ukiran_penjaga",
+  "pertanyaan": "kenapa ukiran barong sering dipasang di pintu masuk rumah?",
+  "bukti": [
+   "sering ditempatkan di dinding, pintu masuk rumah, atau institusi publik sebagai penjaga melawan kekuatan jahat"
+  ],
+  "potongan": [
+   "barong-2-0"
+  ]
+ },
+ {
+  "id": "barong-14",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "gamelan_ket",
+  "pertanyaan": "Tarian Barong Ket diirngi gamelan apa?",
+  "bukti": [
+   "Tari Barong Ket diiringi dengan gamelan Semar Pagulingan"
+  ],
+  "potongan": [
+   "barong_bali-2-2"
+  ]
+ },
+ {
+  "id": "barong-15",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "asal_kata_barong",
+  "pertanyaan": "Kata barong berasl dari kata bahruang, artinya apa?",
+  "bukti": [
+   "Kata Barong berasal dari kata bahruang yang berarti beruang"
+  ],
+  "potongan": [
+   "tari_barong-1-0"
+  ]
+ },
+ {
+  "id": "barong-16",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "tempat_simpan_topeng",
+  "pertanyaan": "Secara tradisional, di mana wajah-wajah sakral pemeran kebaikan dan keburukan dalam dramatari Bali itu ditaruh?",
+  "bukti": [
+   "topeng Barongan dan Rangda secara tradisional disimpan di Candi Hindu"
+  ],
+  "potongan": [
+   "barong-2-3"
+  ]
+ },
+ {
+  "id": "barong-17",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "pelengkap_macan",
+  "pertanyaan": "Seni teater tradisional apa yang kadang ikut tampil bersama sosok macan keliling desa?",
+  "bukti": [
+   "Adakalanya pementasan barong ini dilengkapi dengan dramatari semacam Arja (opera tradisional Bali)"
+  ],
+  "potongan": [
+   "barong_bali-5-0"
+  ]
+ },
+ {
+  "id": "barong-18",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "penari_brutuk",
+  "pertanyaan": "Siapa yang boleh menarikan tarian langka berkostum daun pisang kering di Trunyan?",
+  "bukti": [
+   "Penarinya adalah remaja yang telah disucikan"
+  ],
+  "potongan": [
+   "barong_bali-9-0"
+  ]
+ }
+]

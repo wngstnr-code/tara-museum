@@ -1,0 +1,256 @@
+[
+ {
+  "id": "kendang-01",
+  "benda": "kendang",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "kendang_tertua",
+  "pertanyaan": "Kendang tertua yang ditemukan berasal dari masa apa?",
+  "bukti": [
+   "Kendang tertua yang ditemukan diyakini berasal dari masa neolitikum"
+  ],
+  "potongan": [
+   "kendang-1-0"
+  ]
+ },
+ {
+  "id": "kendang-02",
+  "benda": "kendang",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "bagian_urung",
+  "pertanyaan": "Apa nama badan kendang yang terbuat dari kayu nangka atau jati?",
+  "bukti": [
+   "Urung (badan kendang yang terbuat dari kayu nangka atau jati)"
+  ],
+  "potongan": [
+   "kendang-14-0"
+  ]
+ },
+ {
+  "id": "kendang-03",
+  "benda": "kendang",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "kendang_tembaga",
+  "pertanyaan": "kendang yang dari tembaga itu namanya apa sih?",
+  "bukti": [
+   "Kendang berbahan dasar tembaga ini dinamakan kendang taga"
+  ],
+  "potongan": [
+   "kendang-16-2"
+  ]
+ },
+ {
+  "id": "kendang-04",
+  "benda": "kendang",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "alasan_kayu_nangka",
+  "pertanyaan": "kenapa sih kayu nangka dibilang paling bagus buat bikin kendang?",
+  "bukti": [
+   "kayu yang paling baik untuk membuat kendang adalah kayu nangka karena serat-seratnya lebih jelimet sehingga kendang tidak mudah pecah jika kena panas sinar matahari"
+  ],
+  "potongan": [
+   "kendang-16-1"
+  ]
+ },
+ {
+  "id": "kendang-05",
+  "benda": "kendang",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "prasasti_sukawana",
+  "pertanyaan": "Prasasti apa di Bali yang berangka 882 M dan menyebut keberadaan kendng?",
+  "bukti": [
+   "prasasti Sukawana, berangka tahun 882 M, berbahasa Bali Kuno yang menyebutkan keberadaan dari instrumen kendang"
+  ],
+  "potongan": [
+   "kendang-1-2"
+  ]
+ },
+ {
+  "id": "kendang-06",
+  "benda": "kendang",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "nada_gendang_sasak",
+  "pertanyaan": "Pasangan alat tabuh raksasa suku Sasak, yang berjenis jantan atau betina suaranya lebih lantang?",
+  "bukti": [
+   "Nada suara pada gendang mama lebih nyaring dibandingkan dengan gendang nina",
+   "gendang mama lebih nyaring daripada gendang nina"
+  ],
+  "potongan": [
+   "kendang-8-0",
+   "gendang_beleq-3-0"
+  ]
+ },
+ {
+  "id": "kendang-07",
+  "benda": "kendang",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "kulit_sisi_rendah",
+  "pertanyaan": "Binatang apa yang kulitnya sering dipakai pada sisi suara berat alat perkusi berselaput dalam gamelan?",
+  "bukti": [
+   "Kulit kerbau sering digunakan untuk bam (permukaan bagian yang memancarkan ketukan bernada rendah)"
+  ],
+  "potongan": [
+   "kendang-15-0"
+  ]
+ },
+ {
+  "id": "kendang-08",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "abad_dikenal_jawa",
+  "pertanyaan": "Sejak kapan kendang dikenal masyarakat Jawa Kuno?",
+  "bukti": [
+   "alat musik ini dikenal masyarakat Jawa Kuno sejak pertengahan abad ke-9 Masehi"
+  ],
+  "potongan": [
+   "kendang-1-0"
+  ]
+ },
+ {
+  "id": "kendang-09",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "damaru_saraswati",
+  "pertanyaan": "Apa nama kendang berukuran kecil yang pada arca dipegang oleh dewi Saraswati?",
+  "bukti": [
+   "kendhang berukuran kecil, yang pada arca dilukiskan sedang dipegang oleh dewi Saraswati, kendhang ini disebut \"Damaru\""
+  ],
+  "potongan": [
+   "kendang-1-3"
+  ]
+ },
+ {
+  "id": "kendang-10",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "pasangan_ketipung",
+  "pertanyaan": "Dalam gamelan Jawa, ketipung memiliki pasangan bernama apa?",
+  "bukti": [
+   "pasangan ketipung bernama kendang kalih"
+  ],
+  "potongan": [
+   "kendang-2-0"
+  ]
+ },
+ {
+  "id": "kendang-11",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "kendang_panjang_acara",
+  "pertanyaan": "kendang panjang dari Kepulauan Riau dipakai buat nyambut tamu di acara apa?",
+  "bukti": [
+   "Kendang panjang, alat musik tradisional dari Kepulauan Riau, digunakan bersama alat musik lain untuk mengiringi lagu daerah atau menyambut tamu dalam pesta pernikahan"
+  ],
+  "potongan": [
+   "kendang-6-0"
+  ]
+ },
+ {
+  "id": "kendang-12",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "bentuk_tasa",
+  "pertanyaan": "kendang tasa dari Sumatera Barat bentuknya kayak apa?",
+  "bukti": [
+   "Kendang tasa, berbentuk setengah bola yang hanya memiliki satu sisi kulit"
+  ],
+  "potongan": [
+   "kendang-7-0"
+  ]
+ },
+ {
+  "id": "kendang-13",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "kempul_banyuwangi",
+  "pertanyaan": "kendang kempul dipakai buat kesenian apa dari Banyuwangi?",
+  "bukti": [
+   "Kendang kempul, digunakan dan dipakai pada kesenian gandrung Banyuwangi"
+  ],
+  "potongan": [
+   "kendang-3-0"
+  ]
+ },
+ {
+  "id": "kendang-14",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "relief_panataran",
+  "pertanyaan": "Di relif candi mana kendang digambarkan hanya berselaput satu sisi dan ditabuh dengan pemukul bulat?",
+  "bukti": [
+   "relief kendhang digambarkan hanya menggunakan selaput satu sisi dan ditabuh dengan menggunakan pemukul berujung bulat"
+  ],
+  "potongan": [
+   "kendang-1-4"
+  ]
+ },
+ {
+  "id": "kendang-15",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "peran_gamelan",
+  "pertanyaan": "Apa fungsi kendhang dalam gamelan Jwa?",
+  "bukti": [
+   "Kendhang berfungsi untuk mengatur tempo dalam permainan gamelan"
+  ],
+  "potongan": [
+   "gamelan_jawa-5-0"
+  ]
+ },
+ {
+  "id": "kendang-16",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "iringan_pertempuran_wayang",
+  "pertanyaan": "Pada pementasan wayang, alat tabuh jenis apa yang mengiringi adegan pertempuran?",
+  "bukti": [
+   "Kendang sabet, digunakan untuk mengiringi gending-gending sabet (gerakan perang) dalam wayang"
+  ],
+  "potongan": [
+   "kendang-4-1"
+  ]
+ },
+ {
+  "id": "kendang-17",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "relief_tegowangi",
+  "pertanyaan": "Candi masa klasik muda mana yang reliefnya menampilkan orang menggantungkan alat tabuh berbentuk tabung pada kedua pundaknya?",
+  "bukti": [
+   "dijumpai relief seseorang membawa kendhang bentuk silindris dengan tali yang dikalungkan pada kedua bahu"
+  ],
+  "potongan": [
+   "kendang-1-4"
+  ]
+ },
+ {
+  "id": "kendang-18",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "sentul",
+  "pertanyaan": "Alat tabuh Jawa Timur berbahan pohon mahoni dengan penutup kulit lembu itu namanya apa?",
+  "bukti": [
+   "Kendang sentul, gendang yang terbuat dari kayu mahoni dan tutupnya menggunakan kulit sapi"
+  ],
+  "potongan": [
+   "kendang-3-0"
+  ]
+ }
+]

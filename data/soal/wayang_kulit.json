@@ -1,0 +1,264 @@
+[
+ {
+  "id": "wayang_kulit-01",
+  "benda": "wayang_kulit",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "asal_budaya",
+  "pertanyaan": "wayang kulit tuh asalnya dari budaya mana sih?",
+  "bukti": [
+   "Kesenian ini berasal dari budaya Jawa di Indonesia"
+  ],
+  "potongan": [
+   "wayang_kulit-0-0"
+  ]
+ },
+ {
+  "id": "wayang_kulit-02",
+  "benda": "wayang_kulit",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "pengakuan_unesco",
+  "pertanyaan": "Kapan UNESCO menetapkan wayang kulit sebagai Masterpiece of Oral and Intangible Heritage of Humanity?",
+  "bukti": [
+   "pada tanggal 7 November 2003",
+   "Pada 7 November 2003, UNESCO menetapkan wayang kulit",
+   "UNESCO pada tanggal 7 November 2003, menetapkan Wayang"
+  ],
+  "potongan": [
+   "wayang_kulit-0-1",
+   "dalang-4-0",
+   "wayang_golek-6-2"
+  ]
+ },
+ {
+  "id": "wayang_kulit-03",
+  "benda": "wayang_kulit",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "wilayah_populer",
+  "pertanyaan": "Seni boneka pipih berbahan lembaran hewan ini lebih ramai peminat di bagian mana pulau Jawa?",
+  "bukti": [
+   "lebih populer di Jawa bagian tengah-timur dan Madura"
+  ],
+  "potongan": [
+   "wayang_kulit-0-1"
+  ]
+ },
+ {
+  "id": "wayang_kulit-04",
+  "benda": "wayang_kulit",
+  "pembagian": "latihan",
+  "gaya": "rapi",
+  "fakta": "akronim_dalang",
+  "pertanyaan": "Dalang berasal dari akronim ungkapan Jawa apa?",
+  "bukti": [
+   "berasal dari akronim ngudhal piwulang",
+   "diartikan pula sebagai \"ngudal piwulang\""
+  ],
+  "potongan": [
+   "wayang_kulit-5-0",
+   "dalang-0-3"
+  ]
+ },
+ {
+  "id": "wayang_kulit-05",
+  "benda": "wayang_kulit",
+  "pembagian": "latihan",
+  "gaya": "kata_beda",
+  "fakta": "istilah_pendidikan_tradisional",
+  "pertanyaan": "Apa sebutan pola belajar calon dalang yang mengabdi kepada guru senior pada masa lampau?",
+  "bukti": [
+   "dikenal dengan istilah nyantrik atau ngèngèr"
+  ],
+  "potongan": [
+   "dalang-1-0"
+  ]
+ },
+ {
+  "id": "wayang_kulit-06",
+  "benda": "wayang_kulit",
+  "pembagian": "latihan",
+  "gaya": "santai",
+  "fakta": "ukuran_lembaran",
+  "pertanyaan": "satu wayang kulit butuh lembaran kulit seukuran apa sih?",
+  "bukti": [
+   "per buah wayang membutuhkan sekitar ukuran 50 x 30 cm kulit lembaran"
+  ],
+  "potongan": [
+   "wayang_kulit-2-0"
+  ]
+ },
+ {
+  "id": "wayang_kulit-07",
+  "benda": "wayang_kulit",
+  "pembagian": "latihan",
+  "gaya": "salah_ketik",
+  "fakta": "penyambung_lengan",
+  "pertanyaan": "Sambunagn lengan atas dan siku wayang kulit dihubungkan dengan apa?",
+  "bukti": [
+   "cara menyambungnya dengan sekrup kecil yang terbuat dari tanduk kerbau atau sapi"
+  ],
+  "potongan": [
+   "wayang_kulit-2-1"
+  ]
+ },
+ {
+  "id": "wayang_kulit-08",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "masa_airlangga",
+  "pertanyaan": "Pada masa pemerintahan raja siapakah wayang kulit diperkirakan sudah lahir di Nusantara?",
+  "bukti": [
+   "pada masa pemerintahan Raja Airlangga yang memimpin Kerajaan Kahuripan",
+   "telah ada sejak zaman Airlangga"
+  ],
+  "potongan": [
+   "wayang_kulit-1-0",
+   "wayang_kulit-1-1"
+  ]
+ },
+ {
+  "id": "wayang_kulit-09",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "jumlah_keahlian_dalang",
+  "pertanyaan": "Menurut Raden Ngabehi Ranggawarsito, berapa bidang keahlian yang harus dikuasai seorang dalang?",
+  "bukti": [
+   "harus menguasai 12 bidang keahlian"
+  ],
+  "potongan": [
+   "dalang-3-0"
+  ]
+ },
+ {
+  "id": "wayang_kulit-10",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "organisasi_dalang",
+  "pertanyaan": "Apa nama forum komunikasi dan koordinasi para praktisi wayang di Indonesia untuk memelihara mutu dalang?",
+  "bukti": [
+   "Persatuan Pedalangan Indonesia (PEPADI)"
+  ],
+  "potongan": [
+   "dalang-4-1"
+  ]
+ },
+ {
+  "id": "wayang_kulit-11",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "pertunjukan_digemari_kalijaga",
+  "pertanyaan": "Sunan Kalijaga bikin wayang gara-gara masyarakat Jawa doyan nonton pertunjukan apa?",
+  "bukti": [
+   "pertunjukan wayang beber"
+  ],
+  "potongan": [
+   "wayang_kulit-1-1"
+  ]
+ },
+ {
+  "id": "wayang_kulit-12",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "wayang_kulit_banjar",
+  "pertanyaan": "wayang kulit banjar itu dari provinsi mana ya?",
+  "bukti": [
+   "Wayang Kulit Banjar (Kalimantan Selatan)"
+  ],
+  "potongan": [
+   "wayang_kulit-3-0"
+  ]
+ },
+ {
+  "id": "wayang_kulit-13",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "karya_sastra_punakawan",
+  "pertanyaan": "karya sastra apa sih yang pertama kali nampilin tokoh punakawan?",
+  "bukti": [
+   "Tokoh punakawan pertama kali muncul dalam karya Sastra Ghatotkacasraya, karangan Empu Panuluh",
+   "muncul pertama kali dalam karya sastra berjudul Ghatotkacasraya karangan Empu Panuluh"
+  ],
+  "potongan": [
+   "panakawan-0-0",
+   "panakawan-2-0"
+  ]
+ },
+ {
+  "id": "wayang_kulit-14",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "bahan_semula",
+  "pertanyaan": "Sebelum diganti material dari hewan ternak, wayang mula-mula dibuat dari bahan nabati apa?",
+  "bukti": [
+   "yang awalnya menggunakan daluang (kertas Ponoragan)"
+  ],
+  "potongan": [
+   "wayang_kulit-1-2"
+  ]
+ },
+ {
+  "id": "wayang_kulit-15",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "pembuka_pertunjukan",
+  "pertanyaan": "Gambar apa yang ditampilkan lebih dulu saat layar pertunjukan masih kosong?",
+  "bukti": [
+   "gunungan atau kayon sebagai pembuka pertunjukan seni wayang kulit yang ditampilkan ketika kelir masih kosong"
+  ],
+  "potongan": [
+   "wayang_kulit-4-2"
+  ]
+ },
+ {
+  "id": "wayang_kulit-16",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "punakawan_buta",
+  "pertanyaan": "Siapa dua tokoh abdi lucu yang mendampingi golongan buta?",
+  "bukti": [
+   "panakawan golongan raksasa, yaitu Togog dan Bilung"
+  ],
+  "potongan": [
+   "panakawan-4-0"
+  ]
+ },
+ {
+  "id": "wayang_kulit-17",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "jumlah_punakawan_cirebon",
+  "pertanyaan": "Berapa jumlah tokoh punakwan dalam wayang kulit Cirebon?",
+  "bukti": [
+   "Dalam wayang kulit Cirebon adalah terdapatnya 9 tokoh Punakawan"
+  ],
+  "potongan": [
+   "panakawan-4-1"
+  ]
+ },
+ {
+  "id": "wayang_kulit-18",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "pesinden_legendaris",
+  "pertanyaan": "Siapa pesinden yang legendaris dan disebut bersama dalang-dalang wayang kulit terkenal?",
+  "bukti": [
+   "pesinden yang legendaris adalah almarhumah Nyi Tjondrolukito"
+  ],
+  "potongan": [
+   "wayang_kulit-5-1"
+  ]
+ }
+]

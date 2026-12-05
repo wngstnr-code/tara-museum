@@ -1,0 +1,580 @@
+[
+ {
+  "id": "manusia-keris-2",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "manusia_2",
+  "pertanyaan": "keris itu emang buat perang atau cuma buat pajangan doang sih?",
+  "bukti": [
+   "Pada masa lalu keris berfungsi sebagai senjata",
+   "Sejatinya keris bukanlah senjata utama",
+   "benda aksesori (ageman)"
+  ],
+  "potongan": [
+   "keris-0-0",
+   "keris-0-1",
+   "keris-0-2"
+  ]
+ },
+ {
+  "id": "manusia-keris-3",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "pamor di kers tu maksudnya apaan?",
+  "bukti": [
+   "memiliki pamor (damascene)"
+  ],
+  "potongan": [
+   "keris-0-0"
+  ]
+ },
+ {
+  "id": "manusia-keris-4",
+  "benda": "keris",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Senjata tikam dari Jawa yang bilahnya berlekuk itu biasanya diselipkan di bagian badan mana?",
+  "bukti": [
+   "Keris diletakkan di punggung",
+   "di pinggang bagian belakang",
+   "keris ditempatkan di depan",
+   "pada pinggang bagian belakang"
+  ],
+  "potongan": [
+   "keris-4-1",
+   "keris-4-3",
+   "keris-8-2",
+   "keris-3-4"
+  ]
+ },
+ {
+  "id": "manusia-rencong-1",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Dari provinsi mana rencong berasal?",
+  "bukti": [
+   "Aceh dijuluki Tanah Rencong",
+   "Kesultanan Aceh",
+   "senjata khas Aceh",
+   "senjata khas Suku Aceh"
+  ],
+  "potongan": [
+   "rencong-0-0",
+   "tari_rencong-0-0",
+   "en_rencong-2-0",
+   "rencong-1-0"
+  ]
+ },
+ {
+  "id": "manusia-rencong-3",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "rncong biasanya dibuat dr bahan apa?",
+  "bukti": [
+   "kuningan atau besi putih",
+   "perak, kuningan, besi putih"
+  ],
+  "potongan": [
+   "en_rencong-1-0",
+   "rencong-3-0",
+   "tari_rencong-0-1"
+  ]
+ },
+ {
+  "id": "manusia-rencong-4",
+  "benda": "rencong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Pisau khas Aceh yang bentuknya mirip huruf L itu dulu dipakai oleh siapa saja?",
+  "bukti": [
+   "Ulee Balang",
+   "bangsawan",
+   "laki-laki dan perempuan Aceh"
+  ],
+  "potongan": [
+   "rencong-1-0",
+   "tari_rencong-0-0",
+   "tari_rencong-0-1",
+   "en_rencong-2-0"
+  ]
+ },
+ {
+  "id": "manusia-mandau-1",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Suku apa yang menggunakan mandau?",
+  "bukti": [
+   "kebudayaan Dayak",
+   "masyarakat Dayak"
+  ],
+  "potongan": [
+   "mandau-0-0",
+   "en_mandau-0-0"
+  ]
+ },
+ {
+  "id": "manusia-mandau-3",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "ukiran di gagang mndau itu dibikin dari tanduk apa?",
+  "bukti": [
+   "tanduk rusa",
+   "tanduk rusa untuk gagang mandau"
+  ],
+  "potongan": [
+   "en_mandau-1-0",
+   "mandau-0-1"
+  ]
+ },
+ {
+  "id": "manusia-mandau-4",
+  "benda": "mandau",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Sarung senjata panjang milik orang Dayak di Kalimantan itu terbuat dari apa?",
+  "bukti": [
+   "Kumpang terbuat dari kayu"
+  ],
+  "potongan": [
+   "mandau-1-0"
+  ]
+ },
+ {
+  "id": "manusia-angklung-1",
+  "benda": "angklung",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Bagaimana angklung bisa menghasilkan nada?",
+  "bukti": [
+   "Tiap nada dihasilkan",
+   "bunyi disebabkan oleh benturan badan pipa bambu"
+  ],
+  "potongan": [
+   "angklung-0-0",
+   "angklung-1-1"
+  ]
+ },
+ {
+  "id": "manusia-angklung-2",
+  "benda": "angklung",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "manusia_2",
+  "pertanyaan": "main angklung sendirian bisa ga sih, atau harus rame-rame?",
+  "bukti": [
+   "dimainkan oleh satu orang",
+   "dimainkan satu orang saja"
+  ],
+  "potongan": [
+   "angklung-18-0",
+   "angklung-2-5"
+  ]
+ },
+ {
+  "id": "manusia-angklung-3",
+  "benda": "angklung",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "angkung itu dibuat dr bambu jenis apa?",
+  "bukti": [
+   "bambu hitam"
+  ],
+  "potongan": [
+   "angklung-1-1"
+  ]
+ },
+ {
+  "id": "manusia-angklung-4",
+  "benda": "angklung",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Alat musik bambu yang dimainkan dengan cara digoyang itu diakui UNESCO pada tahun berapa?",
+  "bukti": [
+   "sejak November 2010"
+  ],
+  "potongan": [
+   "angklung-0-1"
+  ]
+ },
+ {
+  "id": "manusia-gong-1",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Logam apa yang digunakan untuk membuat gong?",
+  "bukti": [
+   "besi, perunggu, atau kuningan"
+  ],
+  "potongan": [
+   "gong_besar-0-0"
+  ]
+ },
+ {
+  "id": "manusia-gong-2",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "manusia_2",
+  "pertanyaan": "gong yang gede itu dipukulnya kapan aja sih pas gamelan lagi main?",
+  "bukti": [
+   "menandai bagian besar lagu",
+   "menandai buka"
+  ],
+  "potongan": [
+   "gong_besar-0-0",
+   "en_gong_ageng-3-0"
+  ]
+ },
+ {
+  "id": "manusia-gong-3",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "kenapa gog ada benjolan di tengahnya?",
+  "bukti": [
+   "(pencu) untuk ditabuh",
+   "tonjolan di tengah yang ditabuh"
+  ],
+  "potongan": [
+   "gong-1-0",
+   "en_gong_ageng-0-0"
+  ]
+ },
+ {
+  "id": "manusia-gong-4",
+  "benda": "gong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Apa fungsi alat musik bundar besar dari perunggu yang digantung lalu dipukul itu dalam gamelan?",
+  "bukti": [
+   "menandai bagian besar lagu",
+   "menandai buka"
+  ],
+  "potongan": [
+   "gong_besar-0-0",
+   "en_gong_ageng-3-0"
+  ]
+ },
+ {
+  "id": "manusia-wayang_kulit-1",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Dari kulit hewan apa wayang kulit dibuat?",
+  "bukti": [
+   "kulit Kambing, Sapi Dan Kerbau",
+   "kulit sapi atau kerbau"
+  ],
+  "potongan": [
+   "wayang_kulit-1-2",
+   "wayang_kulit-2-0"
+  ]
+ },
+ {
+  "id": "manusia-wayang_kulit-2",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "manusia_2",
+  "pertanyaan": "dalang tuh gimana caranya bisa ngisi suara semua tokohnya?",
+  "bukti": [
+   "membedakan suara"
+  ],
+  "potongan": [
+   "dalang-3-0"
+  ]
+ },
+ {
+  "id": "manusia-wayang_kulit-4",
+  "benda": "wayang_kulit",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Pertunjukan bayangan boneka pipih yang dimainkan semalam suntuk itu biasanya membawakan cerita apa?",
+  "bukti": [
+   "Mahabharata dan Ramayana"
+  ],
+  "potongan": [
+   "wayang_kulit-0-0",
+   "panakawan-2-0"
+  ]
+ },
+ {
+  "id": "manusia-wayang_golek-1",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Dari daerah mana wayang golek berasal?",
+  "bukti": [
+   "Jawa Barat",
+   "Parahyangan, Jawa Barat"
+  ],
+  "potongan": [
+   "wayang_golek-0-0",
+   "wayang_golek-4-0"
+  ]
+ },
+ {
+  "id": "manusia-wayang_golek-3",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "wayang golk dibikin dr kayu apa?",
+  "bukti": [
+   "kayu Albasia"
+  ],
+  "potongan": [
+   "wayang_golek-3-6"
+  ]
+ },
+ {
+  "id": "manusia-wayang_golek-4",
+  "benda": "wayang_golek",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Boneka kayu tiga dimensi yang dimainkan dalang Sunda itu memakai bahasa apa saat pentas?",
+  "bukti": [
+   "Bahasa Sunda",
+   "bahasa Sunda",
+   "berbahasa Sunda"
+  ],
+  "potongan": [
+   "wayang_golek-0-0",
+   "wayang_golek-4-0",
+   "wayang_golek-5-0",
+   "wayang_golek-3-9"
+  ]
+ },
+ {
+  "id": "manusia-barong-1",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Apa makna barong dalam kepercayaan masyarakat Bali?",
+  "bukti": [
+   "melambangkan dharma",
+   "melambangkan kebaikan",
+   "melindungi manusia",
+   "pelindung rakyat",
+   "simbol roh baik"
+  ],
+  "potongan": [
+   "barong-2-0",
+   "barong_bali-2-1",
+   "tari_barong-3-0",
+   "barong_bali-11-0",
+   "tari_barong-0-0"
+  ]
+ },
+ {
+  "id": "manusia-barong-2",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "manusia_2",
+  "pertanyaan": "barong itu dimainin berapa orang sih di dalemnya?",
+  "bukti": [
+   "dua orang penari",
+   "dua penari",
+   "satu atau dua orang"
+  ],
+  "potongan": [
+   "tari_barong-2-0",
+   "barong_bali-0-0",
+   "barong-2-1",
+   "barong_bali-2-1"
+  ]
+ },
+ {
+  "id": "manusia-barong-3",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "musuhnya barog siapa?",
+  "bukti": [
+   "Pertempuran Barongan dengan Rangda",
+   "Rangda",
+   "melawan Barong",
+   "pertarungan antara Barong dan Rangda"
+  ],
+  "potongan": [
+   "barong-0-0",
+   "barong-2-0",
+   "tari_barong-3-0",
+   "rangda-0-0",
+   "barong_bali-2-2"
+  ]
+ },
+ {
+  "id": "manusia-barong-4",
+  "benda": "barong",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Topeng makhluk berkepala singa berbulu lebat dalam tarian Bali itu terbuat dari apa?",
+  "bukti": [
+   "dibuat dari kayu"
+  ],
+  "potongan": [
+   "barong-2-1"
+  ]
+ },
+ {
+  "id": "manusia-ondel_ondel-1",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Apa fungsi ondel-ondel pada zaman dahulu?",
+  "bukti": [
+   "menolak bencana",
+   "penolak bala"
+  ],
+  "potongan": [
+   "ondel_ondel-1-0",
+   "en_ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "manusia-ondel_ondel-2",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "manusia_2",
+  "pertanyaan": "ondel-ondel cowok sama cewek bedanya apa ya?",
+  "bukti": [
+   "Wajah laki-laki dicat merah",
+   "dicat dengan warna merah"
+  ],
+  "potongan": [
+   "en_ondel_ondel-3-0",
+   "ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "manusia-ondel_ondel-3",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "ondl-ondel tingginya brp meter sih?",
+  "bukti": [
+   "2,5 meter"
+  ],
+  "potongan": [
+   "en_ondel_ondel-3-0",
+   "ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "manusia-ondel_ondel-4",
+  "benda": "ondel_ondel",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Boneka raksasa Betawi yang sering diarak keliling kampung itu rangkanya dibuat dari apa?",
+  "bukti": [
+   "anyaman bambu",
+   "kerangkanya dari bambu"
+  ],
+  "potongan": [
+   "en_ondel_ondel-3-0",
+   "ondel_ondel-0-0"
+  ]
+ },
+ {
+  "id": "manusia-kendang-1",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "rapi",
+  "fakta": "manusia_1",
+  "pertanyaan": "Apa peran kendang dalam permainan gamelan?",
+  "bukti": [
+   "mengatur tempo"
+  ],
+  "potongan": [
+   "gamelan_jawa-5-0"
+  ]
+ },
+ {
+  "id": "manusia-kendang-2",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "santai",
+  "fakta": "manusia_2",
+  "pertanyaan": "kendang tuh kulitnya pake kulit apa sih?",
+  "bukti": [
+   "Kulit kerbau",
+   "kulit hewan kerbau atau sapi",
+   "kulit sapi"
+  ],
+  "potongan": [
+   "kendang-14-0",
+   "kendang-15-0",
+   "kendang-3-0",
+   "kendang-16-2"
+  ]
+ },
+ {
+  "id": "manusia-kendang-3",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "salah_ketik",
+  "fakta": "manusia_3",
+  "pertanyaan": "cara mainin kendng pake tangan atau pake stik?",
+  "bukti": [
+   "alat pemukul atau tangan kosong",
+   "ditepuk"
+  ],
+  "potongan": [
+   "kendang-8-0",
+   "gendang_beleq-3-0",
+   "kendang-1-0"
+  ]
+ },
+ {
+  "id": "manusia-kendang-4",
+  "benda": "kendang",
+  "pembagian": "ujian",
+  "gaya": "kata_beda",
+  "fakta": "manusia_4",
+  "pertanyaan": "Alat musik dua sisi yang mengatur cepat lambatnya gamelan itu badannya terbuat dari kayu apa?",
+  "bukti": [
+   "Nangka, Mahoni",
+   "kayu nangka",
+   "kayu nangka atau jati"
+  ],
+  "potongan": [
+   "kendang-14-0",
+   "kendang-15-0",
+   "kendang-16-1",
+   "kendang-16-0"
+  ]
+ }
+]

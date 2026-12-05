@@ -1,6 +1,6 @@
 import json
 
-from tara.penjawab import TIDAK_TAHU, LayananGagal, jawab, kueri
+from tara.penjawab import TIDAK_TAHU, Berantai, LayananGagal, jawab, kueri
 
 
 class Pencari:
@@ -44,3 +44,23 @@ def test_hanya_bagian_terpilih():
     from tara.bersihkan import bersihkan
     h, _ = bersihkan("suku_sunda", "Awal " * 20 + "\n== Lain ==\n" + "x " * 40 + "\n== Seni teater ==\n" + "y " * 40)
     assert [b["judul"] for b in h] == ["Seni teater"]
+
+
+def test_menolak_walau_kolom_lain_kosong():
+    for d in ({"ada_jawaban": False}, {"ada_jawaban": False, "jawaban": None, "sumber": None}):
+        assert jawab("x", [], Pencari(), llm(**d))["mode"] == "tidak_tahu"
+
+
+def test_berantai_pindah_ke_cadangan():
+    class Mati:
+        nama = "a"
+        def __call__(self, p, i): raise LayananGagal("status 429")
+    class Hidup:
+        nama = "b"
+        def __call__(self, p, i): return "oke"
+    assert Berantai(Mati(), Hidup())("p", "i") == "oke"
+    try:
+        Berantai(Mati(), Mati())("p", "i")
+        assert False
+    except LayananGagal as e:
+        assert "a: status 429" in str(e)

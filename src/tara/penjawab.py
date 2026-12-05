@@ -35,14 +35,36 @@ def baca_env() -> dict:
             if "=" in baris and not baris.strip().startswith("#"):
                 k, v = baris.split("=", 1)
                 nilai[k.strip()] = v.strip().strip("\"'“”")
-    return {**nilai, **{k: os.environ[k] for k in ("GEMINI_API_KEY", "GEMINI_MODEL") if os.environ.get(k)}}
+    return {**nilai, **{k: os.environ[k] for k in ("GEMINI_API_KEY", "GEMINI_MODEL", "ZAI_API_KEY", "ZAI_MODEL") if os.environ.get(k)}}
 
 
 class LayananGagal(Exception):
     pass
 
 
+def kirim_ulang(kirim) -> httpx.Response:
+    """Coba lagi saat layanan sibuk, sampai BATAS_TOTAL detik."""
+    mulai, r = time.monotonic(), None
+    while True:
+        sisa = BATAS_TOTAL - (time.monotonic() - mulai)
+        if sisa < 1.5:
+            raise LayananGagal(f"status {r.status_code}" if r is not None else "terlalu lama")
+        try:
+            r = kirim(min(BATAS_SEKALI, sisa))
+        except httpx.TimeoutException:
+            r = None
+            continue
+        if r.status_code not in (429, 500, 503):
+            break
+        time.sleep(1)
+    if r.status_code != 200:
+        raise LayananGagal(f"status {r.status_code}")
+    return r
+
+
 class Gemini:
+    nama = "gemini"
+
     def __call__(self, perintah: str, isi: str) -> str:
         env = baca_env()
         kunci = env.get("GEMINI_API_KEY")
@@ -50,31 +72,56 @@ class Gemini:
             raise LayananGagal("kunci belum diisi")
         model = env.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
         try:
-            kirim = lambda batas: httpx.post(
+            r = kirim_ulang(lambda batas: httpx.post(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                 headers={"x-goog-api-key": kunci}, timeout=batas,
                 json={"systemInstruction": {"parts": [{"text": perintah}]},
                       "contents": [{"role": "user", "parts": [{"text": isi}]}],
-                      "generationConfig": {"responseMimeType": "application/json"}})
-            mulai, r = time.monotonic(), None
-            while True:
-                sisa = BATAS_TOTAL - (time.monotonic() - mulai)
-                if sisa < 1.5:
-                    raise LayananGagal(f"status {r.status_code}" if r is not None else "terlalu lama")
-                try:
-                    r = kirim(min(BATAS_SEKALI, sisa))
-                except httpx.TimeoutException:
-                    r = None
-                    continue
-                if r.status_code not in (500, 503):
-                    break
-                time.sleep(1)
-            if r.status_code != 200:
-                raise LayananGagal(f"status {r.status_code}")
+                      "generationConfig": {"responseMimeType": "application/json"}}))
             return "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]
                            if not p.get("thought"))
         except (httpx.HTTPError, KeyError, IndexError, ValueError) as e:
             raise LayananGagal(type(e).__name__) from None
+
+
+class GLM:
+    """Model GLM dari Z.ai (server Singapura). GLM-4.5-Flash gratis."""
+    nama = "glm"
+
+    def __call__(self, perintah: str, isi: str) -> str:
+        env = baca_env()
+        kunci = env.get("ZAI_API_KEY")
+        if not kunci:
+            raise LayananGagal("kunci belum diisi")
+        model = env.get("ZAI_MODEL") or "glm-4.5-flash"
+        try:
+            r = kirim_ulang(lambda batas: httpx.post(
+                "https://api.z.ai/api/paas/v4/chat/completions",
+                headers={"Authorization": f"Bearer {kunci}"}, timeout=batas,
+                json={"model": model, "thinking": {"type": "disabled"},
+                      "response_format": {"type": "json_object"},
+                      "messages": [{"role": "system", "content": perintah}, {"role": "user", "content": isi}]}))
+            teks = r.json()["choices"][0]["message"]["content"].strip()
+            return re.sub(r"^```(?:json)?\s*|\s*```$", "", teks)
+        except (httpx.HTTPError, KeyError, IndexError, ValueError, AttributeError) as e:
+            raise LayananGagal(type(e).__name__) from None
+
+
+class Berantai:
+    """Pakai layanan pertama; jika gagal, pindah ke layanan berikutnya."""
+
+    def __init__(self, *layanan):
+        self.layanan = layanan
+        self.nama = "+".join(l.nama for l in layanan)
+
+    def __call__(self, perintah: str, isi: str) -> str:
+        alasan = []
+        for l in self.layanan:
+            try:
+                return l(perintah, isi)
+            except LayananGagal as e:
+                alasan.append(f"{l.nama}: {e}")
+        raise LayananGagal("; ".join(alasan))
 
 
 def kueri(tanya: str, riwayat: list[str]) -> str:
@@ -91,6 +138,8 @@ def jawab(tanya: str, riwayat: list[str], pencari, llm) -> dict:
     isi += f"\n\nPERTANYAAN SEBELUMNYA: {riwayat[-1] if riwayat else '-'}\nPERTANYAAN: {tanya}"
     try:
         d = json.loads(llm(PERINTAH, isi))
+        if isinstance(d, dict) and d.get("ada_jawaban") is False:
+            return {"mode": "tidak_tahu", "jawaban": TIDAK_TAHU, "sumber": []}
         ada, teks, nomor = d["ada_jawaban"], tanpa_salam(str(d["jawaban"]).strip()), d["sumber"]
         if not isinstance(ada, bool) or not isinstance(nomor, list):
             raise ValueError("bentuk jawaban salah")

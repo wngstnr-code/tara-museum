@@ -1,8 +1,8 @@
 # Progres Tara
 
-Terakhir diperbarui: 3 Desember 2026
+Terakhir diperbarui: 5 Desember 2026
 
-**Posisi sekarang: tahap 5, uji 30 soal baru: 21 benar, 9 gagal karena Gemini terlalu lama (batas 12 detik). Menunggu pilihan layanan cadangan. Pantauan: http://localhost:8001**
+**Posisi sekarang: tahap 5. GLM-4.5-Flash jadi layanan utama (29/30 benar, waktu tengah 2,3 detik), Gemini cadangan. Menunggu user mencoba chat. Pantauan: http://localhost:8001**
 
 Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 
@@ -73,7 +73,10 @@ Membuat Tara menjawab dan menunjukkan sumbernya.
 - [x] Memilih layanan AI: Gemini 3.5 Flash-Lite
 - [x] Menyusun jawaban dari sumber (21/21 benar saat Gemini membalas; 9/30 tidak dibalas)
 - [x] Memahami pertanyaan lanjutan (aturan sederhana)
-- [ ] Mengatasi layanan AI yang sering sibuk
+- [x] Mengatasi layanan AI yang sering sibuk: GLM-4.5-Flash (Z.ai, gratis) utama, Gemini cadangan
+  - 30 soal baru dengan GLM: 20/20 terjawab benar, 9/10 ditolak benar, 1 gagal terbaca (sudah diperbaiki); waktu tengah 2,3 detik (Gemini 9,7)
+  - 6 soal lama: keris, rencong, bambu, mandau-parang terjawab; wayang kulit dan tokoh wayang golek ditolak
+  - Risiko: Z.ai mengumumkan GLM-4.5-Flash akan dipensiunkan; GLM-4.7-Flash sering sibuk
 - [x] Membuat halaman chat (belum dicoba user)
 
 ## ⬜ 6. Pengenal maksud

@@ -8,7 +8,9 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from tara.cari import Pencari
-from tara.penjawab import Gemini, jawab
+from tara.penjawab import GLM, Berantai, Gemini, jawab
+
+LLM = Berantai(GLM(), Gemini())  # GLM lebih cepat; Gemini cadangan
 
 kunci = Lock()
 
@@ -45,4 +47,4 @@ def halaman():
 
 @app.post("/api/chat")
 def chat(p: Pesan):
-    return jawab(p.tanya.strip(), [r[:500] for r in p.riwayat], app.state.pencari, Gemini())
+    return jawab(p.tanya.strip(), [r[:500] for r in p.riwayat], app.state.pencari, LLM)

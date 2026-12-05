@@ -12,7 +12,7 @@ Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 | ✅ | 2. Data foto | Daftar foto untuk 10 benda |
 | ✅ | 3. Dokumen | Bahan jawaban Tara |
 | 🔄 | 4. Pencarian | Tara menemukan sumber yang tepat |
-| 🔄 | 5. Chat | Tara bisa diajak mengobrol |
+| ✅ | 5. Chat | Tara bisa diajak mengobrol |
 | ⬜ | 6. Pengenal maksud | Tara paham keinginan pengunjung |
 | ⬜ | 7. Penolakan jawaban | Tara berani bilang "tidak tahu" |
 | ⬜ | 8. Pengenal foto | Tara mengenali 10 benda |
@@ -68,7 +68,7 @@ Membuat Tara menemukan bacaan yang cocok dengan pertanyaan.
 
 Selesai jika: sumber yang benar masuk 3 teratas pada 90% soal ujian (140 dari 155).
 
-## 🔄 5. Chat
+## ✅ 5. Chat
 Membuat Tara menjawab dan menunjukkan sumbernya.
 - [x] Memilih layanan AI: Gemini 3.5 Flash-Lite
 - [x] Menyusun jawaban dari sumber (21/21 benar saat Gemini membalas; 9/30 tidak dibalas)
@@ -81,6 +81,8 @@ Membuat Tara menjawab dan menunjukkan sumbernya.
 - [x] User mencoba chat: "kamu siapa" dan "ini museum apa" salah → ditambah info museum dan Tara
   - Layanan kini dipanggil bersamaan, jawaban tercepat dipakai: 30 soal baru 30/30 benar, waktu tengah 2,1 detik, terlama 5,5
   - Pencarian soal latihan tetap 77/80
+  - Tara tidak lagi memperkenalkan diri di jawaban yang tidak menanyakannya
+- [x] Tahap 5 dinyatakan aman oleh user
 
 ## ⬜ 6. Pengenal maksud
 Melatih AI membedakan pertanyaan, sapaan, dan permintaan petugas.

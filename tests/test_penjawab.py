@@ -38,6 +38,9 @@ def test_salam_dihapus():
     assert tanpa_salam("Halo! Gong itu besar.") == "Gong itu besar."
     assert tanpa_salam("Halo, pengunjung museum! Ya.") == "Ya."
     assert tanpa_salam("Gong itu besar.") == "Gong itu besar."
+    assert tanpa_salam("Halo, saya Tara. Ondel-ondel dari bambu.", "ondel dibuat dari apa") == "Ondel-ondel dari bambu."
+    assert tanpa_salam("Saya Tara, pemandu museum virtual. Ondel-ondel boneka.", "hai apa itu ondel") == "Ondel-ondel boneka."
+    assert tanpa_salam("Aku Tara, pemandu virtual museum ini.", "kamu siapa") == "Aku Tara, pemandu virtual museum ini."
 
 
 def test_hanya_bagian_terpilih():

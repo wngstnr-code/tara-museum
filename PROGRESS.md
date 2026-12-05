@@ -1,0 +1,134 @@
+# Progres Tara
+
+Terakhir diperbarui: 3 Desember 2026
+
+**Posisi sekarang: tahap 5, uji 30 soal baru: 21 benar, 9 gagal karena Gemini terlalu lama (batas 12 detik). Menunggu pilihan layanan cadangan. Pantauan: http://localhost:8001**
+
+Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
+
+| | Tahap | Hasil akhirnya |
+|---|---|---|
+| ✅ | 1. Kerangka proyek | Proyek bisa dijalankan |
+| ✅ | 2. Data foto | Daftar foto untuk 10 benda |
+| ✅ | 3. Dokumen | Bahan jawaban Tara |
+| 🔄 | 4. Pencarian | Tara menemukan sumber yang tepat |
+| 🔄 | 5. Chat | Tara bisa diajak mengobrol |
+| ⬜ | 6. Pengenal maksud | Tara paham keinginan pengunjung |
+| ⬜ | 7. Penolakan jawaban | Tara berani bilang "tidak tahu" |
+| ⬜ | 8. Pengenal foto | Tara mengenali 10 benda |
+| ⬜ | 9. Suara | Tara mendengar dan berbicara |
+| ⬜ | 10. Avatar | Tara punya wajah dan gerak bibir |
+| ⬜ | 11. Penggabungan | Semua menjadi satu aplikasi |
+| ⬜ | 12. Pengujian | Laporan dengan angka nyata |
+| ⬜ | 13. Portofolio | Siap dipakai mendaftar |
+
+## ✅ 1. Kerangka proyek
+Menyiapkan folder, alat, dan tes otomatis.
+- [x] Susunan folder
+- [x] Alat Python
+- [x] Tes otomatis
+
+## ✅ 2. Data foto
+Mencari foto yang izinnya jelas, lalu memilih 10 benda.
+- [x] Mengambil keterangan 1.662 foto dari 14 calon benda
+- [x] Menyaring foto menurut format, ukuran, dan izin
+- [x] Memilih 10 benda
+
+Catatan: fotonya belum diunduh. Itu bagian dari tahap 8.
+
+## ✅ 3. Dokumen
+Menyiapkan bacaan yang menjadi sumber jawaban Tara.
+- [x] Mengambil artikel
+- [x] Membersihkan teks dan menahan isi meragukan
+- [x] Menambah artikel supaya Tara tahu lebih banyak
+- [x] Menulis info kunjungan museum fiktif
+
+Catatan: fakta di artikel belum diperiksa satu per satu.
+
+## 🔄 4. Pencarian
+Membuat Tara menemukan bacaan yang cocok dengan pertanyaan.
+- [x] Memotong dokumen jadi 353 bagian pendek
+- [x] Membuat pencarian kata
+- [x] Membuat pencarian makna
+- [x] Menulis 300 soal uji
+  - [x] 20 soal museum
+  - [x] 60 soal tanpa jawaban (dipakai di tahap 7)
+  - [x] 180 soal tentang 10 benda
+  - [x] 40 soal dari user dan teman (35 ada jawabannya, 5 tidak)
+- [x] Membandingkan versi pertama dengan 80 soal latihan
+  - Kata: 63/80 · Makna: 67/80 · Gabungan: 65/80
+- [x] Memperbaiki sampai minimal 72/80 di soal latihan (hasil: 74/80)
+  - Pilihan: multilingual-e5-small + pemeriksa kedua
+  - Model e5-base juga 74/80, jadi model kecil dipertahankan
+- [x] Memperbaiki info museum (soal latihan: 77/80; pertanyaan pendek baru: 9/12)
+- [x] Menilai sekali dengan 155 soal ujian: 138 benar (89,0%)
+  - Soal AI: 110/120 · Soal manusia: 28/35
+  - Target 90% (140/155) BELUM tercapai, kurang 2 soal
+  - 4 soal manusia menanyakan fakta yang juga ada di soal latihan
+
+Selesai jika: sumber yang benar masuk 3 teratas pada 90% soal ujian (140 dari 155).
+
+## 🔄 5. Chat
+Membuat Tara menjawab dan menunjukkan sumbernya.
+- [x] Memilih layanan AI: Gemini 3.5 Flash-Lite
+- [x] Menyusun jawaban dari sumber (21/21 benar saat Gemini membalas; 9/30 tidak dibalas)
+- [x] Memahami pertanyaan lanjutan (aturan sederhana)
+- [ ] Mengatasi layanan AI yang sering sibuk
+- [x] Membuat halaman chat (belum dicoba user)
+
+## ⬜ 6. Pengenal maksud
+Melatih AI membedakan pertanyaan, sapaan, dan permintaan petugas.
+- [ ] Membuat data latihan dan ujian
+- [ ] Pertanyaan kunjungan langsung dicarikan di info museum (memperbaiki "ada wc?")
+- [ ] Melatih model sederhana
+- [ ] Melatih IndoBERT
+- [ ] Membandingkan hasilnya
+
+Selesai jika: nilai macro-F1 minimal 0,85.
+
+## ⬜ 7. Penolakan jawaban
+Mengatur kapan Tara harus bilang "tidak tahu".
+- [ ] Membuat soal tanpa jawaban
+- [ ] Menentukan batas yakin
+- [ ] Mengarahkan pengunjung ke petugas
+
+Selesai jika: 85% soal tanpa jawaban ditolak.
+
+## ⬜ 8. Pengenal foto
+Melatih AI mengenali benda dari gambar.
+- [ ] Mengunduh dan melihat foto
+- [ ] Membuang foto salah dan kembar
+- [ ] Membagi data latihan dan ujian
+- [ ] Melatih model
+- [ ] Menguji foto benda lain
+
+Selesai jika: 85% foto dari sumber lain ditebak benar.
+
+## ⬜ 9. Suara
+Mengubah ucapan jadi teks, dan jawaban jadi suara.
+- [ ] Suara ke teks
+- [ ] Teks ke suara
+- [ ] Mengukur kecepatan
+
+## ⬜ 10. Avatar
+Menampilkan tokoh 3D yang berbicara.
+- [ ] Memilih tokoh yang izinnya jelas
+- [ ] Menampilkan tokoh
+- [ ] Menggerakkan bibir sesuai suara
+
+## ⬜ 11. Penggabungan
+Menyatukan chat, foto, suara, dan avatar.
+- [ ] Menghubungkan semua bagian
+- [ ] Mengatasi bagian yang gagal
+
+## ⬜ 12. Pengujian
+Mengukur ketepatan dan kecepatan aplikasi.
+- [ ] Menguji setiap bagian
+- [ ] Menguji aplikasi utuh
+- [ ] Menulis kelemahannya
+
+## ⬜ 13. Portofolio
+Membuat proyek mudah dipahami orang lain.
+- [ ] Merapikan README
+- [ ] Mencantumkan sumber dan izin
+- [ ] Merekam video 2 menit

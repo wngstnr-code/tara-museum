@@ -1,0 +1,37 @@
+[
+ {
+  "jenis": "ulang",
+  "pertanyaan": "Mengapa bilah keris banyak yang berkelok-kelok?",
+  "bukti": []
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "kok gagang rencong bentuknya bengkok gitu ya?",
+  "bukti": []
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "mandau sama parang bedanya apa sih?",
+  "bukti": []
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "knp wayang kulit ditonton dr balik layar?",
+  "bukti": []
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "siapa sih tokoh wayang golek yang paling terkenal?",
+  "bukti": []
+ },
+ {
+  "jenis": "ulang",
+  "pertanyaan": "itu dibuat dari bambu apa?",
+  "riwayat": [
+   "angklung itu apa?"
+  ],
+  "bukti": [
+   "bambu hitam"
+  ]
+ }
+]

@@ -88,3 +88,36 @@ def test_berlomba_pakai_yang_tercepat_dan_lewati_yang_gagal():
         assert False
     except LayananGagal as e:
         assert "mati: status 429" in str(e)
+
+
+class Pengenal:
+    def __init__(self, m, p=0.9):
+        self.m, self.p = m, p
+
+    def kenali(self, t):
+        return self.m, self.p
+
+
+def test_maksud_tanpa_layanan_ai():
+    def mati(p, i): raise AssertionError("AI tidak boleh dipanggil")
+    assert jawab("halo", [], Pencari(), mati, Pengenal("sapaan"))["mode"] == "sapaan"
+    assert "Sama-sama" in jawab("makasih ya", [], Pencari(), mati, Pengenal("sapaan"))["jawaban"]
+    assert jawab("anak saya hilang", [], Pencari(), mati, Pengenal("petugas"))["mode"] == "petugas"
+    assert jawab("resep rendang", [], Pencari(), mati, Pengenal("luar_topik"))["mode"] == "luar_topik"
+
+
+def test_ragu_atau_salam_bertanya_tetap_dijawab():
+    ok = llm(ada_jawaban=True, jawaban="Bambu.", sumber=[1])
+    assert jawab("resep?", [], Pencari(), ok, Pengenal("luar_topik", 0.4))["mode"] == "ai"
+    assert jawab("makasih, terus gong dipakai buat apa?", [], Pencari(), ok, Pengenal("sapaan"))["mode"] == "ai"
+    assert jawab("itu dibuat dari apa?", ["apa itu angklung"], Pencari(), ok, Pengenal("luar_topik"))["mode"] == "ai"
+
+
+def test_kunjungan_hanya_cari_info_museum():
+    class PencariCatat(Pencari):
+        def cari(self, q, n, awalan=None):
+            self.awalan = awalan
+            return super().cari(q, n)
+    p = PencariCatat()
+    jawab("ada wc?", [], p, llm(ada_jawaban=True, jawaban="Ada.", sumber=[1]), Pengenal("kunjungan"))
+    assert p.awalan == "museum-"

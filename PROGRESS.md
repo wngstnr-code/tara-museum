@@ -2,7 +2,7 @@
 
 Terakhir diperbarui: 5 Desember 2026
 
-**Posisi sekarang: tahap 4, soal latihan jenuh; menunggu keputusan user soal target 90%. Tahap 5 selesai.** Sebelumnya: tahap 5. Tara bertanya ke GLM dan Gemini bersamaan (30/30 benar, waktu tengah 2,1 detik). User sudah mencoba chat; perkenalan diri dan "museum apa" sudah diperbaiki. Pantauan: http://localhost:8001**
+**Posisi sekarang: tahap 6 selesai (pengenal maksud terpasang di chat). Berikutnya tahap 7. Pantauan: http://localhost:8001**
 
 Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 
@@ -11,9 +11,9 @@ Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 | ✅ | 1. Kerangka proyek | Proyek bisa dijalankan |
 | ✅ | 2. Data foto | Daftar foto untuk 10 benda |
 | ✅ | 3. Dokumen | Bahan jawaban Tara |
-| 🔄 | 4. Pencarian | Tara menemukan sumber yang tepat |
+| ✅ | 4. Pencarian | Tara menemukan sumber yang tepat |
 | ✅ | 5. Chat | Tara bisa diajak mengobrol |
-| ⬜ | 6. Pengenal maksud | Tara paham keinginan pengunjung |
+| ✅ | 6. Pengenal maksud | Tara paham keinginan pengunjung |
 | ⬜ | 7. Penolakan jawaban | Tara berani bilang "tidak tahu" |
 | ⬜ | 8. Pengenal foto | Tara mengenali 10 benda |
 | ⬜ | 9. Suara | Tara mendengar dan berbicara |
@@ -45,7 +45,7 @@ Menyiapkan bacaan yang menjadi sumber jawaban Tara.
 
 Catatan: fakta di artikel belum diperiksa satu per satu.
 
-## 🔄 4. Pencarian
+## ✅ 4. Pencarian
 Membuat Tara menemukan bacaan yang cocok dengan pertanyaan.
 - [x] Memotong dokumen jadi 353 bagian pendek
 - [x] Membuat pencarian kata
@@ -69,6 +69,7 @@ Membuat Tara menemukan bacaan yang cocok dengan pertanyaan.
 - [x] Mencoba 6 variasi (calon 20/30/40, tambahan hasil pencarian kata 0/5/10): soal latihan tidak berubah sama sekali (77/80, top-1 72, MRR 0,933). Soal latihan sudah jenuh, tidak bisa membedakan perbaikan.
 
 Selesai jika: sumber yang benar masuk 3 teratas pada 90% soal ujian (140 dari 155).
+Keputusan user (5 Des): terima 89% dan lanjut; diuji ulang di tahap 12.
 
 ## ✅ 5. Chat
 Membuat Tara menjawab dan menunjukkan sumbernya.
@@ -86,13 +87,18 @@ Membuat Tara menjawab dan menunjukkan sumbernya.
   - Tara tidak lagi memperkenalkan diri di jawaban yang tidak menanyakannya
 - [x] Tahap 5 dinyatakan aman oleh user
 
-## ⬜ 6. Pengenal maksud
+## ✅ 6. Pengenal maksud
 Melatih AI membedakan pertanyaan, sapaan, dan permintaan petugas.
-- [ ] Membuat data latihan dan ujian
-- [ ] Pertanyaan kunjungan langsung dicarikan di info museum (memperbaiki "ada wc?")
-- [ ] Melatih model sederhana
-- [ ] Melatih IndoBERT
-- [ ] Membandingkan hasilnya
+5 maksud: koleksi, kunjungan, sapaan, petugas, luar_topik.
+- [x] Membuat data: 310 latih, 310 ujian (soal lama + contoh tulisan tangan di data/maksud/tulisan.json)
+- [x] Melatih 3 model, dipilih dari validasi (25% data latih): TF-IDF 0,81 · e5 0,92 · IndoBERT 0,94
+- [x] Dipakai: e5 + regresi logistik (dipilih SEBELUM ujian; tanpa model tambahan, ringan untuk RAM 8 GB)
+- [x] Nilai sekali di ujian (macro-F1): TF-IDF 0,83 · **e5 0,91** · IndoBERT 0,98
+- [x] Pertanyaan kunjungan hanya dicarikan di info museum ("ada wc?" kini benar)
+- [x] Sapaan, petugas, dan luar topik dijawab tanpa layanan AI; bila ragu (yakin < 0,6) tetap dicarikan jawaban
+- [x] 261 pertanyaan berjawaban: 0 tersesat ke sapaan/petugas/luar topik
+
+Catatan jujur: data latih dan ujian sama-sama tulisanku (AI), jadi angka ujian kemungkinan lebih tinggi dari kenyataan.
 
 Selesai jika: nilai macro-F1 minimal 0,85.
 

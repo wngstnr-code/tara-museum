@@ -83,13 +83,18 @@ class Pencari:
         self.pemeriksa = CrossEncoder(PEMERIKSA, max_length=512)
         self.calon = calon
 
-    def skor(self, tanya: str) -> np.ndarray:
+    def skor(self, tanya: str, awalan: str | None = None) -> np.ndarray:
         """Skor pemeriksa untuk calon teratas; selain itu minus tak hingga.
+        Jika `awalan` diisi, hanya potongan yang id-nya berawalan itu yang dicari.
 
         Hasil pertama pencarian makna dijamin masuk 3 teratas, karena pemeriksa
         sering keliru pada pertanyaan sangat pendek.
         """
-        atas = np.argsort(-self.makna.skor(tanya), kind="stable")[:self.calon]
+        makna = self.makna.skor(tanya)
+        if awalan:
+            makna = np.where([p["id"].startswith(awalan) for p in self.potongan], makna, -np.inf)
+        atas = [i for i in np.argsort(-makna, kind="stable")[:self.calon] if np.isfinite(makna[i])]
+        atas = np.array(atas, dtype=int)
         hasil = np.full(len(self.teks), -np.inf)
         hasil[atas] = self.pemeriksa.predict([(tanya, self.teks[i]) for i in atas], show_progress_bar=False)
         if len(atas) > 3:
@@ -98,7 +103,7 @@ class Pencari:
                 hasil[atas[0]] = np.nextafter(np.float64(ketiga), np.inf)
         return hasil
 
-    def cari(self, tanya: str, n: int = 3) -> list[dict]:
-        skor = self.skor(tanya)
+    def cari(self, tanya: str, n: int = 3, awalan: str | None = None) -> list[dict]:
+        skor = self.skor(tanya, awalan)
         urut = np.argsort(-skor, kind="stable")[:min(n, self.calon)]
         return [{**self.potongan[i], "skor": float(skor[i])} for i in urut if np.isfinite(skor[i])]

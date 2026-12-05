@@ -161,14 +161,55 @@ class Berlomba:
             kolam.shutdown(wait=False, cancel_futures=True)
 
 
+SAPAAN = "Halo! Aku Tara, pemandu virtual Museum Nusantara Tara. Mau tanya tentang koleksi atau info kunjungan?"
+TERIMA_KASIH = "Sama-sama! Ada lagi yang ingin kamu ketahui tentang koleksi atau kunjungan museum?"
+PAMIT = "Sampai jumpa! Terima kasih sudah berkunjung ke Museum Nusantara Tara."
+KE_PETUGAS = ("Untuk hal ini sebaiknya langsung dibantu petugas. Petugas ada di meja informasi dekat pintu masuk. "
+              "Jika darurat, beri tahu petugas terdekat.")
+LUAR_TOPIK = "Maaf, aku hanya bisa membantu soal koleksi dan kunjungan Museum Nusantara Tara."
+YAKIN = 0.6
+KATA_TANYA = re.compile(r"\?|\b(apa|apaan|siapa|berapa|brp|kenapa|mengapa|bagaimana|gimana|kapan|mana|dimana|bisa|boleh|ada)\b")
+
+
+def balasan_sapaan(tanya: str) -> str:
+    t = tanya.lower()
+    if re.search(r"terima ?kasih|makasih|trims|thanks|thx|\bty\b", t):
+        return TERIMA_KASIH
+    if re.search(r"\b(bye|dadah?|daah|sampai (jumpa|ketemu|nanti)|see you)\b", t):
+        return PAMIT
+    return SAPAAN
+
+
+def arahkan(tanya: str, riwayat: list[str], pengenal) -> tuple[str, float]:
+    """Maksud pengunjung. Bila ragu, anggap pertanyaan biasa supaya tetap dicarikan jawaban."""
+    if pengenal is None:
+        return "koleksi", 0.0
+    if riwayat and kueri(tanya, riwayat) != tanya:
+        return "koleksi", 0.0  # pertanyaan lanjutan
+    m, p = pengenal.kenali(tanya)
+    if p < YAKIN:
+        return "koleksi", p
+    if m == "sapaan" and len(tanya.split()) > 3 and KATA_TANYA.search(tanya.lower()):
+        return "koleksi", p  # salam + pertanyaan: jawab pertanyaannya
+    return m, p
+
+
 def kueri(tanya: str, riwayat: list[str]) -> str:
     """Pertanyaan lanjutan ('itu dibuat dari apa?') digabung dengan pertanyaan sebelumnya."""
     lanjutan = re.search(r"\b(itu|ini|tersebut|tadi|\w{3,}nya)\b", tanya.lower())
     return f"{riwayat[-1]} {tanya}" if riwayat and lanjutan else tanya
 
 
-def jawab(tanya: str, riwayat: list[str], pencari, llm) -> dict:
-    hasil = pencari.cari(kueri(tanya, riwayat), 5)
+def jawab(tanya: str, riwayat: list[str], pencari, llm, pengenal=None) -> dict:
+    maksud, _ = arahkan(tanya, riwayat, pengenal)
+    if maksud == "sapaan":
+        return {"mode": "sapaan", "jawaban": balasan_sapaan(tanya), "sumber": []}
+    if maksud == "petugas":
+        return {"mode": "petugas", "jawaban": KE_PETUGAS, "sumber": []}
+    if maksud == "luar_topik":
+        return {"mode": "luar_topik", "jawaban": LUAR_TOPIK, "sumber": []}
+    awalan = "museum-" if maksud == "kunjungan" else None
+    hasil = pencari.cari(kueri(tanya, riwayat), 5, awalan) if awalan else pencari.cari(kueri(tanya, riwayat), 5)
     sumber = [{"no": i, "judul": f"{h['judul']}: {h['bagian']}", "url": h["sumber"], "lisensi": h["lisensi"],
                "kutipan": h["teks"]} for i, h in enumerate(hasil, 1)]
     isi = "SUMBER\n" + "\n\n".join(f"[{s['no']}] {s['judul']}\n{s['kutipan']}" for s in sumber)

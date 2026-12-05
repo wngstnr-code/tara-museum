@@ -8,6 +8,7 @@ from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from tara.cari import Pencari
+from tara.maksud import Pengenal
 from tara.penjawab import GLM, Berlomba, Gemini, jawab
 
 LLM = Berlomba(GLM(), Gemini())  # tanya keduanya, pakai yang lebih dulu menjawab
@@ -20,10 +21,15 @@ class PencariAman:
 
     def __init__(self):
         self.dasar = Pencari()
+        self.pengenal = Pengenal(self.dasar.makna.model)
 
-    def cari(self, tanya, n=3):
+    def cari(self, tanya, n=3, awalan=None):
         with kunci:
-            return self.dasar.cari(tanya, n)
+            return self.dasar.cari(tanya, n, awalan)
+
+    def kenali(self, tanya):
+        with kunci:
+            return self.pengenal.kenali(tanya)
 
 
 @asynccontextmanager
@@ -47,4 +53,4 @@ def halaman():
 
 @app.post("/api/chat")
 def chat(p: Pesan):
-    return jawab(p.tanya.strip(), [r[:500] for r in p.riwayat], app.state.pencari, LLM)
+    return jawab(p.tanya.strip(), [r[:500] for r in p.riwayat], app.state.pencari, LLM, app.state.pencari)

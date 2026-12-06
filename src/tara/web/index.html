@@ -13,20 +13,26 @@ form div{max-width:720px;margin:auto;display:flex;gap:8px}input{flex:1;min-width
 .tanya{margin-top:10px;background:#fff;color:#7a3b22;border:1px solid #7a3b22}
 label.ikon{font:inherit;padding:10px 14px;border-radius:10px;border:1px solid #7a3b22;color:#7a3b22;cursor:pointer}
 label.ikon:focus-within{outline:2px solid #7a3b22}
+.waktu{display:block;font-size:13px;color:#8a7866;margin-top:6px}#mik.rekam{background:#b3261e}
 button{font:inherit;padding:10px 18px;border:0;border-radius:10px;background:#7a3b22;color:#fff}button:disabled{opacity:.5}
 </style></head><body><main><h1>Tara</h1>
-<p class="ket">Pemandu museum fiktif. Pertanyaanmu dikirim ke layanan AI luar (Z.ai dan Google), jadi jangan tulis data pribadi. Foto yang kamu unggah hanya dikenali di server Tara dan tidak disimpan.</p>
+<p class="ket">Pemandu museum fiktif. Pertanyaanmu dikirim ke layanan AI luar (Z.ai dan Google), jadi jangan tulis data pribadi. Foto dan rekaman suaramu hanya diproses di server Tara dan tidak disimpan (teks pertanyaannya tetap dikirim ke layanan AI tadi).</p>
 <div id="log" aria-live="polite"></div></main>
-<form id="f"><div><label class="ikon">Foto<input id="ft" type="file" accept="image/jpeg,image/png,image/webp" hidden aria-label="Unggah foto benda"></label><input id="t" maxlength="500" required autocomplete="off" aria-label="Pertanyaan" placeholder="Tanya tentang koleksi atau museum"><button id="kirim">Kirim</button></div></form>
+<form id="f"><div><label class="ikon">Foto<input id="ft" type="file" accept="image/jpeg,image/png,image/webp" hidden aria-label="Unggah foto benda"></label><button type="button" id="mik" aria-pressed="false">Bicara</button><input id="t" maxlength="500" required autocomplete="off" aria-label="Pertanyaan" placeholder="Tanya tentang koleksi atau museum"><button id="kirim">Kirim</button></div></form>
 <script>
 const log=document.getElementById('log'),t=document.getElementById('t'),btn=document.getElementById('kirim'),riwayat=[];
 const buat=(tag,teks,kelas)=>{const e=document.createElement(tag);if(teks)e.textContent=teks;if(kelas)e.className=kelas;return e};
-const kirim=async q=>{btn.disabled=true;
+const kirim=async(q,suara)=>{btn.disabled=true;const t0=suara?suara.t0:performance.now();
  log.append(buat('div',q,'b saya'));const k=buat('div','Sedang mencari…','b tara');log.append(k);
  try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tanya:q,riwayat:riwayat.slice(-10)})});
   if(!r.ok)throw 0;const d=await r.json();k.textContent=d.jawaban;riwayat.push(q);
   for(const s of d.sumber){const x=buat('details');x.open=d.mode==='kutipan';x.append(buat('summary','Sumber: '+s.judul),buat('blockquote',s.kutipan));
    if(s.url.startsWith('https://')){const a=buat('a','Buka sumber');a.href=s.url;a.target='_blank';a.rel='noopener';x.append(a,' · '+s.lisensi)}k.append(x)}
+  if(suara){const w=buat('span','','waktu');k.append(w);const tJawab=performance.now();
+   const mulai=await bacakan(d.jawaban);const dt=x=>(x/1000).toFixed(1).replace('.',',')+' dtk';
+   const catat={dengar:suara.tDengar-suara.t0,jawab:tJawab-suara.tDengar,suara:mulai-tJawab,total:mulai-suara.t0};
+   (window.waktuTara=window.waktuTara||[]).push(catat);console.log('[Tara] waktu',catat);
+   w.textContent=`dengar ${dt(catat.dengar)} · jawab ${dt(catat.jawab)} · mulai bicara ${dt(catat.suara)} · total ${dt(catat.total)}`}
  }catch{k.textContent='Maaf, Tara sedang bermasalah. Coba lagi.'}
  btn.disabled=false;t.focus();k.scrollIntoView({block:'end'})};
 document.getElementById('f').onsubmit=e=>{e.preventDefault();const q=t.value.trim();if(!q)return;t.value='';kirim(q)};
@@ -43,4 +49,25 @@ ft.onchange=async()=>{const f=ft.files[0];ft.value='';if(!f)return;
   else k.textContent=`Tara belum kenal benda ini. Tara baru mengenal: ${TAHU}.`;
  }catch(x){k.textContent=typeof x==='string'?x:'Maaf, foto ini gagal dikenali. Coba lagi.'}
  k.scrollIntoView({block:'end'})};
+// suara: rekam -> /api/dengar -> chat -> /api/ucap per kalimat
+const mik=document.getElementById('mik');let perekam=null,potongan=[],tStop=0;
+const potongKalimat=teks=>{const k=teks.replace(/\s+/g,' ').match(/[^.!?]+[.!?]*/g)||[],h=[];
+ for(const x of k){if(h.length>1&&h[h.length-1].length<60)h[h.length-1]+=' '+x.trim();else h.push(x.trim())}return h.filter(Boolean)};
+const ambilSuara=teks=>fetch('/api/ucap',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({teks:teks.slice(0,600)})}).then(r=>r.ok?r.blob():null);
+const bacakan=async teks=>{const bagian=potongKalimat(teks);let mulai=null,berikut=bagian.length?ambilSuara(bagian[0]):null;
+ for(let i=0;i<bagian.length;i++){const blob=await berikut;berikut=i+1<bagian.length?ambilSuara(bagian[i+1]):null;if(!blob)continue;
+  const a=new Audio(URL.createObjectURL(blob));const selesai=new Promise(ok=>{a.onended=ok;a.onerror=ok});
+  if(!await a.play().then(()=>true,()=>false))continue;mulai=mulai??performance.now();await selesai}
+ return mulai??performance.now()};
+mik.onclick=async()=>{
+ if(perekam){tStop=performance.now();perekam.stop();return}
+ let aliran;try{aliran=await navigator.mediaDevices.getUserMedia({audio:true})}catch{log.append(buat('div','Mikrofon tidak bisa dipakai. Izinkan mikrofon di browser, lalu coba lagi.','b tara'));return}
+ potongan=[];perekam=new MediaRecorder(aliran);perekam.ondataavailable=e=>potongan.push(e.data);
+ perekam.onstop=async()=>{aliran.getTracks().forEach(x=>x.stop());const jenis=perekam.mimeType;perekam=null;mik.textContent='Bicara';mik.classList.remove('rekam');mik.setAttribute('aria-pressed','false');
+  const k=buat('div','Sedang mendengarkan…','b tara');log.append(k);k.scrollIntoView({block:'end'});
+  try{const r=await fetch('/api/dengar',{method:'POST',headers:{'Content-Type':jenis||'application/octet-stream'},body:new Blob(potongan,{type:jenis})});const d=await r.json();
+   if(!r.ok)throw d.detail||0;k.remove();if(!d.teks){log.append(buat('div','Tara tidak menangkap suaramu. Coba ucapkan lagi lebih dekat ke mikrofon.','b tara'));return}
+   kirim(d.teks,{t0:tStop,tDengar:performance.now()})}
+  catch(x){k.textContent=typeof x==='string'?x:'Maaf, rekaman gagal didengar. Coba lagi.'}};
+ perekam.start();mik.textContent='Selesai';mik.classList.add('rekam');mik.setAttribute('aria-pressed','true')};
 </script></body></html>

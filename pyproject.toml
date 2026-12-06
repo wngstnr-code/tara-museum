@@ -3,7 +3,9 @@ name = "tara-museum"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "av<16",
     "fastapi>=0.165.1",
+    "faster-whisper>=1.2.1",
     "httpx>=0.29.0",
     "numpy>=2.5.5",
     "pillow>=13.0.0",

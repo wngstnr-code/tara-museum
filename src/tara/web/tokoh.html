@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tokoh Tara</title>
+<style>body{margin:0;font:16px/1.5 Georgia,serif;background:#f5efe4;color:#2b211a}main{max-width:720px;margin:auto;padding:24px 16px}
+canvas{display:block;width:100%;height:520px;background:linear-gradient(#efe6d6,#e3d5bd);border-radius:14px}
+button{font:inherit;padding:8px 14px;border:0;border-radius:10px;background:#7a3b22;color:#fff;cursor:pointer;margin-top:12px}button:disabled{opacity:.5}
+small{color:#8a7866;display:block;margin-top:10px}</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+ "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head><body><main>
+<h1>Tokoh Tara</h1>
+<canvas id="panggung"></canvas>
+<button id="coba" disabled>Coba bicara</button> <span id="status">Memuat…</span>
+<small>Part minifig dari pustaka LDraw (CC BY 2.0, ldraw.org). Motif batik kawung, peci, dan wajah dibuat sendiri.</small>
+</main>
+<script type="module">
+import {buatTara} from '/statis/tokoh.js';
+const status=document.getElementById('status'),tombol=document.getElementById('coba');
+try{
+ const tara=await buatTara(document.getElementById('panggung'));status.textContent='';tombol.disabled=false;
+ let konteks=null,suara=null;
+ tombol.onclick=async()=>{tombol.disabled=true;
+  try{konteks=konteks||new AudioContext();await konteks.resume();
+   if(!suara){const r=await fetch('/api/ucap',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({teks:'Halo, aku Tara, pemandu Museum Nusantara Tara. Mau tahu tentang keris atau angklung?'})});suara=await konteks.decodeAudioData(await r.arrayBuffer())}
+   const src=konteks.createBufferSource();src.buffer=suara;const an=konteks.createAnalyser();an.fftSize=1024;src.connect(an);an.connect(konteks.destination);
+   tara.bicara(an);src.onended=()=>{tara.bicara(null);tombol.disabled=false};src.start()}catch(e){console.error(e);tombol.disabled=false}};
+}catch(e){console.error(e);status.textContent='Gagal memuat tokoh: '+e.message}
+</script></body></html>

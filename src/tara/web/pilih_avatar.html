@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pilih tokoh Tara</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Georgia,serif;background:#f5efe4;color:#2b211a}
+main{max-width:1200px;margin:auto;padding:24px 16px 60px}h1{margin:0;font-size:28px}p.ket{color:#6b5a4c;max-width:780px}
+.kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.kartu{background:#fff;border:1px solid #e2d6c3;border-radius:12px;overflow:hidden}
+.kartu canvas{display:block;width:100%;height:340px;background:linear-gradient(#efe6d6,#e3d5bd);cursor:grab}
+.isi{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.isi b{font-size:18px}.isi small{color:#8a7866;display:block}
+button{font:inherit;padding:8px 14px;border:0;border-radius:10px;background:#7a3b22;color:#fff;cursor:pointer}button:disabled{opacity:.5}
+.dua{background:#fff;color:#7a3b22;border:1px solid #7a3b22}
+.atas{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+</style>
+<script type="importmap">{"imports":{
+ "three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+ "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+ "@pixiv/three-vrm":"https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.4.0/lib/three-vrm.module.min.js"}}</script>
+</head><body><main>
+<h1>Pilih tokoh untuk Tara</h1>
+<p class="ket">Semua tokoh dari koleksi 100Avatars (Polygonal Mind) berlisensi CC0: bebas dipakai tanpa syarat. Geser untuk memutar, gulir untuk mendekat. Klik <b>Coba bicara</b> untuk mendengar suara Tara dengan gerak bibir.</p>
+<div class="atas"><button class="dua" id="dekat">Lihat wajah</button><span id="status"></span></div>
+<div class="kisi" id="kisi"></div>
+</main>
+<script type="module">
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {VRMLoaderPlugin, VRMUtils} from '@pixiv/three-vrm';
+
+const KALIMAT='Halo, aku Tara, pemandu Museum Nusantara Tara. Mau tahu tentang keris atau angklung?';
+const kisi=document.getElementById('kisi'),panggung=[];let wajah=false,suara=null,konteks=null;
+
+async function ambilSuara(){
+ if(suara)return suara;
+ konteks=konteks||new AudioContext();
+ const r=await fetch('/api/ucap',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({teks:KALIMAT})});
+ suara=await konteks.decodeAudioData(await r.arrayBuffer());return suara}
+
+function arahkanKamera(p){
+ const {kamera,kendali,vrm}=p;const kepala=vrm.humanoid.getNormalizedBoneNode('head');const kp=new THREE.Vector3();kepala.getWorldPosition(kp);
+ const kotak=new THREE.Box3().setFromObject(vrm.scene),tinggi=kotak.max.y-kotak.min.y;
+ if(wajah){kendali.target.set(kp.x,kp.y,kp.z);kamera.position.set(kp.x,kp.y,kp.z+tinggi*0.55)}
+ else{const tengah=(kotak.max.y+kotak.min.y)/2;kendali.target.set(0,tengah,0);kamera.position.set(0,tengah,tinggi*2.2)}
+ kendali.update()}
+
+async function buatKartu(c){
+ const kartu=document.createElement('div');kartu.className='kartu';
+ const kanvas=document.createElement('canvas');kartu.append(kanvas);
+ const isi=document.createElement('div');isi.className='isi';
+ isi.innerHTML=`<div><b></b><small></small></div>`;isi.querySelector('b').textContent=c.nama;isi.querySelector('small').textContent=c.id+' · CC0';
+ const tombol=document.createElement('button');tombol.textContent='Coba bicara';tombol.disabled=true;isi.append(tombol);kartu.append(isi);kisi.append(kartu);
+ const renderer=new THREE.WebGLRenderer({canvas:kanvas,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+ const scene=new THREE.Scene();scene.add(new THREE.HemisphereLight(0xffffff,0x8a7866,2.2));const l=new THREE.DirectionalLight(0xffffff,1.6);l.position.set(1,2,2);scene.add(l);
+ const kamera=new THREE.PerspectiveCamera(30,1,0.05,50);const kendali=new OrbitControls(kamera,kanvas);kendali.enablePan=false;
+ const loader=new GLTFLoader();loader.register(p=>new VRMLoaderPlugin(p));
+ const gltf=await loader.loadAsync('/avatar-calon/'+encodeURIComponent(c.berkas));const vrm=gltf.userData.vrm;
+ VRMUtils.removeUnnecessaryVertices(gltf.scene);VRMUtils.rotateVRM0(vrm);scene.add(vrm.scene);
+ const h=vrm.humanoid;const lengan=(n,z)=>{const b=h.getNormalizedBoneNode(n);if(b)b.rotation.z=z};
+ lengan('leftUpperArm',1.2);lengan('rightUpperArm',-1.2);lengan('leftLowerArm',0.15);lengan('rightLowerArm',-0.15);
+ vrm.update(0);
+ const p={kanvas,renderer,scene,kamera,kendali,vrm,bicara:null,kedip:2+Math.random()*3,waktu:0};panggung.push(p);arahkanKamera(p);
+ tombol.disabled=false;
+ tombol.onclick=async()=>{tombol.disabled=true;try{const buf=await ambilSuara();await konteks.resume();
+  const src=konteks.createBufferSource();src.buffer=buf;const an=konteks.createAnalyser();an.fftSize=1024;src.connect(an);an.connect(konteks.destination);
+  p.bicara={an,data:new Float32Array(an.fftSize)};src.onended=()=>{p.bicara=null;tombol.disabled=false};src.start()}catch{tombol.disabled=false}};
+}
+
+const jam=new THREE.Clock();
+function putar(){
+ requestAnimationFrame(putar);const dt=jam.getDelta();
+ for(const p of panggung){
+  const w=p.kanvas.clientWidth,t=p.kanvas.clientHeight;if(p.renderer.domElement.width!==Math.floor(w*p.renderer.getPixelRatio())){p.renderer.setSize(w,t,false);p.kamera.aspect=w/t;p.kamera.updateProjectionMatrix()}
+  p.waktu+=dt;const e=p.vrm.expressionManager;
+  // napas & sedikit goyang
+  const dada=p.vrm.humanoid.getNormalizedBoneNode('spine');if(dada)dada.rotation.x=Math.sin(p.waktu*1.6)*0.02;
+  const kpl=p.vrm.humanoid.getNormalizedBoneNode('head');if(kpl)kpl.rotation.y=Math.sin(p.waktu*0.5)*0.08;
+  // kedip
+  p.kedip-=dt;let k=0;if(p.kedip<0.15&&p.kedip>0)k=1-Math.abs(p.kedip-0.075)/0.075;if(p.kedip<=0)p.kedip=2.5+Math.random()*3;
+  if(e){e.setValue('blink',k);
+   let a=0,o=0,i=0;
+   if(p.bicara){p.bicara.an.getFloatTimeDomainData(p.bicara.data);let s=0;for(const v of p.bicara.data)s+=v*v;const rms=Math.sqrt(s/p.bicara.data.length);
+    a=Math.min(1,rms*7);o=a*0.5*(0.5+0.5*Math.sin(p.waktu*9));i=a*0.3*(0.5+0.5*Math.cos(p.waktu*7));a*=0.8}
+   e.setValue('aa',a);e.setValue('oh',o);e.setValue('ih',i)}
+  p.vrm.update(dt);p.kendali.update();p.renderer.render(p.scene,p.kamera)}}
+putar();
+
+document.getElementById('dekat').onclick=e=>{wajah=!wajah;e.target.textContent=wajah?'Lihat seluruh badan':'Lihat wajah';panggung.forEach(arahkanKamera)};
+const status=document.getElementById('status');status.textContent='Memuat tokoh…';
+const calon=await (await fetch('/api/avatar-calon')).json();
+for(const c of calon){try{await buatKartu(c)}catch(x){console.error(c.berkas,x)}}
+status.textContent=`${panggung.length} tokoh siap.`;
+</script></body></html>

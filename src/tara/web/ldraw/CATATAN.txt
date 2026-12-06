@@ -1,0 +1,5 @@
+Part minifig di folder ini berasal dari LDraw Parts Library (https://www.ldraw.org),
+disalin dari cermin github.com/gkjohnson/ldraw-parts-library.
+Lisensi: Creative Commons Attribution 2.0 (CCAL 2.0), lihat CAreadme.txt di ldraw.org.
+Pembuat tiap part tercantum di baris "Author:" dalam berkasnya.
+LDraw adalah karya komunitas, tidak berafiliasi dengan The LEGO Group.

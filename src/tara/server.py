@@ -6,6 +6,7 @@ from threading import Lock, Thread
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, Response
+from fastapi.staticfiles import StaticFiles
 from starlette.concurrency import run_in_threadpool
 from pydantic import BaseModel, Field
 
@@ -181,3 +182,39 @@ async def simpan_rekam(soal_id: str, r: Request):
     (FOLDER_USER / f"{soal_id}.webm").write_bytes(data)
     return {"ok": True}
 
+
+# Pratinjau calon avatar (tahap 10): hanya dari laptop ini; berkas calon tidak ikut git
+CALON_AVATAR = Path(__file__).resolve().parents[2] / "data" / "avatar_calon"
+
+
+@app.get("/pilih-avatar")
+def halaman_pilih_avatar(r: Request):
+    hanya_lokal(r)
+    return FileResponse(Path(__file__).parent / "web" / "pilih_avatar.html")
+
+
+@app.get("/api/avatar-calon")
+def daftar_avatar_calon(r: Request):
+    hanya_lokal(r)
+    import json
+    return json.loads((CALON_AVATAR / "calon.json").read_text())
+
+
+@app.get("/avatar-calon/{berkas}")
+def berkas_avatar_calon(berkas: str, r: Request):
+    hanya_lokal(r)
+    import json
+    sah = {x["berkas"] for x in json.loads((CALON_AVATAR / "calon.json").read_text())}
+    if berkas not in sah:
+        raise HTTPException(404, "Tidak ada.")
+    return FileResponse(CALON_AVATAR / berkas, media_type="model/gltf-binary")
+
+
+# Berkas statis untuk tokoh 3D (modul tokoh.js dan part LDraw)
+WEB = Path(__file__).parent / "web"
+app.mount("/statis", StaticFiles(directory=WEB), name="statis")
+
+
+@app.get("/tokoh")
+def halaman_tokoh():
+    return FileResponse(WEB / "tokoh.html")

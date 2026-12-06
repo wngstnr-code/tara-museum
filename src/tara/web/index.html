@@ -4,20 +4,24 @@
 <style>
 *{box-sizing:border-box}body{margin:0;font:17px/1.55 Georgia,serif;background:#f5efe4;color:#2b211a}
 main{max-width:720px;margin:auto;padding:24px 16px 120px}h1{margin:0;font-size:30px}p.ket{margin:4px 0 20px;color:#6b5a4c}
-.b{padding:12px 16px;border-radius:12px;margin:10px 0;max-width:88%;white-space:pre-wrap}
+.b{padding:12px 16px;border-radius:12px;margin:10px 0;max-width:88%;width:fit-content;white-space:pre-wrap}
 .saya{background:#7a3b22;color:#fff;margin-left:auto}.tara{background:#fff;border:1px solid #e2d6c3}
 details{font-size:15px;margin-top:8px;white-space:normal}a{color:#7a3b22}blockquote{margin:6px 0;padding-left:10px;border-left:3px solid #d9c8ae}
 form{position:fixed;inset:auto 0 0;background:#f5efe4;border-top:1px solid #e2d6c3;padding:12px 16px}
 form div{max-width:720px;margin:auto;display:flex;gap:8px}input{flex:1;min-width:0;font:inherit;padding:10px 12px;border:1px solid #b9a58a;border-radius:10px}
+.foto{max-width:220px;max-height:220px;border-radius:8px;display:block}.saya:has(.foto){padding:6px}
+.tanya{margin-top:10px;background:#fff;color:#7a3b22;border:1px solid #7a3b22}
+label.ikon{font:inherit;padding:10px 14px;border-radius:10px;border:1px solid #7a3b22;color:#7a3b22;cursor:pointer}
+label.ikon:focus-within{outline:2px solid #7a3b22}
 button{font:inherit;padding:10px 18px;border:0;border-radius:10px;background:#7a3b22;color:#fff}button:disabled{opacity:.5}
 </style></head><body><main><h1>Tara</h1>
-<p class="ket">Pemandu museum fiktif. Pertanyaanmu dikirim ke layanan AI luar (Z.ai dan Google), jadi jangan tulis data pribadi.</p>
+<p class="ket">Pemandu museum fiktif. Pertanyaanmu dikirim ke layanan AI luar (Z.ai dan Google), jadi jangan tulis data pribadi. Foto yang kamu unggah hanya dikenali di server Tara dan tidak disimpan.</p>
 <div id="log" aria-live="polite"></div></main>
-<form id="f"><div><input id="t" maxlength="500" required autocomplete="off" aria-label="Pertanyaan" placeholder="Tanya tentang koleksi atau museum"><button>Kirim</button></div></form>
+<form id="f"><div><label class="ikon">Foto<input id="ft" type="file" accept="image/jpeg,image/png,image/webp" hidden aria-label="Unggah foto benda"></label><input id="t" maxlength="500" required autocomplete="off" aria-label="Pertanyaan" placeholder="Tanya tentang koleksi atau museum"><button id="kirim">Kirim</button></div></form>
 <script>
-const log=document.getElementById('log'),t=document.getElementById('t'),btn=document.querySelector('button'),riwayat=[];
+const log=document.getElementById('log'),t=document.getElementById('t'),btn=document.getElementById('kirim'),riwayat=[];
 const buat=(tag,teks,kelas)=>{const e=document.createElement(tag);if(teks)e.textContent=teks;if(kelas)e.className=kelas;return e};
-document.getElementById('f').onsubmit=async e=>{e.preventDefault();const q=t.value.trim();if(!q)return;t.value='';btn.disabled=true;
+const kirim=async q=>{btn.disabled=true;
  log.append(buat('div',q,'b saya'));const k=buat('div','Sedang mencari…','b tara');log.append(k);
  try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tanya:q,riwayat:riwayat.slice(-10)})});
   if(!r.ok)throw 0;const d=await r.json();k.textContent=d.jawaban;riwayat.push(q);
@@ -25,4 +29,18 @@ document.getElementById('f').onsubmit=async e=>{e.preventDefault();const q=t.val
    if(s.url.startsWith('https://')){const a=buat('a','Buka sumber');a.href=s.url;a.target='_blank';a.rel='noopener';x.append(a,' · '+s.lisensi)}k.append(x)}
  }catch{k.textContent='Maaf, Tara sedang bermasalah. Coba lagi.'}
  btn.disabled=false;t.focus();k.scrollIntoView({block:'end'})};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const q=t.value.trim();if(!q)return;t.value='';kirim(q)};
+const ft=document.getElementById('ft'),TAHU='keris, rencong, mandau, angklung, gong, wayang kulit, wayang golek, barong, ondel-ondel, dan kendang';
+ft.onchange=async()=>{const f=ft.files[0];ft.value='';if(!f)return;
+ const s=buat('div','','b saya'),img=buat('img','','foto');img.alt='Foto yang kamu unggah';img.src=URL.createObjectURL(f);s.append(img);log.append(s);
+ const k=buat('div','Sedang mengenali foto…','b tara');log.append(k);k.scrollIntoView({block:'end'});
+ try{const r=await fetch('/api/foto',{method:'POST',headers:{'Content-Type':f.type||'application/octet-stream'},body:f});const d=await r.json();
+  if(!r.ok)throw d.detail||0;
+  const pct=v=>Math.round(v*100)+'%',tombol=(teks,nama)=>{const b=buat('button',teks,'tanya');b.type='button';b.onclick=()=>{k.querySelectorAll('button').forEach(x=>x.disabled=true);kirim('Ceritakan tentang '+nama.toLowerCase())};return b};
+  if(d.tingkat==='yakin'){k.textContent=`Tampaknya ini ${d.nama}.`;k.title=`skor ${pct(d.yakin)}`;k.append(buat('br'),tombol('Ceritakan tentang '+d.nama.toLowerCase(),d.nama))}
+  else if(d.tingkat==='ragu'){const [a,b]=d.kandidat;k.textContent=`Mungkin ini ${a.nama}? Tara belum yakin, bisa juga ${b.nama}. Pilih yang cocok:`;
+   const baris=buat('div');baris.style.cssText='display:flex;gap:8px;flex-wrap:wrap';const bukan=buat('button','Bukan keduanya','tanya');bukan.type='button';bukan.onclick=()=>{k.querySelectorAll('button').forEach(x=>x.disabled=true);log.append(buat('div','Maaf, Tara belum kenal benda ini. Tara baru mengenal: '+TAHU+'.','b tara'))};baris.append(tombol(a.nama,a.nama),tombol(b.nama,b.nama),bukan);k.append(baris)}
+  else k.textContent=`Tara belum kenal benda ini. Tara baru mengenal: ${TAHU}.`;
+ }catch(x){k.textContent=typeof x==='string'?x:'Maaf, foto ini gagal dikenali. Coba lagi.'}
+ k.scrollIntoView({block:'end'})};
 </script></body></html>

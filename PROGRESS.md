@@ -1,8 +1,8 @@
 # Progres Tara
 
-Terakhir diperbarui: 5 Desember 2026
+Terakhir diperbarui: 6 Desember 2026 (sore)
 
-**Posisi sekarang: tahap 7 selesai. Berikutnya tahap 8 (pengenal foto). Pantauan: http://localhost:8001**
+**Posisi sekarang: tahap 8 selesai. Tahap 9 (suara) sedang dikerjakan. Aplikasi: http://127.0.0.1:8010. Pantauan: http://localhost:8001**
 
 Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 
@@ -15,8 +15,8 @@ Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 | ✅ | 5. Chat | Tara bisa diajak mengobrol |
 | ✅ | 6. Pengenal maksud | Tara paham keinginan pengunjung |
 | ✅ | 7. Penolakan jawaban | Tara berani bilang "tidak tahu" |
-| ⬜ | 8. Pengenal foto | Tara mengenali 10 benda |
-| ⬜ | 9. Suara | Tara mendengar dan berbicara |
+| ✅ | 8. Pengenal foto | Tara mengenali 10 benda |
+| 🔄 | 9. Suara | Tara mendengar dan berbicara |
 | ⬜ | 10. Avatar | Tara punya wajah dan gerak bibir |
 | ⬜ | 11. Penggabungan | Semua menjadi satu aplikasi |
 | ⬜ | 12. Pengujian | Laporan dengan angka nyata |
@@ -116,21 +116,43 @@ Catatan jujur: 60 soal tanpa jawaban ditulis AI; pertanyaan asli pengunjung bisa
 
 Selesai jika: 85% soal tanpa jawaban ditolak.
 
-## ⬜ 8. Pengenal foto
+## ✅ 8. Pengenal foto
 Melatih AI mengenali benda dari gambar.
-- [ ] Mengunduh dan melihat foto
-- [ ] Membuang foto salah dan kembar
-- [ ] Membagi data latihan dan ujian
-- [ ] Melatih model
-- [ ] Menguji foto benda lain
+- [x] Mengunduh dan melihat foto (Commons, Openverse, Europeana, Met), semua dicek lewat lembar kontak
+- [x] Membuang foto salah dan kembar
+- [x] Membagi data latihan dan ujian (dibagi per pengunggah; foto ujian yang mirip foto latih dibuang)
+- [x] Melatih model (DINOv2-small + regresi logistik; dipilih di validasi, bukan di ujian)
+- [x] Menguji foto benda lain
+- [x] Menyambung ke aplikasi: unggah foto → "Tampaknya ini X" / "Mungkin ini A? bisa juga B" / "belum kenal"
+- [x] Contoh "bukan koleksi" yang mirip (gamelan berbilah, xilofon, badik, golok, pedang, katana, talwar)
+- Ditunda: pedang/pisau lain masih kadang tertebak keris atau rencong (dicatat sebagai kelemahan)
 
-Selesai jika: 85% foto dari sumber lain ditebak benar.
+Hasil ujian terakhir (6 Des, model dengan contoh "bukan koleksi"):
+- 92 foto koleksi dari pengunggah lain: 81 dijawab yakin dan benar (88%), 9 ragu (semuanya benar di 2 tebakan teratas), 1 belum kenal, 1 salah
+- Tanpa batas penolakan: 88/92 benar (95,7%)
+- 21 foto benda lain baru (kukri, panabas): 4 lolos yakin; model sebelumnya 10
+- Alat musik berbilah (gambang, kolintang, balafon) kini umumnya ditolak
 
-## ⬜ 9. Suara
+Catatan:
+- Ujian benda lain sudah dipakai tiga kali (kujang/tifa/kolintang/noken → balafon/ranat/talempong/kampilan/celurit → kukri/panabas). Yang sudah terlihat dipindah ke validasi.
+- Kelemahan: kampilan (pedang Filipina) masih 6/12 tertebak keris di validasi. Ondel-ondel dan kendang datanya sedikit.
+- Kategori "Kalis" di Commons ternyata foto pemandangan, jadi dibuang.
+
+Selesai jika: 85% foto dari sumber lain ditebak benar. (Tercapai: 95,7% tanpa batas, 88% yakin dan benar.)
+
+## 🔄 9. Suara
 Mengubah ucapan jadi teks, dan jawaban jadi suara.
-- [ ] Suara ke teks
-- [ ] Teks ke suara
-- [ ] Mengukur kecepatan
+- [x] Suara ke teks: faster-whisper large-v3-turbo di GPU Mac (MPS)
+  - Dipilih di 80 rekaman FLEURS bahasa Indonesia (CC-BY 4.0): tiny 62%, base 41%, small 20%, medium 10,5%, turbo 7,1% kata salah
+  - Ujian sekali di 176 rekaman lain: 5,7% kata salah, median 2,7 dtk untuk rekaman ±11 dtk
+- [x] Teks ke suara: MMS-TTS bahasa Indonesia (Meta, CC-BY-NC 4.0). Piper tidak dipakai karena lisensi suaranya tidak jelas
+  - Angka, jam, rupiah, dan singkatan diubah jadi kata (kosakata model tidak punya angka 3/7/8/9 dan tanda baca)
+  - ±10x lebih cepat dari panjang suaranya
+- [x] Tombol "Bicara" di aplikasi: rekam → teks → jawaban dibacakan per kalimat; rekaman tidak disimpan
+- [ ] Mengukur kecepatan dengan suara sungguhan (sasaran median 4 dtk sampai suara mulai)
+- [ ] Uji dengan suara user/teman untuk nama koleksi (keris, rencong, ondel-ondel …)
+
+Catatan: FLEURS berisi kalimat berita umum, bukan pertanyaan museum. Nama koleksi belum diuji.
 
 ## ⬜ 10. Avatar
 Menampilkan tokoh 3D yang berbicara.

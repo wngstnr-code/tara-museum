@@ -1,3 +1,4 @@
+import pytest
 import json
 
 from tara.penjawab import TIDAK_TAHU, Berantai, Berlomba, LayananGagal, jawab, kueri
@@ -126,3 +127,16 @@ def test_kunjungan_hanya_cari_info_museum():
 def test_nomor_sumber_berupa_teks():
     h = jawab("bahan?", [], Pencari(), llm(ada_jawaban=True, jawaban="Bambu.", sumber=["1"]))
     assert h["mode"] == "ai" and h["sumber"][0]["no"] == 1
+
+
+@pytest.mark.parametrize("tanya", ["Siapa kamu?", "Halo, kamu siapa?", "Halo ini siapa dan apa", "Tara itu apa?", "kamu apa sih"])
+def test_tanya_diri_ke_info_museum(tanya):
+    from tara.penjawab import arahkan
+    assert arahkan(tanya, [], object())[0] == "kunjungan"
+
+
+@pytest.mark.parametrize("tanya", ["Apa itu keris?", "Keris ini dari mana?", "Siapa pembuat wayang golek pertama di Jawa Barat dulu?",
+                                   "Ramalan zodiakku hari ini apa?", "film bioskop minggu ini apa", "Siapa itu Dewi Sri?"])
+def test_bukan_tanya_diri(tanya):
+    from tara.penjawab import TANYA_DIRI
+    assert not (TANYA_DIRI.search(tanya.lower()) and len(tanya.split()) <= 8)

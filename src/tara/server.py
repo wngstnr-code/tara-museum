@@ -13,7 +13,7 @@ from tara.cari import Pencari
 from tara.kenali_foto import UKURAN_MAKS, FotoTidakSah, PengenalFoto
 from tara.maksud import Pengenal
 from tara.penjawab import GLM, Berlomba, Gemini, jawab
-from tara.suara import UKURAN_AUDIO_MAKS, Pendengar, Pengucap, SuaraTidakSah
+from tara.suara import FOLDER_USER, UKURAN_AUDIO_MAKS, Pendengar, Pengucap, SuaraTidakSah, soal_rekam
 
 LLM = Berlomba(GLM(), Gemini())  # tanya keduanya, pakai yang lebih dulu menjawab
 
@@ -38,11 +38,34 @@ class PencariAman:
             return self.pengenal.kenali(tanya)
 
 
+terakhir_dipakai = [0.0]
+JEDA_JAGA = 45  # detik
+
+
+def panaskan_suara():
+    """Ucapkan "halo" lalu dengarkan lagi: kedua model termuat dan siap sebelum pengunjung pertama.
+    Sesudahnya, bila server diam > 45 dtk, ulangi kecil-kecilan supaya model tidak terdorong ke swap (RAM 8 GB)."""
+    import logging
+    import time
+    mulai = time.perf_counter()
+    contoh = muat("pengucap", Pengucap).ucap("halo, selamat datang")
+    muat("pendengar", Pendengar).dengar(contoh)
+    logging.getLogger("uvicorn.error").info("Model suara siap (%.1f dtk)", time.perf_counter() - mulai)
+    terakhir_dipakai[0] = time.monotonic()
+    while os.environ.get("TARA_JAGA_PANAS", "1") == "1":
+        time.sleep(JEDA_JAGA / 3)
+        if time.monotonic() - terakhir_dipakai[0] > JEDA_JAGA:
+            app.state.pengucap.ucap("halo")
+            app.state.pendengar.dengar(contoh)
+            app.state.pencari.cari("keris")
+            terakhir_dipakai[0] = time.monotonic()
+
+
 @asynccontextmanager
 async def hidup(app):
     app.state.pencari = PencariAman()
     if os.environ.get("TARA_PANASKAN_SUARA", "1") == "1":  # muat model suara di latar belakang
-        Thread(target=lambda: (muat("pendengar", Pendengar), muat("pengucap", Pengucap).ucap("halo")), daemon=True).start()
+        Thread(target=panaskan_suara, daemon=True).start()
     yield
 
 
@@ -104,6 +127,8 @@ async def baca_badan(r: Request, maks: int, pesan: str) -> bytes:
 
 
 def dengar_sinkron(data: bytes) -> dict:
+    import time
+    terakhir_dipakai[0] = time.monotonic()
     try:
         return {"teks": muat("pendengar", Pendengar).dengar(data)}
     except SuaraTidakSah as e:
@@ -123,4 +148,36 @@ class Ucapan(BaseModel):
 
 @app.post("/api/ucap")
 def ucap(u: Ucapan):
+    import time
+    terakhir_dipakai[0] = time.monotonic()
     return Response(muat("pengucap", Pengucap).ucap(u.teks), media_type="audio/wav")
+
+
+# Rekam soal untuk menguji suara ke teks (hanya dari laptop ini; rekaman disimpan di data/suara/user, tidak ikut git)
+def hanya_lokal(r: Request):
+    if r.client is None or r.client.host not in ("127.0.0.1", "::1"):
+        raise HTTPException(403, "Hanya bisa dari komputer server.")
+
+
+@app.get("/rekam")
+def halaman_rekam(r: Request):
+    hanya_lokal(r)
+    return FileResponse(Path(__file__).parent / "web" / "rekam.html")
+
+
+@app.get("/api/rekam")
+def daftar_rekam(r: Request):
+    hanya_lokal(r)
+    return [{**x, "sudah": (FOLDER_USER / f"{x['id']}.webm").exists()} for x in soal_rekam()]
+
+
+@app.post("/api/rekam/{soal_id}")
+async def simpan_rekam(soal_id: str, r: Request):
+    hanya_lokal(r)
+    if soal_id not in {x["id"] for x in soal_rekam()}:
+        raise HTTPException(404, "Soal tidak dikenal.")
+    data = await baca_badan(r, UKURAN_AUDIO_MAKS, "Rekaman harus di bawah 10 MB.")
+    FOLDER_USER.mkdir(parents=True, exist_ok=True)
+    (FOLDER_USER / f"{soal_id}.webm").write_bytes(data)
+    return {"ok": True}
+

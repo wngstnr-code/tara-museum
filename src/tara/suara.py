@@ -93,31 +93,60 @@ def untuk_suara(teks: str) -> list[tuple[str, float]]:
     return hasil
 
 
+# 4-bit dipilih di 80 rekaman "pilih": 8,3% vs 6,8% kata salah, tapi memori 746 MB vs 1.751 MB (laptop 8 GB)
+# Petunjuk awal untuk whisper: dipilih di 22 rekaman user putaran 1 (4-bit: 18,7% -> 13,4% kata salah, nama koleksi 8/17 -> 13/17)
+PETUNJUK = ("Tanya jawab pemandu museum tentang keris, rencong, mandau, angklung, gong, kendang, wayang kulit, "
+            "wayang golek, barong, dan ondel-ondel.")
+MLX_MODEL = {"large-v3-turbo": "mlx-community/whisper-large-v3-turbo-q4"}
+
+
+def mesin_terbaik() -> str:
+    """mlx-whisper di Mac chip Apple (jauh lebih cepat untuk rekaman pendek), selain itu faster-whisper."""
+    try:
+        import mlx_whisper  # noqa: F401
+        return "mlx"
+    except ImportError:
+        return "ct2"
+
+
 class Pendengar:
-    def __init__(self, ukuran: str = WHISPER_DIPAKAI, perangkat: str | None = None):
-        from faster_whisper import WhisperModel
-        perangkat = perangkat or perangkat_terbaik()
-        try:
-            self.model = WhisperModel(ukuran, device=perangkat, compute_type="int8" if perangkat == "cpu" else "float16")
-        except Exception:  # MPS di CTranslate2 masih eksperimental
-            self.model = WhisperModel(ukuran, device="cpu", compute_type="int8")
+    def __init__(self, ukuran: str = WHISPER_DIPAKAI, perangkat: str | None = None, mesin: str | None = None):
+        self.mesin = mesin or (mesin_terbaik() if ukuran in MLX_MODEL else "ct2")
+        if self.mesin == "mlx":
+            import mlx.core as mx
+            import mlx_whisper
+            mx.set_cache_limit(0)  # tanpa ini MLX menimbun cache: 3,4 GB vs 1,75 GB, kecepatan sama (RAM laptop 8 GB)
+            self.mlx, self.repo = mlx_whisper, MLX_MODEL[ukuran]
+        else:
+            from faster_whisper import WhisperModel
+            perangkat = perangkat or perangkat_terbaik()
+            try:
+                self.model = WhisperModel(ukuran, device=perangkat, compute_type="int8" if perangkat == "cpu" else "float16")
+            except Exception:  # MPS di CTranslate2 masih eksperimental
+                self.model = WhisperModel(ukuran, device="cpu", compute_type="int8")
         self.kunci = Lock()
 
     def dengar(self, data: bytes | str) -> str:
+        from faster_whisper import decode_audio
         if isinstance(data, bytes):
             if not data or len(data) > UKURAN_AUDIO_MAKS:
                 raise SuaraTidakSah("Rekaman harus di bawah 10 MB.")
             data = io.BytesIO(data)
+        try:
+            audio = decode_audio(data, sampling_rate=16000)
+        except Exception as e:  # berkas rusak / bukan audio
+            raise SuaraTidakSah("Rekaman tidak bisa dibaca.") from e
+        if len(audio) > DETIK_MAKS * 16000:
+            raise SuaraTidakSah(f"Rekaman maksimal {DETIK_MAKS} detik.")
+        if len(audio) < 1600 or float(np.abs(audio).max(initial=0)) < 1e-3:
+            return ""  # terlalu pendek atau hening
         with self.kunci:
-            try:
-                bagian, info = self.model.transcribe(data, language="id", beam_size=1, vad_filter=True)
-                if info.duration > DETIK_MAKS:
-                    raise SuaraTidakSah(f"Rekaman maksimal {DETIK_MAKS} detik.")
-                return " ".join(b.text.strip() for b in bagian).strip()
-            except SuaraTidakSah:
-                raise
-            except Exception as e:  # berkas rusak / bukan audio
-                raise SuaraTidakSah("Rekaman tidak bisa dibaca.") from e
+            if self.mesin == "mlx":
+                r = self.mlx.transcribe(audio, path_or_hf_repo=self.repo, language="id", initial_prompt=PETUNJUK,
+                                        condition_on_previous_text=False, verbose=None)
+                return " ".join(b["text"].strip() for b in r["segments"] if b.get("no_speech_prob", 0) < 0.6).strip()
+            bagian, _ = self.model.transcribe(audio, language="id", beam_size=1, vad_filter=True, initial_prompt=PETUNJUK)
+            return " ".join(b.text.strip() for b in bagian).strip()
 
 
 class Pengucap:
@@ -145,6 +174,34 @@ class Pengucap:
         return b.getvalue()
 
 
+FOLDER_USER = FOLDER / "user"  # rekaman suara user untuk ujian (tidak ikut git)
+NAMA_KOLEKSI = ["keris", "rencong", "mandau", "angklung", "gong", "kendang", "wayang kulit", "wayang golek",
+                "barong", "ondel ondel"]
+
+
+PUTARAN_REKAM = 2  # putaran 1 dipakai memilih (petunjuk, model); putaran 2 untuk ujian akhir
+
+
+def soal_rekam(putaran: int = PUTARAN_REKAM) -> list[dict]:
+    """22 soal pendek dari bagian ujian: 2 per koleksi + 2 museum, berbeda tiap putaran. Dibaca user untuk menguji suara ke teks."""
+    import json
+    hasil = []
+    for berkas in sorted((AKAR / "data" / "soal").glob("*.json")):
+        if berkas.stem in ("tanpa_jawaban", "manusia"):
+            continue
+        pilih = [x for x in json.loads(berkas.read_text()) if x["pembagian"] == "ujian" and len(x["pertanyaan"]) < 75]
+        pilih = pilih[2 * (putaran - 1):2 * putaran]
+        hasil += [{"id": x["id"], "benda": x["benda"], "teks": x["pertanyaan"]} for x in pilih]
+    return hasil
+
+
+def nama_tertangkap(acuan: str, hasil: str) -> tuple[int, int]:
+    """(nama koleksi yang ikut tertulis benar, nama koleksi yang diucapkan)."""
+    a, h = " ".join(rapikan(acuan.replace("-", " "))), " ".join(rapikan(hasil.replace("-", " ")))
+    ada = [n for n in NAMA_KOLEKSI if re.search(rf"\b{n}\b", a)]
+    return sum(bool(re.search(rf"\b{n}\b", h)) for n in ada), len(ada)
+
+
 def fleurs() -> dict[str, list[dict]]:
     """Separuh kalimat untuk memilih, separuh untuk ujian (dibagi menurut nomor kalimat, bukan acak per rekaman)."""
     baris = list(csv.reader(open(FOLDER / "dev.tsv", encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -156,8 +213,8 @@ def fleurs() -> dict[str, list[dict]]:
     return hasil
 
 
-def nilai(ukuran: str, contoh: list[dict], perangkat: str = "cpu") -> dict:
-    p = Pendengar(ukuran, perangkat)
+def nilai(ukuran: str, contoh: list[dict], perangkat: str = "cpu", mesin: str = "ct2") -> dict:
+    p = Pendengar(ukuran, perangkat, mesin)
     p.dengar(str(contoh[0]["berkas"]))  # pemanasan
     salah = kata = 0
     waktu, durasi = [], []
@@ -168,11 +225,52 @@ def nilai(ukuran: str, contoh: list[dict], perangkat: str = "cpu") -> dict:
         waktu.append(time.perf_counter() - mulai)
         s, n = wer(rapikan(c["teks"]), rapikan(teks))
         salah, kata = salah + s, kata + n
-    return {"ukuran": ukuran, "perangkat": perangkat, "wer": round(salah / kata * 100, 1), "rekaman": len(contoh),
+    return {"ukuran": ukuran, "mesin": mesin, "perangkat": perangkat, "wer": round(salah / kata * 100, 1), "rekaman": len(contoh),
             "median_detik": round(float(np.median(waktu)), 2), "median_durasi": round(float(np.median(durasi)), 1)}
 
 
+def ujian_user(putaran: int = PUTARAN_REKAM) -> dict:
+    """Rekaman user (data/suara/user): ketepatan + waktu tiap tahap seperti di aplikasi (tanpa jeda browser)."""
+    import json
+    from tara.penjawab import jawab
+    from tara.server import LLM, PencariAman
+    soal = {x["id"]: x for x in soal_rekam(putaran)}
+    rekaman = sorted(f for f in FOLDER_USER.glob("*.webm") if f.stem in soal)
+    if not rekaman:
+        sys.exit("Belum ada rekaman. Buka http://127.0.0.1:8010/rekam dulu.")
+    dengar, ucap, pencari = Pendengar(), Pengucap(), PencariAman()
+    dengar.dengar(ucap.ucap("halo, selamat datang"))  # pemanasan, sama seperti server
+    salah = kata = kena = nama = 0
+    baris = []
+    for f in rekaman:
+        acuan = soal[f.stem]["teks"]
+        t0 = time.perf_counter()
+        teks = dengar.dengar(f.read_bytes())
+        t1 = time.perf_counter()
+        d = jawab(teks, [], pencari, LLM, pencari)
+        t2 = time.perf_counter()
+        pertama = (re.findall(r"[^.!?]+[.!?]*", d["jawaban"]) or [d["jawaban"]])[0]
+        ucap.ucap(pertama)
+        t3 = time.perf_counter()
+        s_, n_ = wer(rapikan(acuan), rapikan(teks))
+        k_, m_ = nama_tertangkap(acuan, teks)
+        salah, kata, kena, nama = salah + s_, kata + n_, kena + k_, nama + m_
+        baris.append({"id": f.stem, "acuan": acuan, "hasil": teks, "salah_kata": s_, "nama": f"{k_}/{m_}",
+                      "dengar": round(t1 - t0, 2), "jawab": round(t2 - t1, 2), "suara": round(t3 - t2, 2),
+                      "total": round(t3 - t0, 2), "mode": d["mode"]})
+        print(baris[-1], flush=True)
+    med = lambda k: round(float(np.median([b[k] for b in baris])), 2)
+    hasil = {"rekaman": len(baris), "wer": round(salah / kata * 100, 1), "nama_koleksi": f"{kena}/{nama}",
+             **{f"median_{k}": med(k) for k in ("dengar", "jawab", "suara", "total")},
+             "total_di_bawah_4_dtk": f"{sum(b['total'] <= 4 for b in baris)}/{len(baris)}"}
+    (FOLDER / f"hasil_suara_user_putaran{putaran}.json").write_text(json.dumps({"ringkas": hasil, "rinci": baris}, ensure_ascii=False, indent=1))
+    return hasil
+
+
 if __name__ == "__main__":
+    if "--user" in sys.argv:
+        print(ujian_user(int(sys.argv[sys.argv.index("--putaran") + 1]) if "--putaran" in sys.argv else PUTARAN_REKAM))
+        sys.exit()
     data = fleurs()
     print({k: len(v) for k, v in data.items()}, flush=True)
     if "--ujian" not in sys.argv:
@@ -180,6 +278,9 @@ if __name__ == "__main__":
                                   ("medium", "mps"), ("large-v3-turbo", "mps")):
             print(nilai(ukuran, data["pilih"][:80], perangkat), flush=True)  # 80 rekaman cukup untuk memilih
     else:
+        if "--mlx" in sys.argv:  # ganti mesin (model sama), jadi ujian diulang untuk memastikan tidak lebih buruk
+            print("ujian mlx:", nilai(WHISPER_DIPAKAI, data["ujian"], "gpu", "mlx"), flush=True)
+            sys.exit()
         print("ujian:", nilai(WHISPER_DIPAKAI, data["ujian"], perangkat_terbaik()), flush=True)
         u = Pengucap()
         contoh = ["Halo, saya Tara, pemandu museum.",

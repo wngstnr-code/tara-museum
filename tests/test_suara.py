@@ -29,3 +29,19 @@ def test_rekaman_rusak_ditolak():
     p = Pendengar.__new__(Pendengar)
     with pytest.raises(SuaraTidakSah):
         p.dengar(b"")
+
+
+def test_soal_rekam_dan_nama_koleksi():
+    from tara.suara import nama_tertangkap, soal_rekam
+    s, s1 = soal_rekam(), soal_rekam(1)
+    assert len(s) == 22 and len({x["id"] for x in s}) == 22
+    assert not {x["id"] for x in s} & {x["id"] for x in s1}  # putaran ujian tidak memakai soal putaran pilih
+    assert nama_tertangkap("Apa itu ondel-ondel dan keris?", "apa itu ondel ondel dan kris") == (1, 2)
+
+
+def test_rekam_hanya_dari_laptop_sendiri():
+    from fastapi.testclient import TestClient
+    from tara.server import app
+    k = TestClient(app)  # tanpa "with": model tidak dimuat; host klien "testclient", bukan localhost
+    assert k.get("/api/rekam").status_code == 403
+    assert k.post("/api/rekam/keris-01", content=b"x").status_code == 403

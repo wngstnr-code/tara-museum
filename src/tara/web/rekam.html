@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rekam soal suara · Tara</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 Georgia,serif;background:#f5efe4;color:#2b211a}
+main{max-width:720px;margin:auto;padding:24px 16px 60px}h1{margin:0;font-size:28px}p.ket{color:#6b5a4c}
+.soal{font-size:24px;background:#fff;border:1px solid #e2d6c3;border-radius:12px;padding:20px;margin:16px 0;min-height:110px}
+.baris{display:flex;gap:8px;flex-wrap:wrap;align-items:center}#status{color:#6b5a4c}
+button{font:inherit;padding:10px 18px;border:0;border-radius:10px;background:#7a3b22;color:#fff}button:disabled{opacity:.5}
+button.dua{background:#fff;color:#7a3b22;border:1px solid #7a3b22}#rekam.aktif{background:#b3261e}
+ol{padding-left:22px;font-size:15px;color:#6b5a4c}li.sudah{color:#2e7d32}li.ini{font-weight:bold;color:#2b211a}
+</style></head><body><main><h1>Rekam soal suara</h1>
+<p class="ket">Bacakan tiap pertanyaan dengan wajar, seperti bertanya ke pemandu museum. Rekaman disimpan di laptop ini saja (folder data/suara/user) untuk mengukur ketepatan Tara mendengar.</p>
+<p id="hitung"></p>
+<div class="soal" id="soal">Memuat…</div>
+<div class="baris"><button id="rekam">Mulai rekam</button><button class="dua" id="dengar" disabled>Dengar ulang</button><button class="dua" id="ulang" disabled>Ulangi yang tadi</button><button class="dua" id="lewat">Lewati</button><span id="status"></span></div>
+<p class="ket" style="font-size:15px">Salah baca? Klik "Ulangi yang tadi", atau klik soal mana pun di daftar untuk merekam ulang (rekaman lama ditimpa).</p>
+<ol id="daftar"></ol>
+</main><script>
+let soal=[],i=0,perekam=null,potong=[],url=null,tadi=-1;
+const $=id=>document.getElementById(id);
+const tampil=()=>{const s=soal[i];$('soal').textContent=s?s.teks:'Selesai! Semua soal sudah direkam. Terima kasih.';
+ $('hitung').textContent=`${soal.filter(x=>x.sudah).length} dari ${soal.length} soal sudah direkam`;
+ $('daftar').replaceChildren(...soal.map((x,j)=>{const li=document.createElement('li');li.textContent=x.teks;li.className=(x.sudah?'sudah ':'')+(j===i?'ini':'');li.onclick=()=>{i=j;tampil()};return li}));
+ $('rekam').disabled=!s};
+fetch('/api/rekam').then(r=>r.json()).then(d=>{soal=d;i=Math.max(0,soal.findIndex(x=>!x.sudah));if(soal.every(x=>x.sudah))i=soal.length;tampil()});
+$('ulang').onclick=()=>{if(tadi<0)return;i=tadi;$('status').textContent='Silakan rekam ulang soal ini.';tampil()};
+$('lewat').onclick=()=>{i=Math.min(i+1,soal.length);tampil()};
+$('dengar').onclick=()=>url&&new Audio(url).play();
+$('rekam').onclick=async()=>{
+ if(perekam){perekam.stop();return}
+ let aliran;try{aliran=await navigator.mediaDevices.getUserMedia({audio:true})}catch{$('status').textContent='Izinkan mikrofon dulu.';return}
+ potong=[];perekam=new MediaRecorder(aliran);perekam.ondataavailable=e=>potong.push(e.data);
+ perekam.onstop=async()=>{aliran.getTracks().forEach(t=>t.stop());const blob=new Blob(potong,{type:perekam.mimeType});perekam=null;
+  $('rekam').textContent='Mulai rekam';$('rekam').classList.remove('aktif');url=URL.createObjectURL(blob);$('dengar').disabled=false;
+  $('status').textContent='Menyimpan…';const s=soal[i];
+  const r=await fetch('/api/rekam/'+encodeURIComponent(s.id),{method:'POST',headers:{'Content-Type':blob.type},body:blob});
+  if(!r.ok){$('status').textContent='Gagal menyimpan. Coba lagi.';return}
+  s.sudah=true;tadi=i;$('ulang').disabled=false;$('status').textContent='Tersimpan.';i=soal.findIndex(x=>!x.sudah);if(i<0)i=soal.length;tampil()};
+ perekam.start();$('rekam').textContent='Selesai';$('rekam').classList.add('aktif');$('status').textContent='Merekam… baca pertanyaannya, lalu klik Selesai.'};
+</script></body></html>

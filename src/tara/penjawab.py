@@ -180,10 +180,17 @@ def balasan_sapaan(tanya: str) -> str:
     return SAPAAN
 
 
+TANYA_DIRI = re.compile(r"\b(siapa|apa)(kah)?\s+(kamu|kau|anda|engkau|tara)\b|"
+                        r"\b(kamu|kau|anda|engkau|tara)\s+(itu\s+)?(siapa|apa|apaan)\b|"
+                        r"\b(ini|itu)\s+siapa\b|\bsiapa\s+(ini|itu)\s*\??$")  # "ini" hanya dengan "siapa"
+
+
 def arahkan(tanya: str, riwayat: list[str], pengenal) -> tuple[str, float]:
     """Maksud pengunjung. Bila ragu, anggap pertanyaan biasa supaya tetap dicarikan jawaban."""
     if pengenal is None:
         return "koleksi", 0.0
+    if TANYA_DIRI.search(tanya.lower()) and len(tanya.split()) <= 8:
+        return "kunjungan", 1.0  # "siapa kamu?" dijawab dari info museum (bagian tentang Tara)
     if riwayat and kueri(tanya, riwayat) != tanya:
         return "koleksi", 0.0  # pertanyaan lanjutan
     m, p = pengenal.kenali(tanya)

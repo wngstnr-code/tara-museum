@@ -21,6 +21,7 @@ Tanda: ✅ selesai · 🔄 dikerjakan · ⬜ belum
 | ⬜ | 11. Penggabungan | Semua menjadi satu aplikasi |
 | ⬜ | 12. Pengujian | Laporan dengan angka nyata |
 | ⬜ | 13. Portofolio | Siap dipakai mendaftar |
+| ⬜ | 14. Deploy | Tara bisa dicoba orang lain lewat tautan |
 
 ## ✅ 1. Kerangka proyek
 Menyiapkan folder, alat, dan tes otomatis.
@@ -203,3 +204,14 @@ Membuat proyek mudah dipahami orang lain.
 - [ ] Merapikan README
 - [ ] Mencantumkan sumber dan izin
 - [ ] Merekam video 2 menit
+
+## ⬜ 14. Deploy
+Membuat Tara bisa dicoba lewat tautan (dikerjakan setelah tahap 11–13, supaya yang tayang versi rapi).
+Rencana: Hugging Face Spaces (Docker, CPU gratis); Space tidur bila lama tak dipakai (bangun ±1 menit).
+- [ ] Dockerfile (dengar pakai faster-whisper CPU, karena mlx hanya jalan di Mac)
+- [ ] Kunci API Z.ai & Gemini sebagai rahasia Space, bukan di kode
+- [ ] Batas pemakaian per pengunjung (lindungi kuota API)
+- [ ] Mengukur ulang kecepatan di CPU server; pilih ukuran whisper yang masih masuk akal
+- [ ] Halaman lokal-saja (/rekam, /pilih-avatar) tetap tertutup
+- Catatan: demo gratis nonkomersial (MMS-TTS CC-BY-NC, bentuk minifig merek LEGO)
+
